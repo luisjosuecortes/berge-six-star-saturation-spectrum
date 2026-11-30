@@ -1,0 +1,30 @@
+CampaignII.Berge.arbitrary_realized_iff_exact_spectrum_analytic (n m : ℕ) :
+  CampaignII.Berge.ArbitraryRealized n m ↔ 3 * m ≤ 10 * n ∧ CampaignII.Berge.SpectrumFormula n m (10 * n - 3 * m)
+'CampaignII.Berge.arbitrary_realized_iff_exact_spectrum_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CampaignII.Berge.arbitrary_order_exact_spectrum_analytic (n m D : ℕ) (hD : D + 3 * m = 10 * n) :
+  CampaignII.Berge.ArbitraryRealized n m ↔ CampaignII.Berge.SpectrumFormula n m D
+'CampaignII.Berge.arbitrary_order_exact_spectrum_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+CampaignII.Berge.arbitrary_realized_iff_exact_spectrum (n m : ℕ) :
+  CampaignII.Berge.ArbitraryRealized n m ↔ 3 * m ≤ 10 * n ∧ CampaignII.Berge.SpectrumFormula n m (10 * n - 3 * m)
+'CampaignII.Berge.arbitrary_realized_iff_exact_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+CampaignII.Berge.arbitrary_order_exact_spectrum (n m D : ℕ) (hD : D + 3 * m = 10 * n) :
+  CampaignII.Berge.ArbitraryRealized n m ↔ CampaignII.Berge.SpectrumFormula n m D
+'CampaignII.Berge.arbitrary_order_exact_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+CampaignII.Berge.arbitrary_spectrum_formula_positive (n m D : ℕ) (hD : D + 3 * m = 10 * n)
+  (hf : CampaignII.Berge.SpectrumFormula n m D) : CampaignII.Berge.ArbitraryRealized n m
+'CampaignII.Berge.arbitrary_spectrum_formula_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+CampaignII.Berge.spectrum_eight_nineteen_impossible_analytic : ¬CampaignII.Berge.ArbitraryRealized 8 19
+'CampaignII.Berge.spectrum_eight_nineteen_impossible_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CampaignII.Berge.spectrum_nine_twenty_impossible : ¬CampaignII.Berge.ArbitraryRealized 9 20
+'CampaignII.Berge.spectrum_nine_twenty_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+CampaignII.Berge.spectrum_nine_twentytwo_impossible : ¬CampaignII.Berge.ArbitraryRealized 9 22
+'CampaignII.Berge.spectrum_nine_twentytwo_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+CampaignII.Berge.spectrum_ten_twentyfive_impossible : ¬CampaignII.Berge.ArbitraryRealized 10 25
+'CampaignII.Berge.spectrum_ten_twentyfive_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+CampaignII.Berge.spectrum_low_exception_impossible (n m : ℕ) (h : CampaignII.Berge.SpectrumLowException n m) :
+  ¬CampaignII.Berge.ArbitraryRealized n m
+'CampaignII.Berge.spectrum_low_exception_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

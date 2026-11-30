@@ -1,0 +1,33 @@
+import CampaignII.BergeFullSpectrumAnalytic
+import CampaignII.BergeFullSpectrum
+
+#check CampaignII.Berge.arbitrary_realized_iff_exact_spectrum_analytic
+#print axioms CampaignII.Berge.arbitrary_realized_iff_exact_spectrum_analytic
+
+#check CampaignII.Berge.arbitrary_order_exact_spectrum_analytic
+#print axioms CampaignII.Berge.arbitrary_order_exact_spectrum_analytic
+
+#check CampaignII.Berge.arbitrary_realized_iff_exact_spectrum
+#print axioms CampaignII.Berge.arbitrary_realized_iff_exact_spectrum
+
+#check CampaignII.Berge.arbitrary_order_exact_spectrum
+#print axioms CampaignII.Berge.arbitrary_order_exact_spectrum
+
+#check CampaignII.Berge.arbitrary_spectrum_formula_positive
+#print axioms CampaignII.Berge.arbitrary_spectrum_formula_positive
+
+#check CampaignII.Berge.spectrum_eight_nineteen_impossible_analytic
+#print axioms CampaignII.Berge.spectrum_eight_nineteen_impossible_analytic
+
+#check CampaignII.Berge.spectrum_nine_twenty_impossible
+#print axioms CampaignII.Berge.spectrum_nine_twenty_impossible
+
+#check CampaignII.Berge.spectrum_nine_twentytwo_impossible
+#print axioms CampaignII.Berge.spectrum_nine_twentytwo_impossible
+
+#check CampaignII.Berge.spectrum_ten_twentyfive_impossible
+#print axioms CampaignII.Berge.spectrum_ten_twentyfive_impossible
+
+#check CampaignII.Berge.spectrum_low_exception_impossible
+#print axioms CampaignII.Berge.spectrum_low_exception_impossible
+

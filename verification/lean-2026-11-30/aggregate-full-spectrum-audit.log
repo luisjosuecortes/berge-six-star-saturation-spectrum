@@ -1,0 +1,41 @@
+CampaignII.Berge.arbitrary_realized_iff_exact_spectrum_analytic (n m : ℕ) :
+  CampaignII.Berge.ArbitraryRealized n m ↔ 3 * m ≤ 10 * n ∧ CampaignII.Berge.SpectrumFormula n m (10 * n - 3 * m)
+'CampaignII.Berge.arbitrary_realized_iff_exact_spectrum_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CampaignII.Berge.arbitrary_realized_iff_exact_spectrum (n m : ℕ) :
+  CampaignII.Berge.ArbitraryRealized n m ↔ 3 * m ≤ 10 * n ∧ CampaignII.Berge.SpectrumFormula n m (10 * n - 3 * m)
+'CampaignII.Berge.arbitrary_realized_iff_exact_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+CampaignII.Berge.arbitrary_order_exact_spectrum_analytic (n m D : ℕ) (hD : D + 3 * m = 10 * n) :
+  CampaignII.Berge.ArbitraryRealized n m ↔ CampaignII.Berge.SpectrumFormula n m D
+'CampaignII.Berge.arbitrary_order_exact_spectrum_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.arbitrary_order_exact_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.spectrum_eight_nineteen_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.spectrum_eight_nineteen_impossible_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CampaignII.Berge.spectrum_nine_twenty_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.spectrum_nine_twentytwo_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.spectrum_ten_twentyfive_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.spectrum_fifteen_forty_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.arbitrary_spectrum_formula_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.Positive.exact_spectrum_all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.arbitrary_order_global_reduction22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.RUP.n8t0_literal_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.LocalObstruction.cliqueRoot1_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.LocalObstruction.cliqueRoot2_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.NineEight.degree_eight_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.NineSeven.maxseven_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.EightAnalytic.maxeight_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.NineTwentyTwo.maxeight_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+CampaignII.galvin_arbitrarily_long_consecutive_failures (L : ℕ) :
+  ∃ m t b,
+    3 ≤ m ∧
+      4 ≤ t ∧
+        0 < b ∧
+          b + L ≤ m * t + 1 ∧
+            ∀ j < L,
+              ResearchLab.TreeModel.independentCount m t (b + j) ^ 2 <
+                ResearchLab.TreeModel.independentCount m t (b + j - 1) *
+                  ResearchLab.TreeModel.independentCount m t (b + j + 1)
+'CampaignII.galvin_arbitrarily_long_consecutive_failures' depends on axioms: [propext, Classical.choice, Quot.sound]

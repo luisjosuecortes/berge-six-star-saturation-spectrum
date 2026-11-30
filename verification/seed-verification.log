@@ -1,0 +1,6 @@
+Verified 91 named literal seed entries (including aliases).
+Verified all 20 bottom-seed obligations.
+Verified all 24 upper-seed obligations on 30 vertices.
+Verified small-order positive witness lists.
+Verified all 89 composed rows and 3 additional rows; exact residue arithmetic coverage.
+PASS: finite positive obligations only; no negative enumeration or Lean rebuild.

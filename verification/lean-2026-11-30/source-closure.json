@@ -1,0 +1,2879 @@
+{
+  "scope": "Frozen local source closure of checked campaign modules, not a fresh standalone clean build.",
+  "lean": "leanprover/lean4:v4.19.0",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "roots": [
+    "CampaignII.BergeFullSpectrumAnalytic",
+    "CampaignII.BergeFullSpectrum"
+  ],
+  "modules": {
+    "CampaignII.BergeFullSpectrum": {
+      "source": "CampaignII/BergeFullSpectrum.lean",
+      "sha256": "356f06d350eb9fd03e89463aae35801cf86fff49abc92db9b7a152f2f6e2450f",
+      "verified_olean_sha256": "0dd7701613549b3a4bc627fbf3c157aa648c55ad05657a653b45a0300987d5b1",
+      "imports": [
+        "CampaignII.BergeSpectrumEightExclusion",
+        "CampaignII.BergeSpectrumNineTwentyExclusion"
+      ]
+    },
+    "CampaignII.BergeSpectrumNineTwentyExclusion": {
+      "source": "CampaignII/BergeSpectrumNineTwentyExclusion.lean",
+      "sha256": "0b38d3ca8eba33b7f6508f45c6e3b4fa634a7ea3ed661a4e9c99c3f2e3e45721",
+      "verified_olean_sha256": "d0afada34f3735bad3985fcb8c6ad8a26bc7920ebaa98cc6e56e7a54e4b33bf5",
+      "imports": [
+        "CampaignII.BergeSpectrumTwoObligations",
+        "CampaignII.BergeNineEightComplete",
+        "CampaignII.BergeNineSevenNarrow"
+      ]
+    },
+    "CampaignII.BergeNineSevenNarrow": {
+      "source": "CampaignII/BergeNineSevenNarrow.lean",
+      "sha256": "0e5392f0eea2a3485df52f215231caefc68706d25d2379fe911d7e62a1bd578d",
+      "verified_olean_sha256": "21b060e015bb4509c08e081bec3a8493e015dcfaecd5d9a7410d56760cbc9be4",
+      "imports": [
+        "CampaignII.BergeNineSevenWide"
+      ]
+    },
+    "CampaignII.BergeNineSevenWide": {
+      "source": "CampaignII/BergeNineSevenWide.lean",
+      "sha256": "e24aefd3901a8f4e2836f69aa80bcb8a036e49109eae16144d5cf91f74410511",
+      "verified_olean_sha256": "362ba84a9103ff618cf47d6342419e2a8633e3e78c031c8ff7285567e3f26ecb",
+      "imports": [
+        "CampaignII.BergeNineAnalyticHigh"
+      ]
+    },
+    "CampaignII.BergeNineAnalyticHigh": {
+      "source": "CampaignII/BergeNineAnalyticHigh.lean",
+      "sha256": "24c91c59177d360f68f73e854329c795858db4945f73d00bfa0f9a721d9e6990",
+      "verified_olean_sha256": "1c82f7cd4d9afaaefafecb577f89fb850e1fb4de2219c180c44cfef285f29e2c",
+      "imports": [
+        "CampaignII.BergeTenAnalyticExclusion"
+      ]
+    },
+    "CampaignII.BergeTenAnalyticExclusion": {
+      "source": "CampaignII/BergeTenAnalyticExclusion.lean",
+      "sha256": "3d90e734e219aa352c77f4b81c08023fdc6dd6e3d5b12e69c835ea386024a6d2",
+      "verified_olean_sha256": "e438a8ffaec8d427cd137405880f936e82ee97db1d5e2b22d88b0c7a4cf40f3c",
+      "imports": [
+        "CampaignII.BergeFifteenIrregularNine"
+      ]
+    },
+    "CampaignII.BergeFifteenIrregularNine": {
+      "source": "CampaignII/BergeFifteenIrregularNine.lean",
+      "sha256": "00b041725bc90b2d609a2252ec662e2d122b271a94954971302f0e1b3ff7bffa",
+      "verified_olean_sha256": "5fcec3d4646e8c11a693f4370909252c91a9d177f906d1f60c4d5d4c8f19c126",
+      "imports": [
+        "CampaignII.BergeLocalRegularNine",
+        "CampaignII.BergeFifteenSingleBlock"
+      ]
+    },
+    "CampaignII.BergeFifteenSingleBlock": {
+      "source": "CampaignII/BergeFifteenSingleBlock.lean",
+      "sha256": "08d94f409468b5ecbe66f55dd92be5c8bd373bfc1b95871933e4c6093f6e8874",
+      "verified_olean_sha256": "f01c96f5adfade3eabe16fdb7ae1cad3c0ee7947527794e4d5c4d6d056803a0f",
+      "imports": [
+        "CampaignII.BergeFifteenDefectThirty"
+      ]
+    },
+    "CampaignII.BergeFifteenDefectThirty": {
+      "source": "CampaignII/BergeFifteenDefectThirty.lean",
+      "sha256": "2b487e6c662cc11db8d4d0b474abe2df678d74c39ec6391044c25b7dc2d053ce",
+      "verified_olean_sha256": "676d583cc009b61d1ef5ea8e81dd099972cb8103a97fbb4353f00c82c77f98a4",
+      "imports": [
+        "CampaignII.BergeNextDefectExclusions"
+      ]
+    },
+    "CampaignII.BergeNextDefectExclusions": {
+      "source": "CampaignII/BergeNextDefectExclusions.lean",
+      "sha256": "9b24472997552cbd38f214e95884038af568f12d96b2f6864f6a33d04d60b37c",
+      "verified_olean_sha256": "1bba41d195f93a11baca9dd29e7df73b702d4c4cc5c79f93a108bc4ec8562767",
+      "imports": [
+        "CampaignII.BergeLowDefectBand"
+      ]
+    },
+    "CampaignII.BergeLowDefectBand": {
+      "source": "CampaignII/BergeLowDefectBand.lean",
+      "sha256": "1e6caf92355a9ace3e079cc36054eb1765849bf746a55bee8525b460f2e696ef",
+      "verified_olean_sha256": "ddd42b45b16007bcab29b0c26f90a46d439891fb8580ae490610893f24f3ff87",
+      "imports": [
+        "CampaignII.BergeSmallOrderConstraints",
+        "CampaignII.BergeResidualSharpBound",
+        "CampaignII.BergeArbitrarySeedComposition",
+        "CampaignII.BergeDenseResidueSeeds7",
+        "Mathlib.Tactic.IntervalCases"
+      ]
+    },
+    "CampaignII.BergeDenseResidueSeeds7": {
+      "source": "CampaignII/BergeDenseResidueSeeds7.lean",
+      "sha256": "304722f0493dcb37f096659b5ce55286ef644d64926e7deecaa9eaa2edd76294",
+      "verified_olean_sha256": "dfe91aa144ab154bf1303a0e9906ad850d9a97c0561ae9ad98c6cebfcd50ad67",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueCertificate": {
+      "source": "CampaignII/BergeDenseResidueCertificate.lean",
+      "sha256": "7ad170e916b8c256b685ff49526f91764b0854aeb2d1bde95e6b5393e0eb234d",
+      "verified_olean_sha256": "3731a2ec3afba816aa2ba3599cff43864e5a00cb87aa70ea2f948be4fe46b057",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergeArbitraryOrderReduction",
+        "CampaignII.BergeUnionCounts"
+      ]
+    },
+    "CampaignII.BergeUnionCounts": {
+      "source": "CampaignII/BergeUnionCounts.lean",
+      "sha256": "fa3264d2e39d2f527f28ec52d85bbf6ce208f144a38da038fa65d0cc27914305",
+      "verified_olean_sha256": "8d2409b0524171f9031e6c1d8ff722a1f06ea0b61dae5572a30326f1e5366cc6",
+      "imports": [
+        "CampaignII.BergeUnionExact",
+        "Mathlib.Data.Fintype.Sum"
+      ]
+    },
+    "CampaignII.BergeUnionExact": {
+      "source": "CampaignII/BergeUnionExact.lean",
+      "sha256": "718346d7a180f6b1a5f5ddaa7f5ec78a530a47986e2a466145de41e8e80f665f",
+      "verified_olean_sha256": "e668e950c6ef01aa5edaa7885dc785f89146aa3b177e7b0dd79501253675766f",
+      "imports": [
+        "CampaignII.BergeDeficientPadding"
+      ]
+    },
+    "CampaignII.BergeDeficientPadding": {
+      "source": "CampaignII/BergeDeficientPadding.lean",
+      "sha256": "029c6c9e1b5814784dd8caa38a821b7901427a13d3eb1250f9bba0273be8d420",
+      "verified_olean_sha256": "02751d03139401b6cb46ef84fe955b28cd7d6238442491579564bf4058280da8",
+      "imports": [
+        "CampaignII.BergeBlockCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergePositiveBridge": {
+      "source": "CampaignII/BergePositiveBridge.lean",
+      "sha256": "cfc03ac60edb4eb68d3c5f4af871662605baefb1d20cb39ea6841478164d4f91",
+      "verified_olean_sha256": "366cf075b569d0d9470e03efab47ebbddd35f2024a4b9bf19b77b8a713a1ca7f",
+      "imports": [
+        "CampaignII.BergeCompletePadding",
+        "CampaignII.BergeDeficit7",
+        "CampaignII.BergeDeficit9",
+        "CampaignII.BergeDeficit11",
+        "CampaignII.BergeDeficit12"
+      ]
+    },
+    "CampaignII.BergeDeficit12": {
+      "source": "CampaignII/BergeDeficit12.lean",
+      "sha256": "1a520b8af79da2c29531ff0219fea72431be90ce3bd5a767e8d2773ebee1d30f",
+      "verified_olean_sha256": "f80b96c904ec18acaa6c7fb431f47ac6bad7b89be3232659d15eb306e06bea89",
+      "imports": [
+        "CampaignII.BergeBoolean"
+      ]
+    },
+    "CampaignII.BergeBoolean": {
+      "source": "CampaignII/BergeBoolean.lean",
+      "sha256": "85b963e7fab64017a2af94dc1898f45d4361a5d5504a0fa95314e298fe5c3ccc",
+      "verified_olean_sha256": "566fcd1b1fc5e9dd87beeb72e778a2fc4ccb609be113da736955faa8e6281f07",
+      "imports": [
+        "CampaignII.BergeCoded",
+        "Mathlib.Data.List.FinRange"
+      ]
+    },
+    "CampaignII.BergeCoded": {
+      "source": "CampaignII/BergeCoded.lean",
+      "sha256": "c902a86697274a65aff2c40dd6eb172a7a9f1409ec3b75fdd3c13024d169c300",
+      "verified_olean_sha256": "35682363a04dcdb63d99199e5d35c79575b01f97a9041b43c52f4161542bcbdf",
+      "imports": [
+        "CampaignII.BergeCertificate",
+        "Mathlib.Data.Fintype.Prod"
+      ]
+    },
+    "CampaignII.BergeCertificate": {
+      "source": "CampaignII/BergeCertificate.lean",
+      "sha256": "c9adcfd9ef24966967bed78afc7d55396e1510ccfc6c130ece7bddea3342ca5a",
+      "verified_olean_sha256": "071b76e6754dc6bf039cd31abd2c87598212b6783e817d1784a50d3d1e69cca7",
+      "imports": [
+        "Mathlib.Data.Finset.Sum",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Finset.Powerset",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Data.Fin.VecNotation",
+        "Mathlib.Tactic.NormNum",
+        "Lean.Elab.Tactic.Omega"
+      ]
+    },
+    "CampaignII.BergeDeficit11": {
+      "source": "CampaignII/BergeDeficit11.lean",
+      "sha256": "8e87ec4defc66834cd963e60ae8993a92fa9c70a5046d9251ad113c57ec9a39f",
+      "verified_olean_sha256": "22e30a1b994b283206cb2e7d6b882f609727d8c2ce42dbb2bdc0639f0be69051",
+      "imports": [
+        "CampaignII.BergeBoolean"
+      ]
+    },
+    "CampaignII.BergeDeficit9": {
+      "source": "CampaignII/BergeDeficit9.lean",
+      "sha256": "a32cb1b7b4e7ec8b169c2ebb811ccccc12717ca53329768cffc4be782b2846ae",
+      "verified_olean_sha256": "e85440f852e5303ace4584372c2509f011a975d8f8b491a2cff3ff89dc30bb61",
+      "imports": [
+        "CampaignII.BergeBoolean"
+      ]
+    },
+    "CampaignII.BergeDeficit7": {
+      "source": "CampaignII/BergeDeficit7.lean",
+      "sha256": "23f43dae59d49ff7d4cbd35b0bde5b847e3763ce29694e45695d6d5eb0f81f5b",
+      "verified_olean_sha256": "b1f3d25d3bb7e04f7511ec0d13d3571d768434759fed71f8eb2fda78962ae45d",
+      "imports": [
+        "CampaignII.BergeBoolean"
+      ]
+    },
+    "CampaignII.BergeCompletePadding": {
+      "source": "CampaignII/BergeCompletePadding.lean",
+      "sha256": "b8f4fed2043b48738529d17c63fa82778c614b1a24d6df42142a558933f28f8b",
+      "verified_olean_sha256": "16adc94f3139b97221e383d01a5255200a39fda70eb544ca7635ba8f8b2ada3c",
+      "imports": [
+        "CampaignII.BergePadding",
+        "Mathlib.Logic.Equiv.Fin.Basic"
+      ]
+    },
+    "CampaignII.BergePadding": {
+      "source": "CampaignII/BergePadding.lean",
+      "sha256": "9846cb640a447b9a5abd202faf51b16dd4dcbcc946923fab58ef66b4ecd23721",
+      "verified_olean_sha256": "d54e604e088e85b57b131347ab94633224214e30b3638205372194c22e27d29a",
+      "imports": [
+        "CampaignII.BergeCertificate"
+      ]
+    },
+    "CampaignII.BergeBlockCertificate": {
+      "source": "CampaignII/BergeBlockCertificate.lean",
+      "sha256": "7b3aa44aae30838e0c1b5f5eb33f44c17f88ae039a6084dd97fb7c6a57e3c1cb",
+      "verified_olean_sha256": "4080ed03df7976447c287681936f6198768334adc6fb81cf8a6c90576aa8edf8",
+      "imports": [
+        "CampaignII.BergePadding"
+      ]
+    },
+    "CampaignII.BergeArbitraryOrderReduction": {
+      "source": "CampaignII/BergeArbitraryOrderReduction.lean",
+      "sha256": "df5e467a6be249782cd4a353295825ecd1c084c7d15eb8a478e433ce6b550a46",
+      "verified_olean_sha256": "cca06da39b4956352ded61f7432bbe3b70b46d1f2315ce9834529d165acfd9f9",
+      "imports": [
+        "CampaignII.BergeEightDeficit",
+        "CampaignII.BergeCompletePadding",
+        "CampaignII.BergeSparsePadding"
+      ]
+    },
+    "CampaignII.BergeSparsePadding": {
+      "source": "CampaignII/BergeSparsePadding.lean",
+      "sha256": "02180c2d399501ab393b1a5cc5ce7b7a25a1f29c62c9f7d658cac0f9f7146790",
+      "verified_olean_sha256": "9ba6e700949630f7acf269ecde05152e638603fe2021b177846bef5c62a6bfbb",
+      "imports": [
+        "CampaignII.BergePositiveBridge",
+        "CampaignII.BergeBlockCertificate",
+        "Mathlib.Data.Fintype.EquivFin",
+        "Mathlib.Data.List.FinRange"
+      ]
+    },
+    "CampaignII.BergeEightDeficit": {
+      "source": "CampaignII/BergeEightDeficit.lean",
+      "sha256": "4f63cc8d7d7a076ffe2e7d0f3397412403b827f9b15c8104d6b619ad40cda9cf",
+      "verified_olean_sha256": "c3b01890b5417041529c9d5876acb1137f5e4405c96b2af71666480a87db9d27",
+      "imports": [
+        "CampaignII.BergeSixDeficit"
+      ]
+    },
+    "CampaignII.BergeSixDeficit": {
+      "source": "CampaignII/BergeSixDeficit.lean",
+      "sha256": "b1b9772192f2f721de78d18efc9c55ebf347c10cceb11521cbc81f5e8b9dbb14",
+      "verified_olean_sha256": "3cdf7aa9bf721ab7f1310cba2cfe26cafa6b8212db4f065c33b01e5ba36d9297",
+      "imports": [
+        "CampaignII.BergeSixDeficitAssembly",
+        "CampaignII.BergeIsolation18",
+        "CampaignII.BergeNineCodegree"
+      ]
+    },
+    "CampaignII.BergeNineCodegree": {
+      "source": "CampaignII/BergeNineCodegree.lean",
+      "sha256": "7c9ed9cfe3a9da07dc028db04d4d916e66d2b8798f8a54e7466846bb120d61d8",
+      "verified_olean_sha256": "59db519b9e043dc0fd93960293d6d98adc46c23f69fecf0ab147744a53d86331",
+      "imports": [
+        "CampaignII.BergeIsolation18"
+      ]
+    },
+    "CampaignII.BergeIsolation18": {
+      "source": "CampaignII/BergeIsolation18.lean",
+      "sha256": "a86647b3e4273af78d711071a7d460b48443e3a41d14f0b48923627ee15ad140",
+      "verified_olean_sha256": "08f9d43b3727e61be2a90166dc3eec1ad94647480ff744a0ac3031ee5fbf6334",
+      "imports": [
+        "CampaignII.BergeDegreeNine"
+      ]
+    },
+    "CampaignII.BergeDegreeNine": {
+      "source": "CampaignII/BergeDegreeNine.lean",
+      "sha256": "89912cdf37b07fc59c64d5896d41f9389825ef5e1a337b235eb45bbb3eb50b1b",
+      "verified_olean_sha256": "66a003dc624e8a2a506491a360ba724453aa0abec86486fafe5ab0602eaaf222",
+      "imports": [
+        "CampaignII.BergeSmallDeficits"
+      ]
+    },
+    "CampaignII.BergeSmallDeficits": {
+      "source": "CampaignII/BergeSmallDeficits.lean",
+      "sha256": "d219164cfac668af732cdfbb073a902246e42dd8667fe638dd97723280187872",
+      "verified_olean_sha256": "5bf6aee3d905590827c8b2f0505e59c6418c0dddb97b5a42d20c4bb476db71e3",
+      "imports": [
+        "CampaignII.BergeResidual"
+      ]
+    },
+    "CampaignII.BergeResidual": {
+      "source": "CampaignII/BergeResidual.lean",
+      "sha256": "34b9526e96ea74071fca6d5cb5765307d0aa01d94793c13221d01cda12c42402",
+      "verified_olean_sha256": "a96898297b0ff6e5ca9e980862ef51404684b6f764eaf946f2c785e6ac74bb96",
+      "imports": [
+        "CampaignII.BergeCrossing"
+      ]
+    },
+    "CampaignII.BergeCrossing": {
+      "source": "CampaignII/BergeCrossing.lean",
+      "sha256": "48e886456591cfd1a0acc06f87702086fdfe37f89fc8be0a958be044ad3d6839",
+      "verified_olean_sha256": "9dbaba905a943af8077b7636162218d689eb7c05adbf6841069c254c5a800dad",
+      "imports": [
+        "CampaignII.BergeIncidenceCover"
+      ]
+    },
+    "CampaignII.BergeIncidenceCover": {
+      "source": "CampaignII/BergeIncidenceCover.lean",
+      "sha256": "24c8e02d1a77433e8733c57955ef16b7b96cbb19546a43e7ef49e82f069aff09",
+      "verified_olean_sha256": "c38cae4df46c26a7c785ae7ac3f4d26f7b1757f3923484490b5d9a8081087d92",
+      "imports": [
+        "CampaignII.BergeLowerBound",
+        "CampaignII.FiniteHall",
+        "Mathlib.Data.Fintype.EquivFin",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+      ]
+    },
+    "CampaignII.FiniteHall": {
+      "source": "CampaignII/FiniteHall.lean",
+      "sha256": "917a8a64ec2976f43254bfbb23db7f47dcce6f1c0c5082d847d290552c5a9aa3",
+      "verified_olean_sha256": "5233fd91d019c1037919644261fb273a25af82d683177fe74745362274c68490",
+      "imports": [
+        "Mathlib.Data.Fintype.Basic",
+        "Mathlib.Data.Fintype.Powerset",
+        "Mathlib.Data.Set.Finite.Basic"
+      ]
+    },
+    "CampaignII.BergeLowerBound": {
+      "source": "CampaignII/BergeLowerBound.lean",
+      "sha256": "9ecf0e95cf737b7ed907e4e91d44f93de30d521b00324babd9e4078315748b18",
+      "verified_olean_sha256": "23abb47f467e1ac57fc2d6723fcfc8c606e0da37ecef37acfc1439929a99de2e",
+      "imports": [
+        "CampaignII.BergeCertificate",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+        "Mathlib.Data.Nat.Choose.Basic"
+      ]
+    },
+    "CampaignII.BergeSixDeficitAssembly": {
+      "source": "CampaignII/BergeSixDeficitAssembly.lean",
+      "sha256": "904246c822e80831a9f112191f1a9cf1f09e772c2f81655375f59cff514fdd45",
+      "verified_olean_sha256": "0846fe08133fd86aa37dce1e585849d964967d7d2147fc3d0582bb6b9aaa95ea",
+      "imports": [
+        "CampaignII.BergeParity"
+      ]
+    },
+    "CampaignII.BergeParity": {
+      "source": "CampaignII/BergeParity.lean",
+      "sha256": "d156e581601056e0c09a0cd6244dbcfdcffcb0b96ae4537e8e25be06269e6168",
+      "verified_olean_sha256": "c420a2101a9622ae8893e6c077515ee722ec3541bae87c90da3ae0ce8570ca1c",
+      "imports": [
+        "CampaignII.BergeDegreeNine"
+      ]
+    },
+    "CampaignII.BergeLeafCertificate": {
+      "source": "CampaignII/BergeLeafCertificate.lean",
+      "sha256": "3f033fae6c77d4a3da406397668e144fbbb6a90b3e712c643b3f97074a4902e7",
+      "verified_olean_sha256": "2638de4d6344f697eaefa34ea7fc78ba70698a57c572da73a7501fb26b65c50a",
+      "imports": [
+        "CampaignII.BergeBlockNumeric"
+      ]
+    },
+    "CampaignII.BergeBlockNumeric": {
+      "source": "CampaignII/BergeBlockNumeric.lean",
+      "sha256": "2b70238f9ead74a1dfdd29035a3b9996ee3190d0c68a81155c34034452ed1648",
+      "verified_olean_sha256": "4951eef1e26aeab84a02ba223c87cb0794c0718c1ab929ace0c7916bc3b3a4b7",
+      "imports": [
+        "CampaignII.BergeBlockExceptBoolean",
+        "Mathlib.Data.List.FinRange"
+      ]
+    },
+    "CampaignII.BergeBlockExceptBoolean": {
+      "source": "CampaignII/BergeBlockExceptBoolean.lean",
+      "sha256": "b5bfa47e5ced87dcfee8f10f8cb3f05be654f80a50da4d257a2c7f5b4517a2e5",
+      "verified_olean_sha256": "16a173ea7417f809c40eaf2864eb57366992f63ba85799315cbcdd015a07f46d",
+      "imports": [
+        "CampaignII.BergeBlockBoolean",
+        "CampaignII.BergeDeficientPadding"
+      ]
+    },
+    "CampaignII.BergeBlockBoolean": {
+      "source": "CampaignII/BergeBlockBoolean.lean",
+      "sha256": "27109fa6cb261f7d1af06e683f1eecf7e2e12391598dc3d2c67c3292eecd4d83",
+      "verified_olean_sha256": "548f6c0732d3153089245de547c87a5f2366cb1537a1cdf41b0114c7a1819a8a",
+      "imports": [
+        "CampaignII.BergeBlockCertificate",
+        "Mathlib.Data.List.FinRange"
+      ]
+    },
+    "CampaignII.BergeArbitrarySeedComposition": {
+      "source": "CampaignII/BergeArbitrarySeedComposition.lean",
+      "sha256": "df3e0598d45e4e8886c82663cc9584914273f12b54bbd912de2dd919f95feb2f",
+      "verified_olean_sha256": "583814d7df3942bf238827c42b1d4e757dd08d554664a22ac26b96247200209e",
+      "imports": [
+        "CampaignII.BergeArbitraryOrderBulk",
+        "CampaignII.BergeDeficitSevenCompletion",
+        "CampaignII.BergeDeficientPadding",
+        "CampaignII.BergeOldRanks"
+      ]
+    },
+    "CampaignII.BergeOldRanks": {
+      "source": "CampaignII/BergeOldRanks.lean",
+      "sha256": "56390cc24f73b976c97b1bbf5045ee61416cf188dca0c828417309a4adf17cf1",
+      "verified_olean_sha256": "e53985dafce288f8d0eb987b325af0879a60f5f9071b89de475ffa51711f7a18",
+      "imports": [
+        "CampaignII.BergeDeficientPadding",
+        "Mathlib.Data.List.FinRange"
+      ]
+    },
+    "CampaignII.BergeDeficitSevenCompletion": {
+      "source": "CampaignII/BergeDeficitSevenCompletion.lean",
+      "sha256": "5003707e57e684517f37c70a422811367668e74d881e4025ffa4456c70958345",
+      "verified_olean_sha256": "839cc477d3dcd7921d820a8199cc3f7612a1cbbd5e2e21bcfe6bd33b8da1cf57",
+      "imports": [
+        "CampaignII.BergeDeficitSevenAmbient",
+        "CampaignII.BergeUnionObstructionCount",
+        "CampaignII.BergeDeficit7",
+        "Mathlib.Data.Finset.Max",
+        "Mathlib.Algebra.BigOperators.Ring.Finset"
+      ]
+    },
+    "CampaignII.BergeUnionObstructionCount": {
+      "source": "CampaignII/BergeUnionObstructionCount.lean",
+      "sha256": "dbb12b6bd7aea63b470b01b5781432c63863285ef854ef2e4c2e2822a1744934",
+      "verified_olean_sha256": "5aa31f7a3b6ead90a0008045bd069da441b61ba275a2f653e3adf81ca30dccf5",
+      "imports": [
+        "CampaignII.BergeUnionLocal"
+      ]
+    },
+    "CampaignII.BergeUnionLocal": {
+      "source": "CampaignII/BergeUnionLocal.lean",
+      "sha256": "136bff21b4e5cfae22ec18b1f82292580f2c36f7399784c30beb63947aac92de",
+      "verified_olean_sha256": "667fd97205a83d6db7840d3e41dae376a4b56311b1eb84c1aa711b83033a380e",
+      "imports": [
+        "CampaignII.BergeUnionIndexed",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+      ]
+    },
+    "CampaignII.BergeUnionIndexed": {
+      "source": "CampaignII/BergeUnionIndexed.lean",
+      "sha256": "2b4769c25d40d7070088f28ac23d132e7db6e4df9ff7d148cb8d4a2636c8ed61",
+      "verified_olean_sha256": "d667667eb3d04e0e0a596f634ace0b6531e0f3de67e3485d7e9faddcd3790dc6",
+      "imports": [
+        "CampaignII.BergeUnionThree",
+        "Mathlib.Data.Fintype.Sigma",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Sigma"
+      ]
+    },
+    "CampaignII.BergeUnionThree": {
+      "source": "CampaignII/BergeUnionThree.lean",
+      "sha256": "ec520697bfc7b1f20e80ade607a18cd2bd5e8000b124b0331b2a424a9f29ec1c",
+      "verified_olean_sha256": "117af568f9abdb2afff8e5b3f2a9e9c469c56887672bfcb81194c82d11c4de90",
+      "imports": [
+        "CampaignII.BergeUnionCounts"
+      ]
+    },
+    "CampaignII.BergeDeficitSevenAmbient": {
+      "source": "CampaignII/BergeDeficitSevenAmbient.lean",
+      "sha256": "8e63ca5f86333376cfd3827be06389d52e0d8eaba14edc2bd9f6635c9044b097",
+      "verified_olean_sha256": "96583023ce268bf3aab7f76c83bd0dc6e5a38980912aa0df1e8dd016d943408f",
+      "imports": [
+        "CampaignII.BergeDeficitSevenIso",
+        "CampaignII.BergeCompletePadding"
+      ]
+    },
+    "CampaignII.BergeDeficitSevenIso": {
+      "source": "CampaignII/BergeDeficitSevenIso.lean",
+      "sha256": "323ac070c9c0faf0cfe6999dd9ea6bb9b0be8d19d43e8d0cde5544c9c35ff7b4",
+      "verified_olean_sha256": "fb9432c601862169314a6c372e4bbb5b374344c78fa4e715072a160143a802a2",
+      "imports": [
+        "CampaignII.BergeDeficitSevenEdges",
+        "CampaignII.BergePadding",
+        "Mathlib.Data.Fintype.EquivFin",
+        "Mathlib.Tactic.FinCases"
+      ]
+    },
+    "CampaignII.BergeDeficitSevenEdges": {
+      "source": "CampaignII/BergeDeficitSevenEdges.lean",
+      "sha256": "8e13325be3f19b3f1fbce0bb41fc26176b4f61a6e1818e21c73d177238cea0de",
+      "verified_olean_sha256": "a332ff62bbf9d8c62c8fdaa717a530695fa8bc7942616ca6ed10c8003bef7a71",
+      "imports": [
+        "CampaignII.BergeDeficitSevenProfile"
+      ]
+    },
+    "CampaignII.BergeDeficitSevenProfile": {
+      "source": "CampaignII/BergeDeficitSevenProfile.lean",
+      "sha256": "049c37bfa9f71709d1931f3ce14873d5f7ada44592b77a0a74370dce683bce7f",
+      "verified_olean_sha256": "05c7db2ce1d1d25ff21fa6a3f23002e0801190888d16ed9eeee5db57f6b473c5",
+      "imports": [
+        "CampaignII.BergeEightBlocks",
+        "CampaignII.BergeDeficientDegree"
+      ]
+    },
+    "CampaignII.BergeDeficientDegree": {
+      "source": "CampaignII/BergeDeficientDegree.lean",
+      "sha256": "a2b60045e9d790ee61eb6e6ffd31064ab313834639686f26f7e5950dbb4bef4b",
+      "verified_olean_sha256": "bba97a5df7e372063a921ed606b0878899c8920700b5d8a00f49b3c998411595",
+      "imports": [
+        "CampaignII.BergeIncidenceCover",
+        "CampaignII.BergeUnionCounts"
+      ]
+    },
+    "CampaignII.BergeEightBlocks": {
+      "source": "CampaignII/BergeEightBlocks.lean",
+      "sha256": "2b4fee59b40b28b112b5440c3aec6379c045005bd7b7e784d6ec6b275e539336",
+      "verified_olean_sha256": "dfeb488d2950963de3facfd60c639422fc56d044425bbec99a3605b3af6cb4ce",
+      "imports": [
+        "CampaignII.BergeEightFinish"
+      ]
+    },
+    "CampaignII.BergeEightFinish": {
+      "source": "CampaignII/BergeEightFinish.lean",
+      "sha256": "5a32b05ff93d3c84ef6b1c462098efe323c8af7ba170ea0ecaf84010e8fb61e0",
+      "verified_olean_sha256": "ac1115362f30ea3e54cb958aaea5dfd8df8b618b92bba125c8dd79ed349d9422",
+      "imports": [
+        "CampaignII.BergeEightDeficit"
+      ]
+    },
+    "CampaignII.BergeArbitraryOrderBulk": {
+      "source": "CampaignII/BergeArbitraryOrderBulk.lean",
+      "sha256": "2e64b0e73461cca3d40b843e32f25e07ce43edfe7f0929b54d592cb24947114c",
+      "verified_olean_sha256": "6c21adad2c0f4041aa1205f21b32fe6c5ac949fd3dcb46d44722f9c119ce2a36",
+      "imports": [
+        "CampaignII.BergeResidueMinimalPads",
+        "CampaignII.BergeSmallOrdersExact",
+        "CampaignII.BergeResidualSharpBound"
+      ]
+    },
+    "CampaignII.BergeResidualSharpBound": {
+      "source": "CampaignII/BergeResidualSharpBound.lean",
+      "sha256": "2a3ac15f1418e76deaf96e0ca64f69222405675f2e04e5c511123a3918f6ca10",
+      "verified_olean_sha256": "6b3cdf2c21a8cd7c1af5355814c20cd12025697359de8da2eee2e0b0ece10864",
+      "imports": [
+        "CampaignII.BergeArbitraryOrderReduction"
+      ]
+    },
+    "CampaignII.BergeSmallOrdersExact": {
+      "source": "CampaignII/BergeSmallOrdersExact.lean",
+      "sha256": "5715544bfee95ca4c1738a70eba1a7380c2829e50235cfaa56ee4cfb8c759a99",
+      "verified_olean_sha256": "6a86709d8015929cc8a6d82cd6948ed3eeec8eeceafafc01b17466c23b2f885c",
+      "imports": [
+        "CampaignII.BergeSmallOrderSpectrum",
+        "CampaignII.BergeSmallSeed12_16",
+        "CampaignII.BergeSmallSeed12_17",
+        "CampaignII.BergeSmallSeed12_18",
+        "CampaignII.BergeSmallSeed12_19",
+        "CampaignII.BergeSmallSeed12_21",
+        "CampaignII.BergeSmallSeed12_22",
+        "CampaignII.BergeSmallSeed12_23",
+        "CampaignII.BergeSmallSeed12_24",
+        "CampaignII.BergeSmallSeed12_25",
+        "CampaignII.BergeSmallSeed12_26",
+        "CampaignII.BergeSmallSeed12_27",
+        "CampaignII.BergeSmallSeed12_30",
+        "CampaignII.BergeSmallSeed18_30",
+        "CampaignII.BergeSmallSeed18_31",
+        "CampaignII.BergeSmallSeed18_32",
+        "CampaignII.BergeSmallSeed18_33",
+        "CampaignII.BergeSmallSeed18_34",
+        "CampaignII.BergeSmallSeed18_35"
+      ]
+    },
+    "CampaignII.BergeSmallSeed18_35": {
+      "source": "CampaignII/BergeSmallSeed18_35.lean",
+      "sha256": "718b43fd840b71b5526568eab4639e90a90e55ecde0a73c1386e7440eb1ed56a",
+      "verified_olean_sha256": "351ab0acee465d3e0071ed0febfa1c7b6d0f2518d1cff1a29b641e419d087215",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed18_34": {
+      "source": "CampaignII/BergeSmallSeed18_34.lean",
+      "sha256": "ab4a61e4f41d22ceeb839a60eb634c667b7ed084b036feb4588e209f6ac08306",
+      "verified_olean_sha256": "5ee1e093181b781f94f7763ce281c693bf4f5e8d9873721aaf572ea4b8a8dcf2",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed18_33": {
+      "source": "CampaignII/BergeSmallSeed18_33.lean",
+      "sha256": "fb1becdfea6e557f1430221f835322b89260e9af465e047427d15e8d24269fb6",
+      "verified_olean_sha256": "36bd387ca0fb06e8ad5a47da3b231b98ec303c8074d9c9ccb95b948773449d40",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed18_32": {
+      "source": "CampaignII/BergeSmallSeed18_32.lean",
+      "sha256": "f9604ecba96056029832fa154effa051eb2217ddd757db316322b7742ed8eadd",
+      "verified_olean_sha256": "7f64bf0788ce288ee34eecab2a1c719239943be46bdcb21a651d92c94c0e94e5",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed18_31": {
+      "source": "CampaignII/BergeSmallSeed18_31.lean",
+      "sha256": "35dd014414096bfac679b4aca683e57f0e7bcaba59fdf842f16cc0e6c3704c1a",
+      "verified_olean_sha256": "c18c60f9f91cf89ec8b456be94d5cb1a5ab8c786b75ec4bf2049372b4949c5a5",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed18_30": {
+      "source": "CampaignII/BergeSmallSeed18_30.lean",
+      "sha256": "21080c27434a8d4afd0ff2e97efce4f474b0040a2c22458c1ba56b961117b670",
+      "verified_olean_sha256": "31151900c87459b0218f656c09e9a71113d0c21d1fc283c3662e4859c9ca1da9",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_30": {
+      "source": "CampaignII/BergeSmallSeed12_30.lean",
+      "sha256": "540fc1bfcf0e7ba4d9c4cf9f0ba2ba178682324432e75ed8ea37ae99bd0deab9",
+      "verified_olean_sha256": "d5303fbdd3f4fcd01b6d9c53784ddaff33bbc4d8861ad5ab86c1631780026617",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_27": {
+      "source": "CampaignII/BergeSmallSeed12_27.lean",
+      "sha256": "d517b2af7dd5754afc22db46fff433bca87fe948f8041a96cebfc0d7bd87bff4",
+      "verified_olean_sha256": "70e81e4c98699121e1e152709c6fa4aeaa2ef445d2453425b08a91f035ad8ba2",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_26": {
+      "source": "CampaignII/BergeSmallSeed12_26.lean",
+      "sha256": "ce6b80b8fa40c123e3f83423a687b11cda89299c9cb8c523b2953abd1664496b",
+      "verified_olean_sha256": "cd987d24f9cdb5c40a709720f1d0a1d9eb6084ef4edd1b648839f1b9c9b09fb0",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_25": {
+      "source": "CampaignII/BergeSmallSeed12_25.lean",
+      "sha256": "4eb0b600115fedfd849d09a5a5a6dc0c1b9cb21c86f2bacd7205304d2ef45619",
+      "verified_olean_sha256": "079d8cc0e6234548ec467829ce0af5d30ed44ac695b5ba8530940089047c4c7e",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_24": {
+      "source": "CampaignII/BergeSmallSeed12_24.lean",
+      "sha256": "2cbe15e8173ae107600d72f6cf8db58ad2492a25fedb4d1461505c1d8affd51a",
+      "verified_olean_sha256": "d9d0d05d419ef05824342eb44c39c70615efd3d53c8fc17b9b1ea8f0acc78866",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_23": {
+      "source": "CampaignII/BergeSmallSeed12_23.lean",
+      "sha256": "018ab02efb5f0dacc9fe8c33d3441dd11f84636e54b59326e767957d943cdee3",
+      "verified_olean_sha256": "cd9671f1164c6a0f8be9a84cbe8f45f86ae5dcc623a7a2e05a459b217a765d1c",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_22": {
+      "source": "CampaignII/BergeSmallSeed12_22.lean",
+      "sha256": "6bd5de8d3b088185d9ae0fb997412d128454d66f58d8bcd09aef203c7ad303be",
+      "verified_olean_sha256": "a1d5ebb6c98cf24a72739182b815987f44b9c3da1031cbedaa5c0a4f6a71a4f1",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_21": {
+      "source": "CampaignII/BergeSmallSeed12_21.lean",
+      "sha256": "eaba9f8429029571a57b6cdc9e31be0904e0edfcbedf16d4b9a0ca81520f0500",
+      "verified_olean_sha256": "fd293dafd3a78dedfbf68206133e0e8e701f4b0f3e8404d015cdb06b71f278a8",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_19": {
+      "source": "CampaignII/BergeSmallSeed12_19.lean",
+      "sha256": "6c7c0b377fc992688c8713f48ce181c4172ecd7930fd61be65a926fbdc59fccc",
+      "verified_olean_sha256": "e53ab3edf2ccee4bd2e58e93ded00a24933da182f3a89b4a7c75cf7ce4527d0e",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_18": {
+      "source": "CampaignII/BergeSmallSeed12_18.lean",
+      "sha256": "653125dc4de4977f7ef65b006ce8738db108f24f124c05f3913843c06c3f2c36",
+      "verified_olean_sha256": "bd5e4395ac3251578ec7d0d9c0a6abd77c2324ae2c36ef6718a01f17685cdd66",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_17": {
+      "source": "CampaignII/BergeSmallSeed12_17.lean",
+      "sha256": "681960196f0e0fd45b133ac2b3dc7bd711385d758ee92c78dbacc721a52cfac4",
+      "verified_olean_sha256": "92b6bdceec7cf33188d4ba490c86cbe0a3658c23b2e407c1deb7c5cee74f74a3",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallSeed12_16": {
+      "source": "CampaignII/BergeSmallSeed12_16.lean",
+      "sha256": "74792557825b77a5cb1eb7e5350a0fea9c3f823fe1ec50fb4212f343cd222f2c",
+      "verified_olean_sha256": "523cd633fa36559ad1f1b63187d14b07453c39e91c3590f82e269a8dd8dc5710",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergePositiveBridge"
+      ]
+    },
+    "CampaignII.BergeSmallOrderSpectrum": {
+      "source": "CampaignII/BergeSmallOrderSpectrum.lean",
+      "sha256": "cd04bc27bba32eef035b03378393cb9b7544ddb25d233113e1ad4d6024aba154",
+      "verified_olean_sha256": "9ffa48c24b79348ec0c393b0bb0fd756a306fa45dd91376c195766a6e27efed7",
+      "imports": [
+        "CampaignII.BergeExactSpectrum",
+        "CampaignII.BergeBottomCoverage"
+      ]
+    },
+    "CampaignII.BergeBottomCoverage": {
+      "source": "CampaignII/BergeBottomCoverage.lean",
+      "sha256": "9613dec8611c0d161d27e13508d5c5a7a4a380490fe648b8bab3611d914eaee8",
+      "verified_olean_sha256": "5dc984b4b1c8743bba61eec3b0c2febd8549adcbbbabb82d7c297e558b712828",
+      "imports": [
+        "CampaignII.BergeBottomSeeds"
+      ]
+    },
+    "CampaignII.BergeBottomSeeds": {
+      "source": "CampaignII/BergeBottomSeeds.lean",
+      "sha256": "52e64f99cf1a2f18066882d6929ae952ac23bd584bf27baf0b9d833b68b7fe1b",
+      "verified_olean_sha256": "ebc342bf083aa2f1a087d44b0cc41db4fb216162c29711a2aca1302d2c55219e",
+      "imports": [
+        "CampaignII.BergeBottomSeed1",
+        "CampaignII.BergeBottomSeed2",
+        "CampaignII.BergeBottomSeed3",
+        "CampaignII.BergeBottomSeed4",
+        "CampaignII.BergeBottomSeed5",
+        "CampaignII.BergeBottomSeed6",
+        "CampaignII.BergeBottomSeed7",
+        "CampaignII.BergeBottomSeed8",
+        "CampaignII.BergeBottomSeed9"
+      ]
+    },
+    "CampaignII.BergeBottomSeed9": {
+      "source": "CampaignII/BergeBottomSeed9.lean",
+      "sha256": "fdf4697fdcb5fa055a1f79c56bcd8208102deaa504bb1079b73c21e7955ae1cf",
+      "verified_olean_sha256": "a31f5dc63f744f7db93e22e397172494207984c25e55d47a195f68f80079cc65",
+      "imports": [
+        "CampaignII.BergeBottomSeed9A",
+        "CampaignII.BergeBottomSeed9B"
+      ]
+    },
+    "CampaignII.BergeBottomSeed9B": {
+      "source": "CampaignII/BergeBottomSeed9B.lean",
+      "sha256": "5da85fd132dd0ca5370a4a336e24ba486132f6ce2c807fdcfa9bef000dfa66fa",
+      "verified_olean_sha256": "cbf3285b4f6551cc2b3213c1bb381f21ac2963ea4dd0c7969f6c6971e62547be",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBlockFast": {
+      "source": "CampaignII/BergeBlockFast.lean",
+      "sha256": "db4846aa5dc8c9ce8609f06ad5f569cc5440c60fa4bd4aabeca274f9cf6cf96f",
+      "verified_olean_sha256": "b3cc1668f7a56624c4a0ccab5eee3fc1dae8f3fc2a9b167b0fe2a5e2110156fd",
+      "imports": [
+        "CampaignII.BergeBlockNumeric"
+      ]
+    },
+    "CampaignII.BergeBottomSeed9A": {
+      "source": "CampaignII/BergeBottomSeed9A.lean",
+      "sha256": "e6d96117a6f3e2d143806a63c22550befd63dc0cc28c09a3d81f64f37b19f1aa",
+      "verified_olean_sha256": "3fc939874efb163cefe1f72817d552bcdd318625618e5d744a45743268edeb01",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed8": {
+      "source": "CampaignII/BergeBottomSeed8.lean",
+      "sha256": "dc06d5c75b55ee73138cd32ff050b8e664b4d79307df4877d8c162238e8b601d",
+      "verified_olean_sha256": "78e69ddee15da6026d24290971ce028cf7d0f64742bbc3f38bb138341e9c0ad0",
+      "imports": [
+        "CampaignII.BergeBottomSeed8A",
+        "CampaignII.BergeBottomSeed8B"
+      ]
+    },
+    "CampaignII.BergeBottomSeed8B": {
+      "source": "CampaignII/BergeBottomSeed8B.lean",
+      "sha256": "bd97bb77104fbb30797d624ad2d2f2fc531b3d803f0a2bc153a2c674a02f8eec",
+      "verified_olean_sha256": "058f19caff374ed93ad4342861373edfdb63f5aa6e74a7a17736e6c70981af4f",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed8A": {
+      "source": "CampaignII/BergeBottomSeed8A.lean",
+      "sha256": "5ee0ae0e07f28d67e3560cb10c6c3555a3f2b0300cd262e35d13e05ac6501bb5",
+      "verified_olean_sha256": "f405f19cb3e3df1a31a1a7a8b336d94614da589b88318c97e61488aa1c23f2c4",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed7": {
+      "source": "CampaignII/BergeBottomSeed7.lean",
+      "sha256": "8d645e05b2dd5b806bf9ffdcdea7b134e6ad3fa806ac6445b907687c23f51187",
+      "verified_olean_sha256": "6a83fb288c494d5af96facbb02b5a262674aa5bed19abaf82d6dc877a6ff04fb",
+      "imports": [
+        "CampaignII.BergeBottomSeed7A",
+        "CampaignII.BergeBottomSeed7B"
+      ]
+    },
+    "CampaignII.BergeBottomSeed7B": {
+      "source": "CampaignII/BergeBottomSeed7B.lean",
+      "sha256": "30e530cdb07874cbe92ad32ef95454f8d14564b4dffcfe13897323dd7920afc5",
+      "verified_olean_sha256": "b4a5d2a708a1a12991c4a59eb4efb7a4ce735325051e9e6523f66a77f840a46b",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed7A": {
+      "source": "CampaignII/BergeBottomSeed7A.lean",
+      "sha256": "ac500ab7c9553829b76c88dfea5e340a8c732187e20d333a835ab00ec57b32ac",
+      "verified_olean_sha256": "f7cb1d9bea539fcb6e76bcc19ceb51e76d52138e4fe202ad324844044e80831b",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed6": {
+      "source": "CampaignII/BergeBottomSeed6.lean",
+      "sha256": "a72a7923db73727fbe86e45317ed8598c06d72971cbfa90fcca22eff57526c5f",
+      "verified_olean_sha256": "a96f8f2d5131f657b8cbd3bd1d3a3ad8f0a846d27377823ebc08f379c9f81d28",
+      "imports": [
+        "CampaignII.BergeBottomSeed6A",
+        "CampaignII.BergeBottomSeed6B"
+      ]
+    },
+    "CampaignII.BergeBottomSeed6B": {
+      "source": "CampaignII/BergeBottomSeed6B.lean",
+      "sha256": "5651c47b6125b466910806e96bfc1ca1150239b8e244db374a633f3541201ab5",
+      "verified_olean_sha256": "91340fa8a8432bdff77ea5113b30d11fa4e03e454e8686be8aea24b5b8f99b5d",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed6A": {
+      "source": "CampaignII/BergeBottomSeed6A.lean",
+      "sha256": "c0388778cb51c6dd5c35df5cf601abe7bb7ca2f294962c014c8eddc9cbc84b58",
+      "verified_olean_sha256": "bd4c8f57a917214022ed241ab35305786daa48f503a8421fb28cff035321296a",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed5": {
+      "source": "CampaignII/BergeBottomSeed5.lean",
+      "sha256": "19ae79dfd7f235046c204297df58eddf1297c7b650b9eec80aa04d931d09540a",
+      "verified_olean_sha256": "098fec6f092ce45f0cea1a7f434a99ff8d80c56d7de6720e8bfb4feba73102e8",
+      "imports": [
+        "CampaignII.BergeBottomSeed5A",
+        "CampaignII.BergeBottomSeed5B"
+      ]
+    },
+    "CampaignII.BergeBottomSeed5B": {
+      "source": "CampaignII/BergeBottomSeed5B.lean",
+      "sha256": "caa6cfc0cb03eff36b094fd4b7b42256017aa08e215e180e930940b2e003630f",
+      "verified_olean_sha256": "4261e420c3815b6d5987ee4c74872331020a9220898b1e98565808c023f50311",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed5A": {
+      "source": "CampaignII/BergeBottomSeed5A.lean",
+      "sha256": "7f8abfa9c218e59fbead04d1d29f4c02c033adbdf1802ae1f926627d82cd452e",
+      "verified_olean_sha256": "d120ddd68733d4576441fbe331ba62045842e6362260b1e75b525ebe21063e00",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed4": {
+      "source": "CampaignII/BergeBottomSeed4.lean",
+      "sha256": "015353e64ef967dc37dacc393cce7deb1061afa01b6d0ea98ba165fb30b4bfbc",
+      "verified_olean_sha256": "677678bdd296f1145860bac8cb442c3aecd8a8f5b3c8016db1197f1cff109aa8",
+      "imports": [
+        "CampaignII.BergeBottomSeed4A",
+        "CampaignII.BergeBottomSeed4B"
+      ]
+    },
+    "CampaignII.BergeBottomSeed4B": {
+      "source": "CampaignII/BergeBottomSeed4B.lean",
+      "sha256": "8ffdc3083615738ad58265374c1b17d899164876fea130ae5195d05c69acd397",
+      "verified_olean_sha256": "61b6a799413a5b94ed23522639adc4da4b0821dc039fda74fd6f4af0b84fb442",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed4A": {
+      "source": "CampaignII/BergeBottomSeed4A.lean",
+      "sha256": "c95f46985ca73656bb1c1aff3e7e521221c202875f2a985fcecb187b2c65450b",
+      "verified_olean_sha256": "913e426859d0694e26af9a2ebb4b878a5d5adae4e5b3f20abaec88addd455acb",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeBottomSeed3": {
+      "source": "CampaignII/BergeBottomSeed3.lean",
+      "sha256": "404531a2ee6002e274a52fd2f9d522282c11a687ce37c69299a239d30ce166c7",
+      "verified_olean_sha256": "0f51f92505532b5070b79a0c3c95390e449373ee12a48934f6fac58bf9c7c94c",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockNumeric"
+      ]
+    },
+    "CampaignII.BergeBottomSeed2": {
+      "source": "CampaignII/BergeBottomSeed2.lean",
+      "sha256": "a1826c927fa3b4d8590c91308c2f2898f9234c01a494b80ae466115598e023be",
+      "verified_olean_sha256": "f08325f660f15a6d0461e844bc7b236cade95aa0f0c50b7c373c632f2450bda3",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockNumeric"
+      ]
+    },
+    "CampaignII.BergeBottomSeed1": {
+      "source": "CampaignII/BergeBottomSeed1.lean",
+      "sha256": "383053366b53e39be4fe9c5a4d6b816b4d2823bb6ba646b2289b10b4e7dc68d8",
+      "verified_olean_sha256": "6b22c82412a4574549fae74de06438f033d7e210bc75ad0df66dae0d566b26b4",
+      "imports": [
+        "CampaignII.BergeSparsePadding",
+        "CampaignII.BergeBlockNumeric"
+      ]
+    },
+    "CampaignII.BergeExactSpectrum": {
+      "source": "CampaignII/BergeExactSpectrum.lean",
+      "sha256": "06e68bf421651e72cbc468a73da15c76976164130b89c6ab59b1548daf20cef9",
+      "verified_olean_sha256": "ab906876ff4c3667c9717914507c93a4be07f118bb2f99df5c6c5e6010ef81d4",
+      "imports": [
+        "CampaignII.BergeEightConclusion",
+        "CampaignII.BergePositiveSpectrum"
+      ]
+    },
+    "CampaignII.BergePositiveSpectrum": {
+      "source": "CampaignII/BergePositiveSpectrum.lean",
+      "sha256": "62cec02bece6f4df272e8327c2ae3710c6b1e3fe0b8035e79730384db78c72ae",
+      "verified_olean_sha256": "611ca0f79a3c106e96ebfffae8e28a6b28cdc794f5daa76c4127ee5eec27f44d",
+      "imports": [
+        "CampaignII.BergeBottomSeeds",
+        "CampaignII.BergeUpperSeeds"
+      ]
+    },
+    "CampaignII.BergeUpperSeeds": {
+      "source": "CampaignII/BergeUpperSeeds.lean",
+      "sha256": "9af291ad67bfae4b01fd4853459c4e0f503d5099f3da5ab07c897aa155c8df59",
+      "verified_olean_sha256": "47ede6aa5852c09801cc397e99f8a53cb93b79d301203cf872b8cd59cccbd6ea",
+      "imports": [
+        "CampaignII.BergeUpperSeed10",
+        "CampaignII.BergeUpperSeed14",
+        "CampaignII.BergeUpperSeed16",
+        "CampaignII.BergeUpperSeed18",
+        "CampaignII.BergeUpperSeed25",
+        "CampaignII.BergeOldRanks"
+      ]
+    },
+    "CampaignII.BergeUpperSeed25": {
+      "source": "CampaignII/BergeUpperSeed25.lean",
+      "sha256": "e81faed130f1e905edb9e9fa8d1e49ec73c0598f9c847c932dec4726909b3a34",
+      "verified_olean_sha256": "78f4d17d998112fd4729fb312097c298a5c01897c7d06f2da3d1a3ae17416553",
+      "imports": [
+        "CampaignII.BergeUpperSeed25A",
+        "CampaignII.BergeUpperSeed25B"
+      ]
+    },
+    "CampaignII.BergeUpperSeed25B": {
+      "source": "CampaignII/BergeUpperSeed25B.lean",
+      "sha256": "e152ebadd6df60c7bc531a99ed7602e63c96c0a1cd8ca1d35b11647dab28c063",
+      "verified_olean_sha256": "d231dd8c43b5553af1d9f9254a0b7a7866595d4758af4f03290ac752144741c0",
+      "imports": [
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeUpperSeed25A": {
+      "source": "CampaignII/BergeUpperSeed25A.lean",
+      "sha256": "f4aa47945eb4c70a3488393bc9e8329e8a513354c8079aa628e38c9ba7c674b0",
+      "verified_olean_sha256": "2256d0062f8d82a7b22c4e84590100cd0068daace7b0ee8d4a80ab20d2f7536c",
+      "imports": [
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeUpperSeed18": {
+      "source": "CampaignII/BergeUpperSeed18.lean",
+      "sha256": "e244e28d3b9409536c6c8278c15a3c4eb9a5c081cf2c859bf5428dd2fb2e6c7e",
+      "verified_olean_sha256": "cc184040171b23e534e521402c0ced0bada8d13fbf84d85d47a9b241b0da9b21",
+      "imports": [
+        "CampaignII.BergeUpperSeed18A",
+        "CampaignII.BergeUpperSeed18B"
+      ]
+    },
+    "CampaignII.BergeUpperSeed18B": {
+      "source": "CampaignII/BergeUpperSeed18B.lean",
+      "sha256": "e4af7c4d56b71065b46cfea5a087dc8b8ff38108ec6ceff51c7f52eece469107",
+      "verified_olean_sha256": "74f8b7cbc04e9ecdbe84755cfa8e24541c73f1c641dcddf909857c709dfc1edd",
+      "imports": [
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeUpperSeed18A": {
+      "source": "CampaignII/BergeUpperSeed18A.lean",
+      "sha256": "01e02bd22503faefc812147d1406756c43782a93fd197b0ebff5c410e047af55",
+      "verified_olean_sha256": "fb5eb07d7ca942d296bd4df6a4333be77912347e25ba507da63048b66508a805",
+      "imports": [
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeUpperSeed16": {
+      "source": "CampaignII/BergeUpperSeed16.lean",
+      "sha256": "67be4b2d11e5ad10e42c336a3cc3f47a60e7376134b76ba954ca7ae574404433",
+      "verified_olean_sha256": "feccda004c006860075c3a429e0ccc8bd64d15085ec2fc8ea3ba4116f4533707",
+      "imports": [
+        "CampaignII.BergeUpperSeed16A",
+        "CampaignII.BergeUpperSeed16B"
+      ]
+    },
+    "CampaignII.BergeUpperSeed16B": {
+      "source": "CampaignII/BergeUpperSeed16B.lean",
+      "sha256": "e029cbe28dc30da0045529c23920389634a07f435404c2afdac6d6b5bbcbfe34",
+      "verified_olean_sha256": "2123fd962613f2cb28868941e9c4db8011f3a224ec91cd9171a9bb6769a9621b",
+      "imports": [
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeUpperSeed16A": {
+      "source": "CampaignII/BergeUpperSeed16A.lean",
+      "sha256": "c766397c24e8cc8c583d6395ae65bd4c898eb5cdec09a5bf0e5457321fa5d511",
+      "verified_olean_sha256": "910fae96e52f23a91b3118cb4514586755187ee424555f219c0675166fe54960",
+      "imports": [
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeUpperSeed14": {
+      "source": "CampaignII/BergeUpperSeed14.lean",
+      "sha256": "2921c476c8f699dbd5435a8a23b9287f214326330f917ab6c968797b7da6ab30",
+      "verified_olean_sha256": "3bc7f151e0b4e20abaf064c9b300843146d00e99fb1db99385e96b28685be143",
+      "imports": [
+        "CampaignII.BergeUpperSeed14A",
+        "CampaignII.BergeUpperSeed14B"
+      ]
+    },
+    "CampaignII.BergeUpperSeed14B": {
+      "source": "CampaignII/BergeUpperSeed14B.lean",
+      "sha256": "e271015f8c1a44a74014bffa8d40bb16cc37e66074a08db33f437402d27d9028",
+      "verified_olean_sha256": "ade9ec78d8c2b6dce1d959d43a2beae45a1e66b71eec321e939f74b6a2dec8c9",
+      "imports": [
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeUpperSeed14A": {
+      "source": "CampaignII/BergeUpperSeed14A.lean",
+      "sha256": "1b907f0558c47c925ea80b01777665673aefa2a61f423a4c1990fc30afe0f0db",
+      "verified_olean_sha256": "7dc64970612b0de1dcea9f4588eed5f54fbe8a021ae6018ccb15365afd09f768",
+      "imports": [
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeUpperSeed10": {
+      "source": "CampaignII/BergeUpperSeed10.lean",
+      "sha256": "39e411c43f5279cf990d1042b015863ced62a92bf9d73d2a57a054c59d326267",
+      "verified_olean_sha256": "f40f9630ad02c0ebb3504b509ff62aa54a3acfac59cfb05e1256607696a9b0f5",
+      "imports": [
+        "CampaignII.BergeUpperSeed10A",
+        "CampaignII.BergeUpperSeed10B"
+      ]
+    },
+    "CampaignII.BergeUpperSeed10B": {
+      "source": "CampaignII/BergeUpperSeed10B.lean",
+      "sha256": "3cff79ebd6c13a26d2b41e60225179c9bb77359e0c0d5f9fe803f54568a3d874",
+      "verified_olean_sha256": "ce0a6cdd30b2502472339342759b55aac2f50fac72dc94573dde0d2c5f937999",
+      "imports": [
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeUpperSeed10A": {
+      "source": "CampaignII/BergeUpperSeed10A.lean",
+      "sha256": "5490013b8c361848150a00574ab2edf3dcd8647a6e15cd0514298a6f69c6614a",
+      "verified_olean_sha256": "71512d54511b7637ca3051baed181ce1c28a0b984ab765b4bfb8e540a2674753",
+      "imports": [
+        "CampaignII.BergeBlockFast"
+      ]
+    },
+    "CampaignII.BergeEightConclusion": {
+      "source": "CampaignII/BergeEightConclusion.lean",
+      "sha256": "8132fe2c94159f9ca85646f8d7dae72fcd401cff33566c4c305ec968a0d93739",
+      "verified_olean_sha256": "2cf62210bb21a63ea8103b55e7de5e5ea54af46f4e31bd42cf4d00ec6b4b9124",
+      "imports": [
+        "CampaignII.BergeEightBlocks"
+      ]
+    },
+    "CampaignII.BergeResidueMinimalPads": {
+      "source": "CampaignII/BergeResidueMinimalPads.lean",
+      "sha256": "1ffb49acdd26bd5c0401bdb0a7fd7c49199092425e88e3d969293a62736bc217",
+      "verified_olean_sha256": "9c8f2d1fa24d418e57d04a83e40049236b21c63f8e4ad80d3c2f115ea9eaf1b7",
+      "imports": [
+        "CampaignII.BergeLeafCertificate",
+        "CampaignII.BergeArbitraryOrderReduction"
+      ]
+    },
+    "CampaignII.BergeSmallOrderConstraints": {
+      "source": "CampaignII/BergeSmallOrderConstraints.lean",
+      "sha256": "e8333039d7ebbae5a720cb7f17aa7d186675367c78aa4de667f22e50f30cadcd",
+      "verified_olean_sha256": "59df9bdfdbfc7c1b2583f8a4de6ccdfcd37dd43a5bf2376b9b9007051fd33508",
+      "imports": [
+        "CampaignII.BergeArbitraryOrderReduction",
+        "CampaignII.BergeEightBlocks"
+      ]
+    },
+    "CampaignII.BergeLocalRegularNine": {
+      "source": "CampaignII/BergeLocalRegularNine.lean",
+      "sha256": "3e4829ecc6cab7c6579008dffffba51d6ef4ae5d61c2d66bbe77b81fb2341a9d",
+      "verified_olean_sha256": "bd4d7c74f3101e2dc44726389bf8a6090c3244f453724b6404964cc05f3372ca",
+      "imports": [
+        "CampaignII.BergeLowDefectBand"
+      ]
+    },
+    "CampaignII.BergeNineEightComplete": {
+      "source": "CampaignII/BergeNineEightComplete.lean",
+      "sha256": "396e165ff3e7f93ba94bed42ac9c2d9e6f5183552a5917b8e1e94b69336a7c99",
+      "verified_olean_sha256": "b4bd1e124de9b4e7e66a78763167483230ad8cb0131b63823859f523e2ecaecd",
+      "imports": [
+        "CampaignII.BergeNineEightSpokeProfile",
+        "CampaignII.BergeNineEightCover"
+      ]
+    },
+    "CampaignII.BergeNineEightCover": {
+      "source": "CampaignII/BergeNineEightCover.lean",
+      "sha256": "2b8b8ba132f7f1198357697d49b2b6aa1fbf724f854243a07981386eeeec2128",
+      "verified_olean_sha256": "2b221a2d7636b363b737833d65656835406b21b0e3dd31648fe062eafe1d912b",
+      "imports": [
+        "CampaignII.BergeNineEightExteriorBudget"
+      ]
+    },
+    "CampaignII.BergeNineEightExteriorBudget": {
+      "source": "CampaignII/BergeNineEightExteriorBudget.lean",
+      "sha256": "7103d87946d28d9fa027cbb53e95d07c0b7fb0f9117334b1c8058989aed57a60",
+      "verified_olean_sha256": "02b15fe6f7c5f6afd96e2a17ced7bdcb62e7ca5afca8a0f64ff580dd0f189e11",
+      "imports": [
+        "CampaignII.BergeNineEightCrossingBudget"
+      ]
+    },
+    "CampaignII.BergeNineEightCrossingBudget": {
+      "source": "CampaignII/BergeNineEightCrossingBudget.lean",
+      "sha256": "cba8477d0c59f6b6f548fbfabf5b33481eddd70bb66dc1b247b9849301d4043a",
+      "verified_olean_sha256": "a82f304921dd4298b388f0d840cbdda6548a5a3bd8df24494524e5b199f5d168",
+      "imports": [
+        "CampaignII.BergeNineAnalyticHigh",
+        "CampaignII.BergeRootTransport"
+      ]
+    },
+    "CampaignII.BergeRootTransport": {
+      "source": "CampaignII/BergeRootTransport.lean",
+      "sha256": "806fda5ee339faf1bae31f0b1b6a8e998f7654014f5a19481f01c3878b9cc18d",
+      "verified_olean_sha256": "7d7c4dfe9275b1638a2aafd9d876f251cd62f37e6e42d4187b4f28f2fbcfd84d",
+      "imports": [
+        "CampaignII.BergeRootNormalization"
+      ]
+    },
+    "CampaignII.BergeRootNormalization": {
+      "source": "CampaignII/BergeRootNormalization.lean",
+      "sha256": "c2b451de0069ee53cba3d120c057542ce11c38b3855646a01d907b21c95d30e6",
+      "verified_olean_sha256": "cefdd96261c70558837b256fa34d2ff4a29084bc76614c40a7329823ddcee071",
+      "imports": [
+        "CampaignII.BergeRootLabeling",
+        "Mathlib.Tactic.FinCases"
+      ]
+    },
+    "CampaignII.BergeRootLabeling": {
+      "source": "CampaignII/BergeRootLabeling.lean",
+      "sha256": "6edfca0948f1d3663ae34b7fad827a2800eed5a141827dc661303b8358700917",
+      "verified_olean_sha256": "dc6f0b116332beb824402bc903a5dae03ef4b325e1415e7ea0fdb0359a256d0c",
+      "imports": [
+        "CampaignII.BergeSmallTargetBlockReduction",
+        "Mathlib.Data.Fintype.Sum"
+      ]
+    },
+    "CampaignII.BergeSmallTargetBlockReduction": {
+      "source": "CampaignII/BergeSmallTargetBlockReduction.lean",
+      "sha256": "8e5fa51b3a16a8464f2a176ba65f217873e82b258888ada0ef1ba79c83fe2d34",
+      "verified_olean_sha256": "c6fdd0e0effec86af2ed83ee122910d475d2cb061d70fcd54cfc9f59e17e1a46",
+      "imports": [
+        "CampaignII.BergeSmallOrderConstraints"
+      ]
+    },
+    "CampaignII.BergeNineEightSpokeProfile": {
+      "source": "CampaignII/BergeNineEightSpokeProfile.lean",
+      "sha256": "2fd423ffc84f047c3da2a8b26837d912a05d643bb36f5f279600e88a02dd64a7",
+      "verified_olean_sha256": "4264c9d7808d815a2fe8cc98561ed7e9199e60851133f3105249e0c31f66aa5a",
+      "imports": [
+        "CampaignII.BergeNineEightCharges"
+      ]
+    },
+    "CampaignII.BergeNineEightCharges": {
+      "source": "CampaignII/BergeNineEightCharges.lean",
+      "sha256": "d87f62c23643de22e0007e9bc7227aa75689ef375a70b02bfb5aa806b7225b44",
+      "verified_olean_sha256": "2505f4f729825d3956466e0b239701ebc61c46aca2d5f60caf28f6bcc2c12629",
+      "imports": [
+        "CampaignII.BergeNineEightExteriorBudget"
+      ]
+    },
+    "CampaignII.BergeSpectrumTwoObligations": {
+      "source": "CampaignII/BergeSpectrumTwoObligations.lean",
+      "sha256": "3a911da97c05fbc44ad6f221e2ad34abbc6820691d99172e85d93a8fdb920ed1",
+      "verified_olean_sha256": "e63e1e3e0f0374f92f61a51bd326b500cb789d8005d9bb0cf6398a66ad38976f",
+      "imports": [
+        "CampaignII.BergeSpectrumThreeObligations",
+        "CampaignII.BergeNineAnalyticHigh",
+        "CampaignII.BergeNineTwentyTwoAnalytic",
+        "CampaignII.BergeSmallTargetBlockReduction"
+      ]
+    },
+    "CampaignII.BergeNineTwentyTwoAnalytic": {
+      "source": "CampaignII/BergeNineTwentyTwoAnalytic.lean",
+      "sha256": "d38565cd60061e774bc6d7a6d81104b372668b230da6f2e06ae3a78a0acb5feb",
+      "verified_olean_sha256": "3da83f0186084d1fe89aa42e2046f7ee2b83d01ca89fbcd8e8b9256c24e7cc7c",
+      "imports": [
+        "CampaignII.BergeTenAnalyticExclusion"
+      ]
+    },
+    "CampaignII.BergeSpectrumThreeObligations": {
+      "source": "CampaignII/BergeSpectrumThreeObligations.lean",
+      "sha256": "f617e52662d6fa3d4eee14aaa34b36174bb42f41386a87bf09a58727afe853f4",
+      "verified_olean_sha256": "a47c556888e7063ac80e27b7ce0afbab52d9f482b5e13bb778e8b1378d0f99e0",
+      "imports": [
+        "CampaignII.BergeSpectrumFourObligations",
+        "CampaignII.BergeTenAnalyticExclusion"
+      ]
+    },
+    "CampaignII.BergeSpectrumFourObligations": {
+      "source": "CampaignII/BergeSpectrumFourObligations.lean",
+      "sha256": "ea17df435eaae0574cd90ad1e8379cae271dbe23e493dc849762726670cac837",
+      "verified_olean_sha256": "96064c6a1b0246f925f5f66d50682cc67b1e2f8b8cfdd62ac955cdfeef6429ee",
+      "imports": [
+        "CampaignII.BergeSpectrumFiveObligations",
+        "CampaignII.BergeFifteenIrregularNine",
+        "CampaignII.BergeFifteenCrossingExclusion",
+        "CampaignII.BergeFifteenIrregularReduction"
+      ]
+    },
+    "CampaignII.BergeFifteenIrregularReduction": {
+      "source": "CampaignII/BergeFifteenIrregularReduction.lean",
+      "sha256": "9d381bbd7835d94097d0da6e6c3f39422f65b9984e0ee71b9d9786c1d1986e33",
+      "verified_olean_sha256": "45a5f60b335b42ab155a026d0d3850ec812c730cf33bb6687f3107c6392b0185",
+      "imports": [
+        "CampaignII.BergeFifteenSingleBlock",
+        "CampaignII.BergeLocalRegularNine"
+      ]
+    },
+    "CampaignII.BergeFifteenCrossingExclusion": {
+      "source": "CampaignII/BergeFifteenCrossingExclusion.lean",
+      "sha256": "df4c601acf9016a2ead900763c2f679e2c115241b46671fa04509e019c618503",
+      "verified_olean_sha256": "fe3b8c48bbda5edc07eb0f739e237d0f0905a483da348c0108a6032a83029d77",
+      "imports": [
+        "CampaignII.BergeResidualSharpBound",
+        "CampaignII.BergeLocalRegularNine"
+      ]
+    },
+    "CampaignII.BergeSpectrumFiveObligations": {
+      "source": "CampaignII/BergeSpectrumFiveObligations.lean",
+      "sha256": "5cce5310064d0c8767ae3a520c603fbf74634feaf1de784daa7b169a2946dd75",
+      "verified_olean_sha256": "4f0e62affabf0946b094caceb421bdfee296d763ac4b3e5c3e4514242628f7ea",
+      "imports": [
+        "CampaignII.BergeGlobalSpectrumReduction",
+        "CampaignII.BergeSpectrumResidualDescent"
+      ]
+    },
+    "CampaignII.BergeSpectrumResidualDescent": {
+      "source": "CampaignII/BergeSpectrumResidualDescent.lean",
+      "sha256": "2f22adc28569c136fafa816492249736bef96a9648a6fcc96678a7c9b5db4cd8",
+      "verified_olean_sha256": "7e8b54f52a08345b955a918f2ac34fc1bb055cd62fbe0b97cc3381198c9ec171",
+      "imports": [
+        "CampaignII.BergeSpectrumLargeResiduals",
+        "CampaignII.BergeSpectrumLocalExclusions"
+      ]
+    },
+    "CampaignII.BergeSpectrumLocalExclusions": {
+      "source": "CampaignII/BergeSpectrumLocalExclusions.lean",
+      "sha256": "a6d657da95ed2f7cb7f7772c4c3a40fee70bf04c0ee894873a890c7b26e53ce8",
+      "verified_olean_sha256": "1965b537bce5771a03c90bead6f1c4ddf4e6d621792da90e6199075ba03629cf",
+      "imports": [
+        "CampaignII.BergeSpectrumFormula",
+        "CampaignII.BergeSmallLowerObstructions",
+        "CampaignII.BergeNextDefectExclusions"
+      ]
+    },
+    "CampaignII.BergeSmallLowerObstructions": {
+      "source": "CampaignII/BergeSmallLowerObstructions.lean",
+      "sha256": "ae36b7547009b16cfb02667e3fc70f79934c97221ee31a5124a7e021cb2fcfda",
+      "verified_olean_sha256": "8608a7f54065ba87c8b86ce4809aa07e5fd7daeb994ec14708360a0c4795a36c",
+      "imports": [
+        "CampaignII.BergeDeficitSevenProfile",
+        "CampaignII.BergeArbitraryOrderReduction"
+      ]
+    },
+    "CampaignII.BergeSpectrumFormula": {
+      "source": "CampaignII/BergeSpectrumFormula.lean",
+      "sha256": "e6f3b41cfc347db5665cc4e33136b119d3de8aa8bbb7bf406dd8369ae0e5f5ed",
+      "verified_olean_sha256": "f1d9ffc0a3fc72133eaa40c2c134d438e5bff005ab2a7b759759949ba2a6a2ff",
+      "imports": [
+        "Mathlib.Data.Nat.Choose.Basic"
+      ]
+    },
+    "CampaignII.BergeSpectrumLargeResiduals": {
+      "source": "CampaignII/BergeSpectrumLargeResiduals.lean",
+      "sha256": "17da3aea549eab5f77ac4d18e29ca5096eda5689276d585acfc20e25bf4b762b",
+      "verified_olean_sha256": "ca8f27121f418a6dd8336667f720aa189fee0dc92059cbe9ea1396d573c4464b",
+      "imports": [
+        "CampaignII.BergeNextDefectExclusions"
+      ]
+    },
+    "CampaignII.BergeGlobalSpectrumReduction": {
+      "source": "CampaignII/BergeGlobalSpectrumReduction.lean",
+      "sha256": "2dd09f0730c710d66d73216e04ec0361844dbc81bb6ceb70efbb2cd5e819dd1f",
+      "verified_olean_sha256": "63660efee8417df0039ade51eb572352682d18f7302494a633f623023977f4aa",
+      "imports": [
+        "CampaignII.BergeSpectrumFormulaPositive",
+        "CampaignII.BergeLowDefectBand"
+      ]
+    },
+    "CampaignII.BergeSpectrumFormulaPositive": {
+      "source": "CampaignII/BergeSpectrumFormulaPositive.lean",
+      "sha256": "102d0fb6fe8c8e6974d0d4e0bef9ec89fdd3ed4925233d6d176ab6b7f485c0ba",
+      "verified_olean_sha256": "466947226e79b2c421b9c555c43ee1f5f8a712768cf247d6a507644a05a13254",
+      "imports": [
+        "CampaignII.BergeSpectrumFormula",
+        "CampaignII.BergeComposedGlobal22",
+        "CampaignII.BergeSmallPositiveResidue1",
+        "CampaignII.BergeSmallPositiveResidue2",
+        "CampaignII.BergeSmallPositiveResidue3",
+        "CampaignII.BergeSmallPositiveResidue4",
+        "CampaignII.BergeSmallPositiveResidue5"
+      ]
+    },
+    "CampaignII.BergeSmallPositiveResidue5": {
+      "source": "CampaignII/BergeSmallPositiveResidue5.lean",
+      "sha256": "c8d8f1cd4c7df7240659d76abba301d99da0140fb3ef3511f9b2ee32b816ce6d",
+      "verified_olean_sha256": "84112289f64edf26fb50e49f0305eaf823db8ff85f8e160367bfba2788c6bf9d",
+      "imports": [
+        "CampaignII.BergeSmallPositiveInputs"
+      ]
+    },
+    "CampaignII.BergeSmallPositiveInputs": {
+      "source": "CampaignII/BergeSmallPositiveInputs.lean",
+      "sha256": "ed79f1a3377990997f7ddaabc4c2b590f478c2cde02f7b6d94306d0a97a1748e",
+      "verified_olean_sha256": "f836d4db5cf2a3c048dc7117726de107ee7c790e47c8d1898683be26d9d73804",
+      "imports": [
+        "CampaignII.BergeArbitrarySeedComposition",
+        "CampaignII.BergeDenseResidueSeeds10",
+        "CampaignII.BergeDenseResidueSeeds11",
+        "CampaignII.BergeDenseResidueSeeds13",
+        "CampaignII.BergeDenseResidueSeeds14A",
+        "CampaignII.BergeDenseResidueSeeds15",
+        "CampaignII.BergeDenseResidueSeeds16",
+        "CampaignII.BergeDenseResidueSeeds17",
+        "CampaignII.BergeDenseResidueSeeds7",
+        "CampaignII.BergeDenseResidueSeeds8",
+        "CampaignII.BergeDenseResidueSeeds9",
+        "CampaignII.BergeDenseResidueTargetGaps",
+        "CampaignII.BergeResidueMinimalPads",
+        "CampaignII.BergeSmallMissing10",
+        "CampaignII.BergeSmallMissing11",
+        "CampaignII.BergeSmallMissing7",
+        "CampaignII.BergeSmallMissing8",
+        "CampaignII.BergeSmallMissing9",
+        "CampaignII.BergeSmallMissingBottom15",
+        "CampaignII.BergeSmallMissingBottom16",
+        "CampaignII.BergeSmallMissingComposition",
+        "CampaignII.BergeSmallSeed12_16",
+        "CampaignII.BergeSmallSeed12_18",
+        "CampaignII.BergeSmallSeed12_19",
+        "CampaignII.BergeSmallSeed12_21",
+        "CampaignII.BergeSmallSeed12_23",
+        "CampaignII.BergeSmallSeed12_24",
+        "CampaignII.BergeSmallSeed12_25",
+        "CampaignII.BergeSmallSeed12_26",
+        "CampaignII.BergeSmallSeed12_27",
+        "CampaignII.BergeSmallSeed18_30"
+      ]
+    },
+    "CampaignII.BergeSmallMissingComposition": {
+      "source": "CampaignII/BergeSmallMissingComposition.lean",
+      "sha256": "f10c8ae5b1dc119d95c49c6299534b644e751fcbcaec8babfa46c2a6f3035edc",
+      "verified_olean_sha256": "9aed0477300996b553ec38501e1e6d162d506ec89a8a73144619dad07b6ae68f",
+      "imports": [
+        "CampaignII.BergeArbitrarySeedComposition",
+        "CampaignII.BergeSmallSeed12_23",
+        "CampaignII.BergeSmallSeed12_25",
+        "CampaignII.BergeSmallSeed12_27",
+        "CampaignII.BergeSmallMissing7",
+        "CampaignII.BergeSmallMissing8",
+        "CampaignII.BergeSmallMissing9",
+        "CampaignII.BergeSmallMissing10",
+        "CampaignII.BergeSmallMissing11"
+      ]
+    },
+    "CampaignII.BergeSmallMissing11": {
+      "source": "CampaignII/BergeSmallMissing11.lean",
+      "sha256": "1f4cd75c6f86fac6d0e1d12df77425334d1a5b56f68b90a2028c0e6023c36b38",
+      "verified_olean_sha256": "b7ecd11f5ad367901ff7fd404640f0f123a4edeb6221a3950fc5db8f6cbfeb52",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeSmallMissing10": {
+      "source": "CampaignII/BergeSmallMissing10.lean",
+      "sha256": "7ea4e9f66d61fc405e7bc1b2802eedf02e36caa2a5b29808ebd7c37da26c1975",
+      "verified_olean_sha256": "9d389606a327f552482410284608ae3bff7e299bb3e2aa08e9e0478edff93cce",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeSmallMissing9": {
+      "source": "CampaignII/BergeSmallMissing9.lean",
+      "sha256": "8c40c2079e8bd6e290f48b065b969f7459b0a6dc7dcf80a27a08fa33091d31ee",
+      "verified_olean_sha256": "928e6b46680711f5d30111dd264335d6171693d0a0358c1deb52a0dd173f90fc",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeSmallMissing8": {
+      "source": "CampaignII/BergeSmallMissing8.lean",
+      "sha256": "d2725e794034170416a15d4fed1fe09dc5aa0d95614f82088316e48aee4ad2be",
+      "verified_olean_sha256": "1639219fe25525888644700d83f69fc9537c5aea9deb5a76ea81722dc081e798",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeSmallMissing7": {
+      "source": "CampaignII/BergeSmallMissing7.lean",
+      "sha256": "703a4b8499661dec28936432d4cb8216dcd02b9db20d46f1ae67a13d60e733c6",
+      "verified_olean_sha256": "9e9f0486dd08231cab77e3add1ab6599ae75e05ab303a6a560f7d1a0c7cf9d2f",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeSmallMissingBottom16": {
+      "source": "CampaignII/BergeSmallMissingBottom16.lean",
+      "sha256": "c57c4f3abe9d00295474b760210898ef8cb6631035bc6fe2befe502a3048e64c",
+      "verified_olean_sha256": "e844374e82528bb24c9cf9c73b02b3b102c5da8cfb63cf782d1fa1a944c5a442",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeSmallMissingBottom15": {
+      "source": "CampaignII/BergeSmallMissingBottom15.lean",
+      "sha256": "bf6cf9dad0a229243a2ef80dfd3ff12331b393e944da4eb0bde034fdbb00a00c",
+      "verified_olean_sha256": "40482d63ddc8a01f5c0b8940fbf6b4bc3cdbecba034c8d79e9291a3ccbba3cea",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueTargetGaps": {
+      "source": "CampaignII/BergeDenseResidueTargetGaps.lean",
+      "sha256": "fb5eadc69cdbb8a75f89ad0da8f6c7f669e37917e2f29739862a37ce14e50b0b",
+      "verified_olean_sha256": "880f5e1b5e43f2cc2c29c2910e8f630579bb3bfca242858c4d4e23dde7c21f72",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueSeeds9": {
+      "source": "CampaignII/BergeDenseResidueSeeds9.lean",
+      "sha256": "f769938a7254265e5a2b03de03e8d00800947c34182e5f992b91f663179bf74b",
+      "verified_olean_sha256": "7771e81dcfed5b9c55267d734e2dc86eff26f1412df50d1c3b977209a332bce1",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueSeeds8": {
+      "source": "CampaignII/BergeDenseResidueSeeds8.lean",
+      "sha256": "353cd007fc3d340c0fd2af51d44a4589f78e6159b16daf3efd0406798f4abd25",
+      "verified_olean_sha256": "44281a7f6b4ba271dfcae76c834775bd04dc540b0ea3661515f4c592e7cc1a6e",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueSeeds17": {
+      "source": "CampaignII/BergeDenseResidueSeeds17.lean",
+      "sha256": "d1d6960ef84fbb06e0271ae917024018dd40f2671a7a20809519ac8f99ef2c0d",
+      "verified_olean_sha256": "8df3382fe95aab120e9e1f657ad497a989a2f5d57cd745d623f32055685c296b",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueSeeds16": {
+      "source": "CampaignII/BergeDenseResidueSeeds16.lean",
+      "sha256": "2412c92b8838fecc13e39371ea72aafbd28f4a315a3515691867c18f3720224e",
+      "verified_olean_sha256": "da78cec9e1a4295a08c4fce982c0d0eb3197414d6c425c6ac42c2437c8c0822f",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueSeeds15": {
+      "source": "CampaignII/BergeDenseResidueSeeds15.lean",
+      "sha256": "278d95117c27e82dd21574fac1e44938e50df42954e18e4151db9aaa73d0503b",
+      "verified_olean_sha256": "6471759c5fc69b5c6a6d7024547408df1b789ced53f828d16e7c0ffae5c11382",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueSeeds14A": {
+      "source": "CampaignII/BergeDenseResidueSeeds14A.lean",
+      "sha256": "7d09ecc44b021a36e984fa845621d8c272374f7ac53e33a5b265c1f11e0e3f71",
+      "verified_olean_sha256": "7ccb9b2c954aff11483572f428364f3c55aa0cd1afc1f287fe7bc3168ec4f0d0",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueSeeds13": {
+      "source": "CampaignII/BergeDenseResidueSeeds13.lean",
+      "sha256": "a951bb14c5925b44fdf3beefe213354c0541d967e4fdb8948dded7e9ff568b86",
+      "verified_olean_sha256": "129433ab62f1e99894db5b82e302ea2ad82958ae57f96da81af1a5c44d06b678",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueSeeds11": {
+      "source": "CampaignII/BergeDenseResidueSeeds11.lean",
+      "sha256": "91362ccee21a28b58188e71d35f6ccbc6afca7426525dee6a488fc6a33e9e21e",
+      "verified_olean_sha256": "02c9d3bea79ce1c585f5fb8ba2b18f833dcd5a4c53fb1721d97809b4503bcd28",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeDenseResidueSeeds10": {
+      "source": "CampaignII/BergeDenseResidueSeeds10.lean",
+      "sha256": "df3da6f7783841b9267061705e5cb04fde9a001a98be34696a73e47c18025979",
+      "verified_olean_sha256": "0146d4e63f13cee6c63c70ed8215cdf6f4008fd043e5b4be07dbaba37afb8ac9",
+      "imports": [
+        "CampaignII.BergeDenseResidueCertificate"
+      ]
+    },
+    "CampaignII.BergeSmallPositiveResidue4": {
+      "source": "CampaignII/BergeSmallPositiveResidue4.lean",
+      "sha256": "f8e94f662185599336216b385cc193b46e7ec072d8b3334f028b23c8efbbd73e",
+      "verified_olean_sha256": "f49951217f8766b40d376ad6ba0d445dfb4b5bd32336191f69beaecf1ba62cd0",
+      "imports": [
+        "CampaignII.BergeSmallPositiveInputs"
+      ]
+    },
+    "CampaignII.BergeSmallPositiveResidue3": {
+      "source": "CampaignII/BergeSmallPositiveResidue3.lean",
+      "sha256": "bdf8cc9bd4eeeaf7a9342b8e2774a8ffa3e216116970ae15c4f7411694ee00e4",
+      "verified_olean_sha256": "426b38cb5b38d8148375fd9f40b6dee79a46a6663376db4441839042ce4c2316",
+      "imports": [
+        "CampaignII.BergeSmallPositiveInputs"
+      ]
+    },
+    "CampaignII.BergeSmallPositiveResidue2": {
+      "source": "CampaignII/BergeSmallPositiveResidue2.lean",
+      "sha256": "491d6bf1f4bc65326d08272b1d746996f9fdc2fc7011ac666f89168254d7161e",
+      "verified_olean_sha256": "1186d4cea4b24bccb71c633ab9f88ed9b057771cbd9c9b975f0e0808736804b3",
+      "imports": [
+        "CampaignII.BergeSmallPositiveInputs"
+      ]
+    },
+    "CampaignII.BergeSmallPositiveResidue1": {
+      "source": "CampaignII/BergeSmallPositiveResidue1.lean",
+      "sha256": "a3457876b6c14c198ac355fc57a71f2d5b818d51e5acfbd7b0b1dba5170a1ba3",
+      "verified_olean_sha256": "e6feec809239f3627411ab87d0dd84c5bd27e4b46c679ec5cb832c387c901e95",
+      "imports": [
+        "CampaignII.BergeSmallPositiveInputs"
+      ]
+    },
+    "CampaignII.BergeComposedGlobal22": {
+      "source": "CampaignII/BergeComposedGlobal22.lean",
+      "sha256": "b9273640c909fa34ee7685248245cef69a0d6dc7108178ebc7e66ffdbb36b0c2",
+      "verified_olean_sha256": "0d4ba7733ae15724e401fd045d818b35900df1474248994b983a2103f2bfc41d",
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "CampaignII.BergeComposedResidue1",
+        "CampaignII.BergeComposedResidue2",
+        "CampaignII.BergeComposedResidue3",
+        "CampaignII.BergeComposedResidue4",
+        "CampaignII.BergeComposedResidue5",
+        "CampaignII.BergeComposedResidueLate16",
+        "CampaignII.BergeDenseResidueSeeds17",
+        "CampaignII.BergeSmallArbitraryDefect"
+      ]
+    },
+    "CampaignII.BergeSmallArbitraryDefect": {
+      "source": "CampaignII/BergeSmallArbitraryDefect.lean",
+      "sha256": "62b6bad04ed68e05775cfade119c02bd2e753b93bdf1b875cba3d7d7336a720e",
+      "verified_olean_sha256": "5501caaceeb2bfcc3d78d0f88f95c695c8f241eefb0bce7a23a9a8689fbb8796",
+      "imports": [
+        "CampaignII.BergeArbitraryOrderReduction"
+      ]
+    },
+    "CampaignII.BergeComposedResidueLate16": {
+      "source": "CampaignII/BergeComposedResidueLate16.lean",
+      "sha256": "8bb8bcc0c675ee91c7541694323fb597364993b72b28f5d4ef3e6c86c3728e0b",
+      "verified_olean_sha256": "099bf3a49e3dfe724bcf18578966b8a32dd6aee4c2cd967ed08edce7482c98d7",
+      "imports": [
+        "CampaignII.BergeArbitrarySeedComposition",
+        "CampaignII.BergeDenseResidueSeeds16"
+      ]
+    },
+    "CampaignII.BergeComposedResidue5": {
+      "source": "CampaignII/BergeComposedResidue5.lean",
+      "sha256": "a439314174cef32254d4218c84b0f9afddd654f8159394bdfda06cd7ab4a1537",
+      "verified_olean_sha256": "c1223a15839596b8bec54ef331c35d734d27c66b24584adf6b225d80140803c9",
+      "imports": [
+        "CampaignII.BergeArbitrarySeedComposition",
+        "CampaignII.BergeDenseResidueCertificate",
+        "CampaignII.BergeDenseResidueSeeds10",
+        "CampaignII.BergeDenseResidueSeeds11",
+        "CampaignII.BergeDenseResidueSeeds7",
+        "CampaignII.BergeDenseResidueSeeds8",
+        "CampaignII.BergeDenseResidueTargetGaps"
+      ]
+    },
+    "CampaignII.BergeComposedResidue4": {
+      "source": "CampaignII/BergeComposedResidue4.lean",
+      "sha256": "aeccc909a035297218fa3cc68035792252d3521746aa8bc45b7598fdadb50612",
+      "verified_olean_sha256": "a4ff0e23ea967c1b89e7a5c677aae44d46134799163fe067367c3a7b41227ddc",
+      "imports": [
+        "CampaignII.BergeArbitrarySeedComposition",
+        "CampaignII.BergeDenseResidueCertificate",
+        "CampaignII.BergeDenseResidueSeeds10",
+        "CampaignII.BergeDenseResidueSeeds7",
+        "CampaignII.BergeDenseResidueSeeds8",
+        "CampaignII.BergeDenseResidueSeeds9",
+        "CampaignII.BergeDenseResidueTargetGaps"
+      ]
+    },
+    "CampaignII.BergeComposedResidue3": {
+      "source": "CampaignII/BergeComposedResidue3.lean",
+      "sha256": "bed77696d95bb7c6d416db782064f4cdc81cc26cf5ecb6d125d6e9cc9e03cd89",
+      "verified_olean_sha256": "d36c3b3adf8800e4efb3b4c88d849545fd7aa01ff631d04498b23cfd8e494579",
+      "imports": [
+        "CampaignII.BergeArbitrarySeedComposition",
+        "CampaignII.BergeDenseResidueCertificate",
+        "CampaignII.BergeDenseResidueSeeds7",
+        "CampaignII.BergeDenseResidueSeeds8",
+        "CampaignII.BergeDenseResidueSeeds9"
+      ]
+    },
+    "CampaignII.BergeComposedResidue2": {
+      "source": "CampaignII/BergeComposedResidue2.lean",
+      "sha256": "3e9b204401c3a0dd5a2abe8bd2c99f0d262806e22d4ca04a1895f760c00f01fd",
+      "verified_olean_sha256": "b4766cee9b6a87326ae2ce870358d77a3c558766abb8fb06025d67b4766891e6",
+      "imports": [
+        "CampaignII.BergeArbitrarySeedComposition",
+        "CampaignII.BergeDenseResidueCertificate",
+        "CampaignII.BergeDenseResidueSeeds10",
+        "CampaignII.BergeDenseResidueSeeds13",
+        "CampaignII.BergeDenseResidueSeeds7",
+        "CampaignII.BergeDenseResidueSeeds8",
+        "CampaignII.BergeDenseResidueTargetGaps"
+      ]
+    },
+    "CampaignII.BergeComposedResidue1": {
+      "source": "CampaignII/BergeComposedResidue1.lean",
+      "sha256": "1ae029acc6fe6d96d922ae17b1307146a700929db1b93a3d7ed75c55b23b9c6f",
+      "verified_olean_sha256": "5added4b8efa4fb5a2e278f3cb4252dbd9c822b3ca30187724735a8a27dcb55d",
+      "imports": [
+        "CampaignII.BergeArbitrarySeedComposition",
+        "CampaignII.BergeDenseResidueCertificate",
+        "CampaignII.BergeDenseResidueSeeds10",
+        "CampaignII.BergeDenseResidueSeeds11",
+        "CampaignII.BergeDenseResidueSeeds13",
+        "CampaignII.BergeDenseResidueSeeds7",
+        "CampaignII.BergeDenseResidueTargetGaps"
+      ]
+    },
+    "CampaignII.BergeSpectrumEightExclusion": {
+      "source": "CampaignII/BergeSpectrumEightExclusion.lean",
+      "sha256": "b6a1443c699ca7b0dbf493e6152e19ff7bd14ff7747d21e5960d3e8d5672e266",
+      "verified_olean_sha256": "0ac6d034fb378b2261c1f10a08836bbe2fcf7fef4f046ac811ee16ff97d1153e",
+      "imports": [
+        "CampaignII.BergeSpectrumTwoObligations",
+        "CampaignII.BergeCanonicalRootMasks",
+        "CampaignII.BergeN8T0LiteralRoot",
+        "CampaignII.BergeCliqueRoot1Chunk18",
+        "CampaignII.BergeCliqueRoot2Chunk37"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk37": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk37.lean",
+      "sha256": "0f8dd0c5d769589ad61eda61e10b71247b9e94046d649f9453fa4bb87852f136",
+      "verified_olean_sha256": "cda2ebc212dcb0549f43b68a5eeb0e8aa06d0f39d4d1ba19ffe2f57cba906deb",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk36"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk36": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk36.lean",
+      "sha256": "9ee7ba77b23f9ef007ae50d60960e9a73c2d894f5d17276c2ffdb456ec1ae937",
+      "verified_olean_sha256": "73ccac867e3518223d927517545d18425945187d775d8e9fe7fb797d906f1749",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk35"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk35": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk35.lean",
+      "sha256": "ffd15729cea88463053826398fabde652cfc58d305dd64e1170b1d0e41978bf4",
+      "verified_olean_sha256": "85c2727e55f57e2700d0cec38ffa00f47a4aacefbea93ca2890e9004d5fcf10c",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk34"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk34": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk34.lean",
+      "sha256": "82e038c4d86a33c542e0285223e9abcf30dbc48a03e033b8ff5341169d907a0b",
+      "verified_olean_sha256": "374e60229ddda630fdd06548388628eb1f93daf0d284863f72050d25affbca24",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk33"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk33": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk33.lean",
+      "sha256": "bd4ad6103d536e0ff552dcd0903e2543f1232829e09b9f71ac19215df582ab83",
+      "verified_olean_sha256": "6ea0015e5c64922b0cf887518080bce4d4790414f8b8e7eae2734c5763b27345",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk32"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk32": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk32.lean",
+      "sha256": "879f548442da7b4d282bc9e3da11721f9ed635783bfa7c0791310bd2b4b65465",
+      "verified_olean_sha256": "bffd2a57004fc678af0c006fd2609973d95dd2e3d4dea6db6638ce30dd4b1835",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk31"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk31": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk31.lean",
+      "sha256": "e398ae5e9b598a61637dbe0b1f730c247acbb5de6356af593492f37ff85eeb40",
+      "verified_olean_sha256": "c8c46b34b1b59bee295ac1743a861ae22dd5d20bd55847cc21a47d6dbb4ed7c0",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk30"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk30": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk30.lean",
+      "sha256": "8ea949fb85c0627f88e4e6dba5183fc3f867b8d1940e039d7c9677ad68fa9b2b",
+      "verified_olean_sha256": "ea465d60c3d08b0dfa5000c08b427405aaa57ff313d8718d6b6f044fae8f7527",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk29"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk29": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk29.lean",
+      "sha256": "ca51c9fa8a2b77835f0def94f6ae23765987b9b01281be41657a5b18da61c063",
+      "verified_olean_sha256": "282e3f1963502cb4f4421ce975f7da92c4eba0373de597eb856a09d53a723a3c",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk28"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk28": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk28.lean",
+      "sha256": "11946299c029d4fb3353147a2317c1333c65792001e524ff46651f9a2c23f921",
+      "verified_olean_sha256": "eb3cf592b1497375aeafec58313db9cb2438050ee90a2bd84f5370fc873bfa3b",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk27"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk27": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk27.lean",
+      "sha256": "d19b0e89893ecd22a2f759ff0c5691d6b133779ccc32c2da5ecaa059276c3718",
+      "verified_olean_sha256": "bf6df0451f14218e62df6dc91f3b7e716a6ac64b50235c9edf686073744de7e5",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk26"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk26": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk26.lean",
+      "sha256": "16301d2cfcbf26a54eff71e85a9f3a803a4211a49ee882bf15eeb893e7e9645c",
+      "verified_olean_sha256": "1583e2547af4b1bb3ed7b569a18d38fb62778fd4014fbee2499dbc24a76a2783",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk25"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk25": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk25.lean",
+      "sha256": "f656edaa5b0c4eed8348b7cde8eff00c18a4497a34cd40c66a9b29ea9ac7185f",
+      "verified_olean_sha256": "5b3d736270bb8878c42a9da3fe1fe7891897d59037139728b543e44122787fc5",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk24"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk24": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk24.lean",
+      "sha256": "7f9eb4e0e1fb18ba29cc098ada77b35d8c4becfdd4f93587ecfee493983d3e01",
+      "verified_olean_sha256": "ab6ba87d16d1460ab5974637ecce46204091a0f3f79c42d7d05eb18dbb78074a",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk23"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk23": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk23.lean",
+      "sha256": "568a61a7f3a78c8a35def38a8736c303accb84f780767cc3ac444f1c37325cf9",
+      "verified_olean_sha256": "7d42e057c83a199c7fe284fbde1c3c654b14a441b4df33bcae7db621f8af8acc",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk22"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk22": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk22.lean",
+      "sha256": "c7770ea6303db8613cb2c99ad98538069b31f3797713e2957d61532382e48b82",
+      "verified_olean_sha256": "284803653f9e54cc083b83465ca07d8551f25e036edb22cb7144e9e4180d0659",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk21"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk21": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk21.lean",
+      "sha256": "7fef42f47d86bf466d5c73bfacc331d7ffd6cda6c5b91cf24a2294f4b2adcf8e",
+      "verified_olean_sha256": "4378ea28c8195fdd2c1cab24bd84486939acaf5a119283b4f7212724b0ca7260",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk20"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk20": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk20.lean",
+      "sha256": "9d2cd9efb1e10ed542d3ea2e41992b1560158a26119825547ce118250e0d8fa6",
+      "verified_olean_sha256": "e75e56c91031ea86e469b87ae7c430197aac572a19cdafd2203b9253a945a9ed",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk19"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk19": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk19.lean",
+      "sha256": "b74299359880fa76c7e4f85f37e3ce3604ab48f24d58cdc1baf57c237e7e0520",
+      "verified_olean_sha256": "825278af0e784affadbcde072fa4ae81bbb9f3f7d3692f56d84bd7a19d2ea275",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk18"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk18": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk18.lean",
+      "sha256": "021a2bb6cd35f0c9592f1f8c0a61cee6463886c5e413a94aa22b731e198fce29",
+      "verified_olean_sha256": "d66c9c4a4a2628e64eb19c9d6f425d6e42204321541391b16e56c85132336b15",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk17"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk17": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk17.lean",
+      "sha256": "c11f4e57d0ec33832c6f70cf31ebfec8eb3e7a93a1b00572a69d88aea7794842",
+      "verified_olean_sha256": "1d97c09f0b626a58267b83bd5460a3971e0ef6ebcd10573ddd2d1bd99913e979",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk16"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk16": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk16.lean",
+      "sha256": "797dc363fce199bde55b648696b51b3bf4281f148474c105bcbdcd4a89958f76",
+      "verified_olean_sha256": "0eab6602aaab83a0ba4d0c5e89e0b33d59e1360c8024aa1700785ac085857d03",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk15"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk15": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk15.lean",
+      "sha256": "d3d85b3e9ee5efdb9cd117b8a088c11eb209d345ddd75589cd8f4751dd52e93f",
+      "verified_olean_sha256": "7fbee35d3bffdead24be9d77959b222980b02c40321fba0e86f9fd52bd477b6a",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk14"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk14": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk14.lean",
+      "sha256": "ee20d6a8dc50520a854528f72f54d6620a96d488dbb4d7b18282657b49ecc1c6",
+      "verified_olean_sha256": "ef0b7fea08f5dda29479d3fe7ae0544e95d6f414e9b6e40efd82b0095fb78847",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk13"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk13": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk13.lean",
+      "sha256": "3b9b8af07beaaf578190179bf11d93750aa6ce012b4f14e7a948e9ea244f2b30",
+      "verified_olean_sha256": "d2e346fb8605bee50cb2ca34dab9b8c5e8937742089eeb3f0613225694f5c186",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk12"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk12": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk12.lean",
+      "sha256": "d9b96e6cba28b5e3f74ef74797bc797cd87917f1ba65389f65bed264770421c1",
+      "verified_olean_sha256": "fb11f393396ec1eebb5ffec0f039d18eb8c2598d14911c4958e758f9a439f56b",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk11"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk11": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk11.lean",
+      "sha256": "bcb96b78db779b36289aa31a91eef3d48fe510bc502ca9a3c1c79e8d7bcb6eec",
+      "verified_olean_sha256": "8897d6bd225b4630f02547dbe277b28bba3b785952ecce8afc44e4919a67da96",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk10"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk10": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk10.lean",
+      "sha256": "253d441676660f2d7b3962623a3a6d77d81be85ebb88622b252a96b48a70450b",
+      "verified_olean_sha256": "ec929ded3585504507aa71601e184b48ad10775024a7c3faa721f7a0e9fe2601",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk09"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk09": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk09.lean",
+      "sha256": "2c6b52ce7c155338abf2eef0d248971a438953bcfe0ea70a1b2ae16477754472",
+      "verified_olean_sha256": "e1602ef2e74cffea2964f69c13b26239ec2d5a858805f7940cfd9046f1f7b5b5",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk08"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk08": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk08.lean",
+      "sha256": "8372ff31915cc7d07bb383154b5f136bb01a402e4bf8608add06355e8909d29f",
+      "verified_olean_sha256": "5c0e560ea835aaef4d6f5d4e199df0407dc660e7fda32ff68ed2892517daf2c0",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk07"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk07": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk07.lean",
+      "sha256": "3a0a7369ccb5fc573f5395a993813bccee7ab0475612288cbf18ef78736dc5b5",
+      "verified_olean_sha256": "808d391798772cef5a9c89b4c8482b6be23c3a4e40fab56dc4f0e80366fa1765",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk06"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk06": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk06.lean",
+      "sha256": "c20863984e9edfc0b9111d671e77d83a2d7d2d77c2703967eb6ca5680426608e",
+      "verified_olean_sha256": "91da5dccad2a642e0ac3045bfa4a9253081d14705db644b6ceebb667ad0c401a",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk05"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk05": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk05.lean",
+      "sha256": "e5ea1096315ac9079d01447f2ecfa3aae9c7c6fe2af227cf2c5f48de00a7f624",
+      "verified_olean_sha256": "e903314dfd80414552c5270c8a332f9cc856089bc6d83498e153932043544f41",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk04"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk04": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk04.lean",
+      "sha256": "113a8006bab159823ed5b5c818564e4f6b51739eb88ef57dc2f7bdbbd02d4251",
+      "verified_olean_sha256": "7a306e02fbfc7d8e9ea55bed6ca1dfc71b4135e6f0668964275a510e5247d0e3",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk03"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk03": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk03.lean",
+      "sha256": "c7e01b2537a668764b5710a5c1296405232e69d7e4f3bbc3d2e17b5df3d84f17",
+      "verified_olean_sha256": "c84fb9aa591d911db5fee3d4d21073aba6b01558471764705d5fdffabe421b5b",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk02"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk02": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk02.lean",
+      "sha256": "c0e0641a8f9a926d4235af2bc569c8ed1b5613915616f87044413c03ec9dcd26",
+      "verified_olean_sha256": "0d435ac8ba5f3fd33ced6793e163dbc32104269f9c447d7d2eff932c3f74dd23",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk01"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk01": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk01.lean",
+      "sha256": "85f6fdb3521e099a9f78770f59c97901b2da637cb00d0e6ecb2d4957858d8c9d",
+      "verified_olean_sha256": "40e4e4f38cfe372147c7e9d921bd2a290434c283f4c7deb124b33d1f43052dd7",
+      "imports": [
+        "CampaignII.BergeCliqueRoot2Chunk00"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot2Chunk00": {
+      "source": "CampaignII/BergeCliqueRoot2Chunk00.lean",
+      "sha256": "113af23411974f3369eb90060410720a129920409c71557e21ca98f7371c20a3",
+      "verified_olean_sha256": "b43e9eda5ed63681f6e2beafcb0cd513331b26c16ea586161114a0aae4b5c977",
+      "imports": [
+        "CampaignII.BergeCliqueChunks",
+        "CampaignII.BergeCliqueCodes"
+      ]
+    },
+    "CampaignII.BergeCliqueCodes": {
+      "source": "CampaignII/BergeCliqueCodes.lean",
+      "sha256": "bccac5da81a7db00174990f4c960f801d2559eca03d105a5f8f422cb23cd6d29",
+      "verified_olean_sha256": "07a78912c3118962889d18c700c881ec61a44591c386ed2d43902e71674f17bc",
+      "imports": [
+        "CampaignII.BergeLocalObstructionSubtree8"
+      ]
+    },
+    "CampaignII.BergeLocalObstructionSubtree8": {
+      "source": "CampaignII/BergeLocalObstructionSubtree8.lean",
+      "sha256": "c22548d92c9335bf086ae5381348d51b107781236b75a092304da3af0eb6ac63",
+      "verified_olean_sha256": "2084598dd36954f505645ac65519d712aae787f1346308bc3554d1279d8c4d38",
+      "imports": [
+        "CampaignII.BergeLocalBlockObstruction",
+        "Mathlib.Data.List.Nodup"
+      ]
+    },
+    "CampaignII.BergeLocalBlockObstruction": {
+      "source": "CampaignII/BergeLocalBlockObstruction.lean",
+      "sha256": "b864c3621975bde344d79cec0b30cb35ad40b1b2f4e801fd8c6d626f24ba90ae",
+      "verified_olean_sha256": "df48c2c589d917651fabb3ae1d22ca2e7f478712a9ffb21e96aa3938777ec165",
+      "imports": [
+        "CampaignII.BergeBlockNumeric",
+        "CampaignII.BergeLowerBound",
+        "Mathlib.Data.List.FinRange"
+      ]
+    },
+    "CampaignII.BergeCliqueChunks": {
+      "source": "CampaignII/BergeCliqueChunks.lean",
+      "sha256": "bc3516ee3c5f94233febcaf8da30b176e14d045178470eaa653adc5b704f408c",
+      "verified_olean_sha256": "1e6ee94f9c7e53452a07bce22d585fc44b4942e7fe9f1191e41e2207480a2406",
+      "imports": [
+        "CampaignII.BergeCliqueBound",
+        "CampaignII.BergeLocalObstructionChunks"
+      ]
+    },
+    "CampaignII.BergeLocalObstructionChunks": {
+      "source": "CampaignII/BergeLocalObstructionChunks.lean",
+      "sha256": "021cc672665902188008cdbd8b8ba0a83f210181de173446f439d01ec86f7f6c",
+      "verified_olean_sha256": "b3802022cdc954843af799b31bdba713442450d6507719b31c468cf12241f1e1",
+      "imports": [
+        "CampaignII.BergeLocalBlockObstruction"
+      ]
+    },
+    "CampaignII.BergeCliqueBound": {
+      "source": "CampaignII/BergeCliqueBound.lean",
+      "sha256": "c4df0034c8a14f7d57b84efdb5a00796b9724a2ede24b5413dd6c116d0b43de4",
+      "verified_olean_sha256": "e448b7d28a313727ec35bf25d91fbc91162f99ed84cae6adac788732b4611859",
+      "imports": [
+        "CampaignII.BergeLocalBlockObstruction"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk18": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk18.lean",
+      "sha256": "9916d3d8df54cf9bc41267e341fbe5172553eecb00719e95c400a73c7c9acc4d",
+      "verified_olean_sha256": "7805ae9a0d3b95a56c3c714343b05a6499f72eabd52bf8a7bb812c61386143c4",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk17"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk17": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk17.lean",
+      "sha256": "06b641cb06d92a550e1fbf470a49ca2c37f471cdc785266f8830d4bd96b6fe90",
+      "verified_olean_sha256": "044b60a60c18076b71ae1d94b65fc502ed5a7a5eb878532d8d21977a264dbac8",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk16"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk16": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk16.lean",
+      "sha256": "1a11ff7fc9cbe9942ffca885d1379f7dd9c6ca21d2109ba76292362d38a6717e",
+      "verified_olean_sha256": "c1633a677411778b0ac766b484ba74f1e4dfd6797b64824152de17f2b397286b",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk15"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk15": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk15.lean",
+      "sha256": "38515a096eae19c982218f6ca1f162238a93bc08d8cfb1d41a124449c72e4345",
+      "verified_olean_sha256": "49d54aeccc89b74f2762330a9ad0218e6802cd4132c38f0b7131843b925f7d89",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk14"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk14": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk14.lean",
+      "sha256": "15ea29e00b8e532d4692be8090e44b3025238f37623f4c00b62625902919b205",
+      "verified_olean_sha256": "a615c797b9894f7d8ef4309b05465101cb95e9e23b2c1617f4a78dbc06302cf7",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk13"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk13": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk13.lean",
+      "sha256": "4787613ff5aff37746ddbeef65997cc7b7715961cec06ed58856fa33ba95241b",
+      "verified_olean_sha256": "c4b8a59c5c385b276425328df3045c1ae23e724e4ac7c24bd98cace5eec80c89",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk12"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk12": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk12.lean",
+      "sha256": "694018413dfd35989530d1166964380afb4c1e328affa01a5a1d5bb136967f70",
+      "verified_olean_sha256": "1d2b375c112a4aad39df5d40688d693c95f1433fc40e6a0587348daff97657f6",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk11"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk11": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk11.lean",
+      "sha256": "9aab1920875d85c8cd7f8cf7259779a970eec7d1664b798bc2c06746e7b0ed57",
+      "verified_olean_sha256": "8d0996acbc0a71844894afc25b28d0e3186a35e45994734a03798d0fe78c0b5d",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk10"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk10": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk10.lean",
+      "sha256": "628166f0a2d3f077beedbd4ab502369e2b11ab1f93ec3b6592f056526538a0b1",
+      "verified_olean_sha256": "2f73997ff709d7e848e8174e3d79e883333cec5736987e13f922071732c790d9",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk09"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk09": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk09.lean",
+      "sha256": "20b868e6e9ab34e9d42c57be8b2d52cf36990d66efc1437aa209f94afb3c7192",
+      "verified_olean_sha256": "f1d7ce549a212a703ba945372952adfe2c6715fdc6aa24abd8df9a204b187080",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk08"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk08": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk08.lean",
+      "sha256": "cc861301067a3c3e0696b1c2acdac6c9c733e980fd50be957e47476bfa169a07",
+      "verified_olean_sha256": "3d3ea90096da6a4def810da70d23292105332257461dd45f9854777eacd4702a",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk07"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk07": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk07.lean",
+      "sha256": "ab631efe67e9539da21e2df2b34ef4cc135d0cb9d85d28600064c9099bb8398f",
+      "verified_olean_sha256": "578b6c66ddee3902c2e4672668178c8ecde7940d8906410deb1d82b7c084eea5",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk06"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk06": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk06.lean",
+      "sha256": "ac02022c1399fbbd5cc4a46df29f5f563840084d25ff3325d7ac73587cbc4f64",
+      "verified_olean_sha256": "53a8ce0b7a03841bcb03c90643170c49a9440f63ce1a00b40676ce8db0cfd62d",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk05"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk05": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk05.lean",
+      "sha256": "aa474eb4d3a8b77de1e2055f7ab292fa9c037838b4f299ecff3b58c06f1eee34",
+      "verified_olean_sha256": "e0e047048beba4d89ccb9a65b93d470ba33dfe1f6453df6d3f059fa64e9d3b35",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk04"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk04": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk04.lean",
+      "sha256": "809887c71e5b4bf7ccfab6b90c7274d060f57ef7876f6e85ed18403a07ff26de",
+      "verified_olean_sha256": "fe8eb3b80e437e2ae745a342d2586432ce13d282a8c30fa6aafb4ed8ff663896",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk03"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk03": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk03.lean",
+      "sha256": "05409785bf4377caf9b87991e8fed03246f23ed90a87ff84f4c18c4350b540ea",
+      "verified_olean_sha256": "750ca137d049af8b73e9353ea42775efebe297af312ea185de88c22616415e8a",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk02"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk02": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk02.lean",
+      "sha256": "bfae8128d98f22367079713250116afc8df874696703cbfc7994ed105b0049f4",
+      "verified_olean_sha256": "e1610985f5bdb2908d30377a9f1c4984a2d999fb9c3c7243174c805c58b32e53",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk01"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk01": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk01.lean",
+      "sha256": "9acbdcd79b4fc3719e4256af0c4167ae4511c25418f9ddf28094c5d0a102eb13",
+      "verified_olean_sha256": "8b82dbb9491f12541e4ca4a7ab2009ff01ea3142410ce01f899f8ca8137e685c",
+      "imports": [
+        "CampaignII.BergeCliqueRoot1Chunk00"
+      ]
+    },
+    "CampaignII.BergeCliqueRoot1Chunk00": {
+      "source": "CampaignII/BergeCliqueRoot1Chunk00.lean",
+      "sha256": "440f0fd82a3d581348ed1dc1904e6c279d112709e8f124790012275b4c3f5d88",
+      "verified_olean_sha256": "a299afe653b8fe249bc7f387cf60c8d11fef198f4325d615c92fc842945a12b6",
+      "imports": [
+        "CampaignII.BergeCliqueChunks",
+        "CampaignII.BergeCliqueCodes"
+      ]
+    },
+    "CampaignII.BergeN8T0LiteralRoot": {
+      "source": "CampaignII/BergeN8T0LiteralRoot.lean",
+      "sha256": "ebdece34cc14438c2853c8596fae64f9144be0d725fd8e5f70b572e73d6e2b94",
+      "verified_olean_sha256": "c823b5fdf994ddf28f3414309a012c3ee7e430ebedb9b8f6ac4d1142cf8a8b05",
+      "imports": [
+        "CampaignII.BergeRUPN8Root",
+        "CampaignII.BergeRUPN8Forbidden",
+        "CampaignII.BergeN8T0CounterBlocks0",
+        "CampaignII.BergeN8T0CounterBlocks1",
+        "CampaignII.BergeN8T0CounterBlocks2",
+        "CampaignII.BergeRUPTaggedBlocks",
+        "CampaignII.BergeLocalObstructionChunks"
+      ]
+    },
+    "CampaignII.BergeRUPTaggedBlocks": {
+      "source": "CampaignII/BergeRUPTaggedBlocks.lean",
+      "sha256": "247f6642625b01d18c3a5684f9fa1662a571d2a654a1c5e1128d4d589b4c8b35",
+      "verified_olean_sha256": "8cc86c10bf851e3de928ed3707a55e0fc71ecfb0e8c63b959e9834df56ac0c96",
+      "imports": [
+        "CampaignII.BergeCounterSemantics"
+      ]
+    },
+    "CampaignII.BergeCounterSemantics": {
+      "source": "CampaignII/BergeCounterSemantics.lean",
+      "sha256": "13d453535d602258f73c0c77240c9be72d3365816f4488ccba96fde9f9ce16af",
+      "verified_olean_sha256": "dd97d71375941f6801f82295e708269190625c130d99893518f12b7070117d59",
+      "imports": [
+        "CampaignII.BergeRUPChecker"
+      ]
+    },
+    "CampaignII.BergeRUPChecker": {
+      "source": "CampaignII/BergeRUPChecker.lean",
+      "sha256": "af96dc30c9154a8f1616222cb117aac459d82efe762dc7f5249a2f107aa58f59",
+      "verified_olean_sha256": "2f66a9f2ba1f3b9d17f19dc008b7c2eed3335f6d0bda10947de77669df8efed3",
+      "imports": [
+        "CampaignII.BergeLocalBlockObstruction",
+        "Std.Sat.CNF"
+      ]
+    },
+    "CampaignII.BergeN8T0CounterBlocks2": {
+      "source": "CampaignII/BergeN8T0CounterBlocks2.lean",
+      "sha256": "2c2f98dfdb4bb8a5506bb1f8ee130cdeb3b0b8ea4a007e8d6662084e0c3d6d0f",
+      "verified_olean_sha256": "696b890f5544976b5f476df0cd6861b899df6fb1e2cb5c17bb99d61c28c8658a",
+      "imports": [
+        "CampaignII.BergeN8T0CounterData"
+      ]
+    },
+    "CampaignII.BergeN8T0CounterData": {
+      "source": "CampaignII/BergeN8T0CounterData.lean",
+      "sha256": "053ae20162936cbaae53cb1a27e34792f81f92b2bb036cfd0a64f64d2a85fd60",
+      "verified_olean_sha256": "09dad558fe844c241f017d10afda26ee00952960932c31e8bde4e44d6851fbbb",
+      "imports": [
+        "CampaignII.BergeCounterSemantics",
+        "CampaignII.BergeForbiddenCNF",
+        "CampaignII.BergeRUPN8CoreInput"
+      ]
+    },
+    "CampaignII.BergeRUPN8CoreInput": {
+      "source": "CampaignII/BergeRUPN8CoreInput.lean",
+      "sha256": "76790c53ed5bf95db4ebc7b6916cdfbbdc46fe8c975ff2451bbe3f2a19e2acec",
+      "verified_olean_sha256": "01e218c8d787f4ad98757cff4ab55b22dcb3c6e928291854f4a0969dd0f9e133",
+      "imports": [
+        "CampaignII.BergeRUPRootSamples"
+      ]
+    },
+    "CampaignII.BergeRUPRootSamples": {
+      "source": "CampaignII/BergeRUPRootSamples.lean",
+      "sha256": "d1ec61949d354ec8bf66917feda518235f0b6a33429312f7876f22fab026dea4",
+      "verified_olean_sha256": "daabf1122d0911441c4299417c5a48e88f43fd2097fb3167a2166eb3ea9831dd",
+      "imports": [
+        "CampaignII.BergeRUPChecker"
+      ]
+    },
+    "CampaignII.BergeForbiddenCNF": {
+      "source": "CampaignII/BergeForbiddenCNF.lean",
+      "sha256": "9ef90d86ee3c05465e0b82104ba7adc86344847a4e0db13b4bebf91eac5f46b7",
+      "verified_olean_sha256": "a9a336151d29070b1439eeaf389765b761f94ccd98081f926b51c8179675d94f",
+      "imports": [
+        "CampaignII.BergeRUPChecker"
+      ]
+    },
+    "CampaignII.BergeN8T0CounterBlocks1": {
+      "source": "CampaignII/BergeN8T0CounterBlocks1.lean",
+      "sha256": "8050decc60c77639de019f097f68d9c124f669869c6f63524ee4a5b38f953635",
+      "verified_olean_sha256": "f2044e8f4d27c89ec216c9d8a0eb07a6d13c2e2ad45d611a64bed527cf045c54",
+      "imports": [
+        "CampaignII.BergeN8T0CounterData"
+      ]
+    },
+    "CampaignII.BergeN8T0CounterBlocks0": {
+      "source": "CampaignII/BergeN8T0CounterBlocks0.lean",
+      "sha256": "f45de3bdb87df3dd60e62f9237c61d0dd32d805c4911da266b40fb8c471c6612",
+      "verified_olean_sha256": "90486afb7f11f89b3a91b345b3e5c3a8d6c5f3f8121cb43761109062efafeaf6",
+      "imports": [
+        "CampaignII.BergeN8T0CounterData"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden": {
+      "source": "CampaignII/BergeRUPN8Forbidden.lean",
+      "sha256": "a3e81c3af03b10493d852f11d36d7c7d35502f968b35580af040938fb3cab79b",
+      "verified_olean_sha256": "596a44b289369296bca8cbf813260663b22a3357673838c93e37204c53ca7f86",
+      "imports": [
+        "CampaignII.BergeRUPN8Forbidden00",
+        "CampaignII.BergeRUPN8Forbidden01",
+        "CampaignII.BergeRUPN8Forbidden02",
+        "CampaignII.BergeRUPN8Forbidden03",
+        "CampaignII.BergeRUPN8Forbidden04",
+        "CampaignII.BergeRUPN8Forbidden05",
+        "CampaignII.BergeRUPN8Forbidden06",
+        "CampaignII.BergeRUPN8Forbidden07",
+        "CampaignII.BergeRUPN8Forbidden08",
+        "CampaignII.BergeRUPN8Forbidden09",
+        "CampaignII.BergeRUPN8Forbidden10",
+        "CampaignII.BergeRUPN8Forbidden11",
+        "CampaignII.BergeRUPN8Forbidden12",
+        "CampaignII.BergeRUPN8Forbidden13",
+        "CampaignII.BergeRUPN8Forbidden14",
+        "CampaignII.BergeRUPN8Forbidden15",
+        "CampaignII.BergeRUPN8Forbidden16",
+        "CampaignII.BergeRUPN8Forbidden17"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden17": {
+      "source": "CampaignII/BergeRUPN8Forbidden17.lean",
+      "sha256": "561ce0ad31b75716f7894a4de07fe65ea2372d26685ac773785395e24a0f9919",
+      "verified_olean_sha256": "7ba5a75ef5848b0c88757f3f3366b0dbf92745170d0b90a87e388b0570491a16",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8ForbiddenBase": {
+      "source": "CampaignII/BergeRUPN8ForbiddenBase.lean",
+      "sha256": "74b0fab9ad4cf5c2481eb5951f0834edadc76a5ca3fd99c57442976504405902",
+      "verified_olean_sha256": "2ddb55768c80ebdc44b1ea39b2621ccb5f41cffd213072a27384deab477dc6e4",
+      "imports": [
+        "CampaignII.BergeForbiddenCNF",
+        "CampaignII.BergeLocalObstructionSubtree8",
+        "CampaignII.BergeRUPN8CoreInput"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden16": {
+      "source": "CampaignII/BergeRUPN8Forbidden16.lean",
+      "sha256": "c415c9bbeacb1a539d44be5d1298a85617ef368de363f9c3f2dc8a0a08ba1a88",
+      "verified_olean_sha256": "d0871a202434d2775e729037ea2bc460cc6498e166c91fd88a2791ea0df1dd2f",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden15": {
+      "source": "CampaignII/BergeRUPN8Forbidden15.lean",
+      "sha256": "346f0192be306b7e8d675eb60ed6769b7c3fcb752d1544ea1a8bb8b5a4347292",
+      "verified_olean_sha256": "04215a6ab14ac95e715164ecfbe4c5e85567ba03d27c7ce8b5aa3339c8b5ae7d",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden14": {
+      "source": "CampaignII/BergeRUPN8Forbidden14.lean",
+      "sha256": "6ca304ad509b77de42715b852519d5e4f53c59b49a9f79d42ec5580966e65653",
+      "verified_olean_sha256": "2eeea139aa2fa2095a82f18295b34986b28fe29be3fdf669d526e451bdc49f41",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden13": {
+      "source": "CampaignII/BergeRUPN8Forbidden13.lean",
+      "sha256": "73ab6263113f49c0317089fad14273e61854316b96c5e4fab99103da1d130400",
+      "verified_olean_sha256": "d8b62457b10634142936785b33c03ef22bd236565cfd3803861d441cd2de3ff1",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden12": {
+      "source": "CampaignII/BergeRUPN8Forbidden12.lean",
+      "sha256": "c11aed17f9d647cc113d18c29a28a1dc4b12f53dfbce53d590c5a61d79c0ae79",
+      "verified_olean_sha256": "7918e9251c4424a6ded5e7663ca1d9918903f4f0eb607d45fb2bcf4a993828b2",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden11": {
+      "source": "CampaignII/BergeRUPN8Forbidden11.lean",
+      "sha256": "fee008a5d6b7ffb481dcd20397fa01fe2fb97ce547479b80505f9fab11e272b0",
+      "verified_olean_sha256": "add2cae52a4f3a4659d4cce2c28d64ef06381dae9fe6ff4f43706ce7ac8f9920",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden10": {
+      "source": "CampaignII/BergeRUPN8Forbidden10.lean",
+      "sha256": "9acca500b3b073158d8cf3d2a6c20cd0177f652bb591ad428124ce34813c1924",
+      "verified_olean_sha256": "e6f5def1230cb8aea6ae03b23eeeb5f5971fc8d896ccfbc3b2472ae389407a53",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden09": {
+      "source": "CampaignII/BergeRUPN8Forbidden09.lean",
+      "sha256": "a5457d4170704c2d8f0a644cd1e2d3ef5297dcdf74d7758c9557a6f51d3dbfc3",
+      "verified_olean_sha256": "40f07af82a087d019f8b0b92c30ebf1dfbc0df4a9744950db16d8fa2df8a027d",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden08": {
+      "source": "CampaignII/BergeRUPN8Forbidden08.lean",
+      "sha256": "fdf43fc57fc32010aab327c51d572a01a5a51b86de5e2ae2b2cd427935a90af4",
+      "verified_olean_sha256": "69c6feea5b2a66b141c6928f742437a8bc4ec4f77f808fab5f55757b56226887",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden07": {
+      "source": "CampaignII/BergeRUPN8Forbidden07.lean",
+      "sha256": "f6a3b186b2ac666f6e10dba596ade7ab4ed2d93d73ab8186337af415f6da6e02",
+      "verified_olean_sha256": "f2ee51f55a5498d5495c5ab7cff6ef351bf8e88a2ba9c8539ea2f217ffcd14c2",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden06": {
+      "source": "CampaignII/BergeRUPN8Forbidden06.lean",
+      "sha256": "e6539b588b410a6eca987ea563f3138f2b252d641763b175e00e34868de2180c",
+      "verified_olean_sha256": "af28301e118aa3e9db4c45f8f6f3f60f1ea0a48c3566a24a9085d579cd8dc060",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden05": {
+      "source": "CampaignII/BergeRUPN8Forbidden05.lean",
+      "sha256": "655d9fc13f288ceb55aacaf91bf1698c2d45352a77eab78b735ddc62086ebbd6",
+      "verified_olean_sha256": "4e773c179cc767a5ca8e0ca0b685066fd0972651113fc95ae7a1244bee564f34",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden04": {
+      "source": "CampaignII/BergeRUPN8Forbidden04.lean",
+      "sha256": "73d4f13854a337e65fe8bf8126f86fafd45b4676093a88c7c5a7cf891ea23b78",
+      "verified_olean_sha256": "8a23b037a88a9e593b489ad2f40d2cc5b4479dc4c8de93943fe6a25892373143",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden03": {
+      "source": "CampaignII/BergeRUPN8Forbidden03.lean",
+      "sha256": "4010ee98cca509773a2cf64a55872bb83b203503085f62115a8ae09777f9b8b6",
+      "verified_olean_sha256": "96b2cce47fdd07dc782f5ce209575e971589afd01ee39e2a2d9c1bd983605c3b",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden02": {
+      "source": "CampaignII/BergeRUPN8Forbidden02.lean",
+      "sha256": "6b76a1ec65f24268e1b0c766073bc9b80005e719bad8cd3c6d74a0236fe060df",
+      "verified_olean_sha256": "0b2c0bdeb100082d70c1e5cec6d6bc709433a5a913efce452e7d3b78aaf325b3",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden01": {
+      "source": "CampaignII/BergeRUPN8Forbidden01.lean",
+      "sha256": "0a29c81aceca99b1343c6023ddc28fd7e4202860ee9c9070c8d3e7464fd0595e",
+      "verified_olean_sha256": "197620d4385e4ea9f0d0c8cbd8091037f613428e1f251ec1c8280d2ef97111fc",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Forbidden00": {
+      "source": "CampaignII/BergeRUPN8Forbidden00.lean",
+      "sha256": "9d1cb2f161243205acbc45d8071ce2be3dc06e464c7301c185220e32340af66b",
+      "verified_olean_sha256": "0941b6a324969d71f8f4178b7a7b60702dba35a8b20bb2fc09a39caf725fe99f",
+      "imports": [
+        "CampaignII.BergeRUPN8ForbiddenBase"
+      ]
+    },
+    "CampaignII.BergeRUPN8Root": {
+      "source": "CampaignII/BergeRUPN8Root.lean",
+      "sha256": "c0a2c7c721c7d20003adf55fcac85d3f573c79035b4647e70b0a7badd41f4364",
+      "verified_olean_sha256": "cdb16887b953e977f7afa9d0430444ff59c44a4b08fa834a299b470584c67851",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive18"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive18": {
+      "source": "CampaignII/BergeRUPN8Derive18.lean",
+      "sha256": "0f568657d8b59dbf1d42e32273551749a4724cb5b85c16487aadc791a15818b2",
+      "verified_olean_sha256": "4ffbe04d09d1687cee3619765fab11aa9a9a70f5d889421b45ced21f2cf45f93",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive17"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive17": {
+      "source": "CampaignII/BergeRUPN8Derive17.lean",
+      "sha256": "ed35fbd8665ab89c72863bf98e91a5b0e6893724607f1092c50f1156e87a2d07",
+      "verified_olean_sha256": "b6dcc672e342becd113ae9efcac636ad0d5fbf4e6abd97b3d552a96faf22a7bd",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive16"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive16": {
+      "source": "CampaignII/BergeRUPN8Derive16.lean",
+      "sha256": "aa8f7bb5ca9eee736149f0d8ba589fdd9fa9664489d44a420e259ae97c0b7f04",
+      "verified_olean_sha256": "24ddaebf18eb42b19aba50f0a7c5fb5a8a70428a884b4a421ef8e92c186a2c52",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive15"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive15": {
+      "source": "CampaignII/BergeRUPN8Derive15.lean",
+      "sha256": "f557584184f7623f1bad864221ce5ca25fe91170fbbec71092f2121c214d4442",
+      "verified_olean_sha256": "3835a57f097396611a187c7ba760c8c82533edc7b825edf01494893edc873b23",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive14"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive14": {
+      "source": "CampaignII/BergeRUPN8Derive14.lean",
+      "sha256": "c7528d8c4f07df9d8a93582743c51dd8675eba8dd547325c38324dbf820dd1ee",
+      "verified_olean_sha256": "6b7fa738782b5b07e571fda9d8d78cd7ee8fce23ff4adb701cffbc0db71f76f0",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive13"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive13": {
+      "source": "CampaignII/BergeRUPN8Derive13.lean",
+      "sha256": "39eabdef89562b17dcb4e5c4cbd8de50a67fe40b67ced6733b17700549a12ebf",
+      "verified_olean_sha256": "f67903a049f08a05b360694362e885680c643f0769ccbf5c02fe9fb75cf11475",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive12"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive12": {
+      "source": "CampaignII/BergeRUPN8Derive12.lean",
+      "sha256": "d9950b0a24c42aac63f5bfe6d7cd80a2b3b85404763aa63463ee25fb249c2715",
+      "verified_olean_sha256": "cca633a8efa21265ba4a018aceb3cc6786cb8287777b2fd7cf3166cd0dcf7ec5",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive11"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive11": {
+      "source": "CampaignII/BergeRUPN8Derive11.lean",
+      "sha256": "96f4ca06a85ce8f9369a31f0caac4444ae22e97db64ef93b47550f82b1b6488a",
+      "verified_olean_sha256": "3ef1fa5ddf28d0d47f8a4847a77f8ccabfc056d5e2d9cd1a42e9ba400f0c8736",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive10"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive10": {
+      "source": "CampaignII/BergeRUPN8Derive10.lean",
+      "sha256": "fc4fdb94b3d00503ebb94e9d420d0be82bac5191ec626a00648160c6072dcdfa",
+      "verified_olean_sha256": "4a7cd71a03f018dbde33f2a47d0dc18ac05d7148b1329435434d2c600bd10d36",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive09"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive09": {
+      "source": "CampaignII/BergeRUPN8Derive09.lean",
+      "sha256": "62c0c7a678ade00bfac2add5ef8dad056431959ec1394f8cdcbc0efbc533fac9",
+      "verified_olean_sha256": "e40300c2f93d53d4688f13f4ac555825ec548cf639cba15b9c07ae93613b6a44",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive08"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive08": {
+      "source": "CampaignII/BergeRUPN8Derive08.lean",
+      "sha256": "8eecc73ab81e6611334e578ae626920a1c38ec7763f68fe6d5a205811cd4a2db",
+      "verified_olean_sha256": "6bcc527dfc73c6bed514569b5da81fb218edd6cc85a2c45797d9b8aa6eec2aea",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive07"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive07": {
+      "source": "CampaignII/BergeRUPN8Derive07.lean",
+      "sha256": "b943bfaa733a0dfb12cf1ca0526b2f0494b470e62be57a2d21d1bc185d0e0898",
+      "verified_olean_sha256": "e4d95496df1ca6c5ef52691308bdc2789b9a9484d91f50d1db704136645f7d89",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive06"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive06": {
+      "source": "CampaignII/BergeRUPN8Derive06.lean",
+      "sha256": "7a8081fa88fe7291e2eb52e089c330ef69d989b2fc609969b527a92ad0fee02d",
+      "verified_olean_sha256": "e850240444e3fcccfbfc629a4d3b4741812265bb42b43ac12faa184c2e389949",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive05"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive05": {
+      "source": "CampaignII/BergeRUPN8Derive05.lean",
+      "sha256": "9de431d459403b7079ddb29e8ce82a7f23c552c960a633c48a5f57ba25a40e16",
+      "verified_olean_sha256": "f0d48ab773d56668eb8118730646bdbcfcfc1f7d2fdb6b12085c128e2b99d8c4",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive04"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive04": {
+      "source": "CampaignII/BergeRUPN8Derive04.lean",
+      "sha256": "fcf0d37fe2e130efc1fc1297da35fc8860edecbe7d44f031739c654720866578",
+      "verified_olean_sha256": "365f38dc6a8eaeacef4e59cf831b26d90085b580255de9101d01f69e5aed98ed",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive03"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive03": {
+      "source": "CampaignII/BergeRUPN8Derive03.lean",
+      "sha256": "f47cb24c7db0bdedeca03d38538146af207842ef70abab5285b8a0a9a3b47573",
+      "verified_olean_sha256": "49debd2adb896de642b887274280a6fb6d440749ca0daf173a0eb0413d2a08f3",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive02"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive02": {
+      "source": "CampaignII/BergeRUPN8Derive02.lean",
+      "sha256": "14239ce184c89166404beec81f2948bace357ff0a9b7d36d404f41632035e92b",
+      "verified_olean_sha256": "3db14af69aedf754b6468053c348c56fcdf63d2f299b5c81f9ad2279a7520200",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive01"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive01": {
+      "source": "CampaignII/BergeRUPN8Derive01.lean",
+      "sha256": "f0a2e3ea54449804af81f287dee84f57034612eb5c4407035bd4461b90695d31",
+      "verified_olean_sha256": "6f5de30992e4892477d5f483b0a1925f6051b646a24fc26e0eb076a335bdc4e2",
+      "imports": [
+        "CampaignII.BergeRUPN8Derive00"
+      ]
+    },
+    "CampaignII.BergeRUPN8Derive00": {
+      "source": "CampaignII/BergeRUPN8Derive00.lean",
+      "sha256": "b01a78f43e7a1397d64d92408178cc557a6f7f238eee21a3270e15e6bb400d9b",
+      "verified_olean_sha256": "d49d8b51efa60180a3b39f7190405653e8ab08834971be2dc63ae7b8f8f9b384",
+      "imports": [
+        "CampaignII.BergeRUPN8InputProofs03"
+      ]
+    },
+    "CampaignII.BergeRUPN8InputProofs03": {
+      "source": "CampaignII/BergeRUPN8InputProofs03.lean",
+      "sha256": "122f08fb7c2edb01ca71009b7bf34aa249f4f59bb40317eb6b967ffa0a0dd83e",
+      "verified_olean_sha256": "7bf1f79ff7c4f8646eb7053670d241ff573dc1b2dddafd4a53c952c6b65b6e0f",
+      "imports": [
+        "CampaignII.BergeRUPN8InputProofs02"
+      ]
+    },
+    "CampaignII.BergeRUPN8InputProofs02": {
+      "source": "CampaignII/BergeRUPN8InputProofs02.lean",
+      "sha256": "0cf972147f65c297936cf628b93c68541f83ac6c2688494e8388ce5451a3aaa4",
+      "verified_olean_sha256": "b66ea9782233e580145f80c9f5597c3d10064364ce2ccba712c48a8699f4a69c",
+      "imports": [
+        "CampaignII.BergeRUPN8InputProofs01"
+      ]
+    },
+    "CampaignII.BergeRUPN8InputProofs01": {
+      "source": "CampaignII/BergeRUPN8InputProofs01.lean",
+      "sha256": "07dc98692e049c41d4af454f9f1ac2c7d3a7b12b1640c34b79ec6e660e16c3e1",
+      "verified_olean_sha256": "fddcea51ccd2d507a32cdd45332abd641180797b71fdbcf2044e6851cd609a42",
+      "imports": [
+        "CampaignII.BergeRUPN8InputProofs00"
+      ]
+    },
+    "CampaignII.BergeRUPN8InputProofs00": {
+      "source": "CampaignII/BergeRUPN8InputProofs00.lean",
+      "sha256": "f03f697e595713410837bc5e36a8d59bdfbce31f4ea5db41360fb3c8071455c5",
+      "verified_olean_sha256": "7c98ce72a607ac2713a4c912856dce2aaf8d225802ab47382d5a682559a6e617",
+      "imports": [
+        "CampaignII.BergeRUPN8CoreInput"
+      ]
+    },
+    "CampaignII.BergeCanonicalRootMasks": {
+      "source": "CampaignII/BergeCanonicalRootMasks.lean",
+      "sha256": "553e4ff7c5840f23f66dac7de096188fb3944cc7dffda751059a771c3ada20cc",
+      "verified_olean_sha256": "20458898f9bad431587357824eaf07634b55e72ec9d5e9bc1355ded71df8eefe",
+      "imports": [
+        "CampaignII.BergeCanonicalRootMaskBase"
+      ]
+    },
+    "CampaignII.BergeCanonicalRootMaskBase": {
+      "source": "CampaignII/BergeCanonicalRootMaskBase.lean",
+      "sha256": "b224a9039ba529984c313e7c1ad686c54ecfe16afc43e884cb383d3bfa0f12d7",
+      "verified_olean_sha256": "45852903576834cacf0a22d6a329eebcd4c6303b0a51ad36b49121605e4744ec",
+      "imports": [
+        "CampaignII.BergeRootTransport",
+        "CampaignII.BergeLocalObstructionSubtree8"
+      ]
+    },
+    "CampaignII.BergeFullSpectrumAnalytic": {
+      "source": "CampaignII/BergeFullSpectrumAnalytic.lean",
+      "sha256": "8dabd959ebc6b529406bbe2f386bd6d5f228240a2dab90d3ac35d4400640713c",
+      "verified_olean_sha256": "e988cc1bece2f49ea9402beff57424488ad28b853464b095ae78f964f420cf9c",
+      "imports": [
+        "CampaignII.BergeSpectrumNineTwentyExclusion",
+        "CampaignII.BergeEightAnalyticComplete",
+        "CampaignII.BergeEightAnalyticHigh"
+      ]
+    },
+    "CampaignII.BergeEightAnalyticHigh": {
+      "source": "CampaignII/BergeEightAnalyticHigh.lean",
+      "sha256": "08000b82a01727e1d1ac73d1cf5ce44b74a06dc6e9867ff7e143d480528b76ec",
+      "verified_olean_sha256": "41b1975fdbe8ef59e1517ba0316bc49c0a1e14363db9b0e04dd81e23ad68a727",
+      "imports": [
+        "CampaignII.BergeNineAnalyticHigh"
+      ]
+    },
+    "CampaignII.BergeEightAnalyticComplete": {
+      "source": "CampaignII/BergeEightAnalyticComplete.lean",
+      "sha256": "4c4d055e733f074ef2afdfe23b856d50fbfff67ffb715c9f453bb5c48225364f",
+      "verified_olean_sha256": "467a698d7bbd7b1414050d0838c951a918c4e8391745e340df2a3414a8281133",
+      "imports": [
+        "CampaignII.BergeEightAnalyticCoreCharge",
+        "CampaignII.BergeEightAnalyticWeak"
+      ]
+    },
+    "CampaignII.BergeEightAnalyticWeak": {
+      "source": "CampaignII/BergeEightAnalyticWeak.lean",
+      "sha256": "91b177b5ae09403a1f611a5d8593d0d6f69ab280ebb5950e4fb2fa5726439e84",
+      "verified_olean_sha256": "9a12bbc1cdd9ba6c4a4eb9d188c83acc73c0ddd1bc0c6bfd595101063d5575ec",
+      "imports": [
+        "CampaignII.BergeEightAnalyticCut"
+      ]
+    },
+    "CampaignII.BergeEightAnalyticCut": {
+      "source": "CampaignII/BergeEightAnalyticCut.lean",
+      "sha256": "94ab46719158fe0a4056029ba2ddf009e273454ede36f305a5097b1d8110605c",
+      "verified_olean_sha256": "1ffebcd5315e302cd2d2d7ea6b9635d890a2a6a66f11025e08322480b9e7e095",
+      "imports": [
+        "CampaignII.BergeNineAnalyticHigh"
+      ]
+    },
+    "CampaignII.BergeEightAnalyticCoreCharge": {
+      "source": "CampaignII/BergeEightAnalyticCoreCharge.lean",
+      "sha256": "0b6612fd05cc1d5432d9319a2bc82c6b10e91bca85e7bfc26f6a0ad55ae9966c",
+      "verified_olean_sha256": "a40e3ac7284754021500bef423e171fa961faeeb5dfcfdad7cff547553e3f612",
+      "imports": [
+        "CampaignII.BergeEightAnalyticCore"
+      ]
+    },
+    "CampaignII.BergeEightAnalyticCore": {
+      "source": "CampaignII/BergeEightAnalyticCore.lean",
+      "sha256": "94cce6ced212736fd6afda9e8779520221bf9322439bc3a91078d1619a2d549b",
+      "verified_olean_sha256": "3d8c8a28748a62bc00906774db6039d13a0f90ffd3ce2b344127145e2a8993e8",
+      "imports": [
+        "CampaignII.BergeEightAnalyticCut"
+      ]
+    }
+  },
+  "direct_external_imports": [
+    "Lean.Elab.Tactic.Omega",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Finset.Max",
+    "Mathlib.Data.Finset.Powerset",
+    "Mathlib.Data.Finset.Sum",
+    "Mathlib.Data.Fintype.Basic",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Fintype.EquivFin",
+    "Mathlib.Data.Fintype.Powerset",
+    "Mathlib.Data.Fintype.Prod",
+    "Mathlib.Data.Fintype.Sigma",
+    "Mathlib.Data.Fintype.Sum",
+    "Mathlib.Data.List.FinRange",
+    "Mathlib.Data.List.Nodup",
+    "Mathlib.Data.Nat.Choose.Basic",
+    "Mathlib.Data.Set.Finite.Basic",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.NormNum",
+    "Std.Sat.CNF"
+  ],
+  "configuration_sha256": {
+    "lakefile.toml": "f0560c9bd50ab966b916384ac9b089d48964e051e26ca1043d29ede13e958a11",
+    "lake-manifest.json": "63abc7f55cdb1e0eb0a21b3bc0343542dd26d9e66ab91bc3261f314b631cca44",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "packaged_cached_check": {
+    "scope": "New root and Audit.lean checked using the campaign pinned compiled dependency objects whose source hashes match this snapshot; no clean standalone build.",
+    "root_exit": 0,
+    "audit_exit": 0,
+    "axioms": {
+      "CampaignII.Berge.arbitrary_realized_iff_exact_spectrum_analytic": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "CampaignII.Berge.arbitrary_order_exact_spectrum_analytic": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "CampaignII.Berge.arbitrary_realized_iff_exact_spectrum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "CampaignII.Berge.arbitrary_order_exact_spectrum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "CampaignII.Berge.arbitrary_spectrum_formula_positive": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "CampaignII.Berge.spectrum_eight_nineteen_impossible_analytic": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "CampaignII.Berge.spectrum_nine_twenty_impossible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "CampaignII.Berge.spectrum_nine_twentytwo_impossible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "CampaignII.Berge.spectrum_ten_twentyfive_impossible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "CampaignII.Berge.spectrum_low_exception_impossible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  }
+}

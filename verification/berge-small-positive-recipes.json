@@ -1,0 +1,2861 @@
+{
+  "rows": {
+    "7": [
+      {
+        "m": 10,
+        "k": 2,
+        "recipe": [
+          "small_missing_seed_7_10"
+        ]
+      },
+      {
+        "m": 11,
+        "k": 1,
+        "recipe": [
+          "small_missing_seed_7_11"
+        ]
+      },
+      {
+        "m": 12,
+        "k": 0,
+        "recipe": [
+          "min7"
+        ]
+      },
+      {
+        "m": 13,
+        "k": 0,
+        "recipe": [
+          "small_missing_seed_7_13"
+        ]
+      },
+      {
+        "m": 14,
+        "k": 0,
+        "recipe": [
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 15,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15"
+        ]
+      },
+      {
+        "m": 16,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_16"
+        ]
+      },
+      {
+        "m": 17,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_17"
+        ]
+      },
+      {
+        "m": 20,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "k6"
+        ]
+      }
+    ],
+    "8": [
+      {
+        "m": 11,
+        "k": 2,
+        "recipe": [
+          "small_missing_seed_8_11"
+        ]
+      },
+      {
+        "m": 12,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "min7"
+        ]
+      },
+      {
+        "m": 13,
+        "k": 1,
+        "recipe": [
+          "small_missing_seed_8_13"
+        ]
+      },
+      {
+        "m": 14,
+        "k": 0,
+        "recipe": [
+          "min8"
+        ]
+      },
+      {
+        "m": 15,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "k1"
+        ]
+      },
+      {
+        "m": 16,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_8_16"
+        ]
+      },
+      {
+        "m": 17,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_8_17"
+        ]
+      },
+      {
+        "m": 18,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_8_18"
+        ]
+      },
+      {
+        "m": 20,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "k6"
+        ]
+      }
+    ],
+    "9": [
+      {
+        "m": 12,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "min7"
+        ]
+      },
+      {
+        "m": 13,
+        "k": 2,
+        "recipe": [
+          "small_missing_seed_9_13"
+        ]
+      },
+      {
+        "m": 14,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "min8"
+        ]
+      },
+      {
+        "m": 15,
+        "k": 0,
+        "recipe": [
+          "min9"
+        ]
+      },
+      {
+        "m": 16,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "k1"
+        ]
+      },
+      {
+        "m": 17,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_9_17"
+        ]
+      },
+      {
+        "m": 18,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_9_18"
+        ]
+      },
+      {
+        "m": 19,
+        "k": 3,
+        "recipe": [
+          "dense_residue_seed_9_19"
+        ]
+      },
+      {
+        "m": 21,
+        "k": 3,
+        "recipe": [
+          "k3",
+          "k6"
+        ]
+      }
+    ],
+    "10": [
+      {
+        "m": 13,
+        "k": 3,
+        "recipe": [
+          "k3",
+          "min7"
+        ]
+      },
+      {
+        "m": 14,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "min8"
+        ]
+      },
+      {
+        "m": 15,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "min9"
+        ]
+      },
+      {
+        "m": 16,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "k2"
+        ]
+      },
+      {
+        "m": 17,
+        "k": 0,
+        "recipe": [
+          "min10"
+        ]
+      },
+      {
+        "m": 18,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_9_18",
+          "k1"
+        ]
+      },
+      {
+        "m": 19,
+        "k": 1,
+        "recipe": [
+          "small_missing_seed_10_19"
+        ]
+      },
+      {
+        "m": 20,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20"
+        ]
+      },
+      {
+        "m": 21,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21"
+        ]
+      },
+      {
+        "m": 22,
+        "k": 4,
+        "recipe": [
+          "dense_residue_seed_10_22"
+        ]
+      },
+      {
+        "m": 23,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_10_23"
+        ]
+      },
+      {
+        "m": 24,
+        "k": 4,
+        "recipe": [
+          "k4",
+          "k6"
+        ]
+      }
+    ],
+    "11": [
+      {
+        "m": 15,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "min9"
+        ]
+      },
+      {
+        "m": 16,
+        "k": 4,
+        "recipe": [
+          "k4",
+          "min7"
+        ]
+      },
+      {
+        "m": 17,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "min10"
+        ]
+      },
+      {
+        "m": 18,
+        "k": 1,
+        "recipe": [
+          "small_missing_seed_11_18"
+        ]
+      },
+      {
+        "m": 19,
+        "k": 0,
+        "recipe": [
+          "min11"
+        ]
+      },
+      {
+        "m": 20,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "k1"
+        ]
+      },
+      {
+        "m": 21,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "k1"
+        ]
+      },
+      {
+        "m": 22,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_11_22"
+        ]
+      },
+      {
+        "m": 23,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_10_23",
+          "k1"
+        ]
+      },
+      {
+        "m": 24,
+        "k": 3,
+        "recipe": [
+          "small_missing_seed_11_24"
+        ]
+      },
+      {
+        "m": 25,
+        "k": 1,
+        "recipe": [
+          "small_missing_seed_11_25"
+        ]
+      },
+      {
+        "m": 26,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_11_26"
+        ]
+      },
+      {
+        "m": 27,
+        "k": 4,
+        "recipe": [
+          "dense_residue_seed_11_27"
+        ]
+      },
+      {
+        "m": 28,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_11_28"
+        ]
+      },
+      {
+        "m": 30,
+        "k": 5,
+        "recipe": [
+          "k5",
+          "k6"
+        ]
+      }
+    ],
+    "13": [
+      {
+        "m": 18,
+        "k": 3,
+        "recipe": [
+          "k3",
+          "min10"
+        ]
+      },
+      {
+        "m": 19,
+        "k": 2,
+        "recipe": [
+          "k1",
+          "leaf12_19"
+        ]
+      },
+      {
+        "m": 20,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "old12_20"
+        ]
+      },
+      {
+        "m": 21,
+        "k": 2,
+        "recipe": [
+          "k1",
+          "leaf12_21"
+        ]
+      },
+      {
+        "m": 22,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_11_22",
+          "k2"
+        ]
+      },
+      {
+        "m": 23,
+        "k": 2,
+        "recipe": [
+          "k1",
+          "leaf12_23"
+        ]
+      },
+      {
+        "m": 24,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "leaf12_24"
+        ]
+      },
+      {
+        "m": 25,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "leaf12_25"
+        ]
+      },
+      {
+        "m": 26,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_11_26",
+          "k2"
+        ]
+      },
+      {
+        "m": 27,
+        "k": 2,
+        "recipe": [
+          "k1",
+          "leaf12_27"
+        ]
+      },
+      {
+        "m": 28,
+        "k": 2,
+        "recipe": [
+          "k1",
+          "old12_28"
+        ]
+      },
+      {
+        "m": 29,
+        "k": 2,
+        "recipe": [
+          "k1",
+          "old12_29"
+        ]
+      },
+      {
+        "m": 30,
+        "k": 2,
+        "recipe": [
+          "k6",
+          "small_missing_seed_7_10"
+        ]
+      },
+      {
+        "m": 31,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "old12_31"
+        ]
+      },
+      {
+        "m": 32,
+        "k": 0,
+        "recipe": [
+          "k6",
+          "min7"
+        ]
+      },
+      {
+        "m": 33,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_13_33"
+        ]
+      },
+      {
+        "m": 34,
+        "k": 0,
+        "recipe": [
+          "k6",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 35,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "k6"
+        ]
+      },
+      {
+        "m": 36,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_16",
+          "k6"
+        ]
+      },
+      {
+        "m": 37,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_17",
+          "k6"
+        ]
+      },
+      {
+        "m": 40,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "k6",
+          "k6"
+        ]
+      }
+    ],
+    "14": [
+      {
+        "m": 20,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "old12_20"
+        ]
+      },
+      {
+        "m": 21,
+        "k": 4,
+        "recipe": [
+          "k4",
+          "min10"
+        ]
+      },
+      {
+        "m": 22,
+        "k": 2,
+        "recipe": [
+          "min7",
+          "small_missing_seed_7_10"
+        ]
+      },
+      {
+        "m": 23,
+        "k": 1,
+        "recipe": [
+          "min7",
+          "small_missing_seed_7_11"
+        ]
+      },
+      {
+        "m": 24,
+        "k": 0,
+        "recipe": [
+          "min7",
+          "min7"
+        ]
+      },
+      {
+        "m": 25,
+        "k": 0,
+        "recipe": [
+          "min7",
+          "small_missing_seed_7_13"
+        ]
+      },
+      {
+        "m": 26,
+        "k": 0,
+        "recipe": [
+          "min7",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 27,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "min7"
+        ]
+      },
+      {
+        "m": 28,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "small_missing_seed_7_13"
+        ]
+      },
+      {
+        "m": 29,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 30,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "dense_residue_seed_7_15"
+        ]
+      },
+      {
+        "m": 31,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "dense_residue_seed_7_16"
+        ]
+      },
+      {
+        "m": 32,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_14_32"
+        ]
+      },
+      {
+        "m": 33,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_13_33",
+          "k1"
+        ]
+      },
+      {
+        "m": 34,
+        "k": 0,
+        "recipe": [
+          "k6",
+          "min8"
+        ]
+      },
+      {
+        "m": 35,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "k1",
+          "k6"
+        ]
+      },
+      {
+        "m": 36,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "k6"
+        ]
+      },
+      {
+        "m": 37,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_8_17",
+          "k6"
+        ]
+      },
+      {
+        "m": 38,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_8_18",
+          "k6"
+        ]
+      },
+      {
+        "m": 40,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "k6",
+          "k6"
+        ]
+      }
+    ],
+    "15": [
+      {
+        "m": 21,
+        "k": 3,
+        "recipe": [
+          "k3",
+          "old12_20"
+        ]
+      },
+      {
+        "m": 22,
+        "k": 3,
+        "recipe": [
+          "small_missing_seed_15_22"
+        ]
+      },
+      {
+        "m": 23,
+        "k": 2,
+        "recipe": [
+          "min7",
+          "small_missing_seed_8_11"
+        ]
+      },
+      {
+        "m": 24,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "min7",
+          "min7"
+        ]
+      },
+      {
+        "m": 25,
+        "k": 1,
+        "recipe": [
+          "min7",
+          "small_missing_seed_8_13"
+        ]
+      },
+      {
+        "m": 26,
+        "k": 0,
+        "recipe": [
+          "min7",
+          "min8"
+        ]
+      },
+      {
+        "m": 27,
+        "k": 0,
+        "recipe": [
+          "min8",
+          "small_missing_seed_7_13"
+        ]
+      },
+      {
+        "m": 28,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "min7"
+        ]
+      },
+      {
+        "m": 29,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "min8"
+        ]
+      },
+      {
+        "m": 30,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 31,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "dense_residue_seed_8_16"
+        ]
+      },
+      {
+        "m": 32,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_14_32",
+          "k1"
+        ]
+      },
+      {
+        "m": 33,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_15_33"
+        ]
+      },
+      {
+        "m": 34,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "k6",
+          "min8"
+        ]
+      },
+      {
+        "m": 35,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_15_35"
+        ]
+      },
+      {
+        "m": 36,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "k1",
+          "k6"
+        ]
+      },
+      {
+        "m": 37,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_9_17",
+          "k6"
+        ]
+      },
+      {
+        "m": 38,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_9_18",
+          "k6"
+        ]
+      },
+      {
+        "m": 39,
+        "k": 3,
+        "recipe": [
+          "dense_residue_seed_9_19",
+          "k6"
+        ]
+      },
+      {
+        "m": 41,
+        "k": 3,
+        "recipe": [
+          "k3",
+          "k6",
+          "k6"
+        ]
+      }
+    ],
+    "16": [
+      {
+        "m": 23,
+        "k": 3,
+        "recipe": [
+          "small_missing_seed_16_23"
+        ]
+      },
+      {
+        "m": 24,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "min7",
+          "min7"
+        ]
+      },
+      {
+        "m": 25,
+        "k": 2,
+        "recipe": [
+          "min7",
+          "small_missing_seed_9_13"
+        ]
+      },
+      {
+        "m": 26,
+        "k": 1,
+        "recipe": [
+          "min9",
+          "small_missing_seed_7_11"
+        ]
+      },
+      {
+        "m": 27,
+        "k": 0,
+        "recipe": [
+          "min7",
+          "min9"
+        ]
+      },
+      {
+        "m": 28,
+        "k": 0,
+        "recipe": [
+          "min8",
+          "min8"
+        ]
+      },
+      {
+        "m": 29,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_9_17",
+          "min7"
+        ]
+      },
+      {
+        "m": 30,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "min9"
+        ]
+      },
+      {
+        "m": 31,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_9_17",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 32,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "dense_residue_seed_9_17"
+        ]
+      },
+      {
+        "m": 33,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_15_33",
+          "k1"
+        ]
+      },
+      {
+        "m": 34,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_17",
+          "dense_residue_seed_9_17"
+        ]
+      },
+      {
+        "m": 35,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_15_35",
+          "k1"
+        ]
+      },
+      {
+        "m": 36,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "k2",
+          "k6"
+        ]
+      },
+      {
+        "m": 37,
+        "k": 0,
+        "recipe": [
+          "k6",
+          "min10"
+        ]
+      },
+      {
+        "m": 38,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_16_38"
+        ]
+      },
+      {
+        "m": 39,
+        "k": 1,
+        "recipe": [
+          "k6",
+          "small_missing_seed_10_19"
+        ]
+      },
+      {
+        "m": 40,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_16_40"
+        ]
+      },
+      {
+        "m": 41,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "k6"
+        ]
+      },
+      {
+        "m": 42,
+        "k": 4,
+        "recipe": [
+          "dense_residue_seed_10_22",
+          "k6"
+        ]
+      },
+      {
+        "m": 43,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_10_23",
+          "k6"
+        ]
+      },
+      {
+        "m": 44,
+        "k": 4,
+        "recipe": [
+          "k4",
+          "k6",
+          "k6"
+        ]
+      }
+    ],
+    "17": [
+      {
+        "m": 25,
+        "k": 3,
+        "recipe": [
+          "k3",
+          "min7",
+          "min7"
+        ]
+      },
+      {
+        "m": 26,
+        "k": 2,
+        "recipe": [
+          "min9",
+          "small_missing_seed_8_11"
+        ]
+      },
+      {
+        "m": 27,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "min7",
+          "min9"
+        ]
+      },
+      {
+        "m": 28,
+        "k": 1,
+        "recipe": [
+          "min10",
+          "small_missing_seed_7_11"
+        ]
+      },
+      {
+        "m": 29,
+        "k": 0,
+        "recipe": [
+          "min10",
+          "min7"
+        ]
+      },
+      {
+        "m": 30,
+        "k": 0,
+        "recipe": [
+          "min10",
+          "small_missing_seed_7_13"
+        ]
+      },
+      {
+        "m": 31,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "min9"
+        ]
+      },
+      {
+        "m": 32,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "min7"
+        ]
+      },
+      {
+        "m": 33,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "small_missing_seed_7_13"
+        ]
+      },
+      {
+        "m": 34,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 35,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "dense_residue_seed_7_15"
+        ]
+      },
+      {
+        "m": 36,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "dense_residue_seed_7_15"
+        ]
+      },
+      {
+        "m": 37,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "dense_residue_seed_7_17"
+        ]
+      },
+      {
+        "m": 38,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "dense_residue_seed_7_17"
+        ]
+      },
+      {
+        "m": 39,
+        "k": 0,
+        "recipe": [
+          "k6",
+          "min11"
+        ]
+      },
+      {
+        "m": 40,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_16_40",
+          "k1"
+        ]
+      },
+      {
+        "m": 41,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "k1",
+          "k6"
+        ]
+      },
+      {
+        "m": 42,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_11_22",
+          "k6"
+        ]
+      },
+      {
+        "m": 43,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_17_43"
+        ]
+      },
+      {
+        "m": 44,
+        "k": 3,
+        "recipe": [
+          "dense_residue_seed_17_44"
+        ]
+      },
+      {
+        "m": 45,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_17_45"
+        ]
+      },
+      {
+        "m": 46,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_11_26",
+          "k6"
+        ]
+      },
+      {
+        "m": 47,
+        "k": 4,
+        "recipe": [
+          "dense_residue_seed_11_27",
+          "k6"
+        ]
+      },
+      {
+        "m": 48,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_11_28",
+          "k6"
+        ]
+      },
+      {
+        "m": 50,
+        "k": 5,
+        "recipe": [
+          "k5",
+          "k6",
+          "k6"
+        ]
+      }
+    ],
+    "19": [
+      {
+        "m": 28,
+        "k": 3,
+        "recipe": [
+          "leaf12_16",
+          "min7"
+        ]
+      },
+      {
+        "m": 29,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "min10",
+          "min7"
+        ]
+      },
+      {
+        "m": 30,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "leaf18_30"
+        ]
+      },
+      {
+        "m": 31,
+        "k": 1,
+        "recipe": [
+          "leaf12_19",
+          "min7"
+        ]
+      },
+      {
+        "m": 32,
+        "k": 0,
+        "recipe": [
+          "min10",
+          "min9"
+        ]
+      },
+      {
+        "m": 33,
+        "k": 0,
+        "recipe": [
+          "min11",
+          "min8"
+        ]
+      },
+      {
+        "m": 34,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_9_17",
+          "min10"
+        ]
+      },
+      {
+        "m": 35,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "min9"
+        ]
+      },
+      {
+        "m": 36,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "min9"
+        ]
+      },
+      {
+        "m": 37,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "dense_residue_seed_9_17"
+        ]
+      },
+      {
+        "m": 38,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "dense_residue_seed_9_17"
+        ]
+      },
+      {
+        "m": 39,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "leaf12_24"
+        ]
+      },
+      {
+        "m": 40,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_11_26",
+          "min8"
+        ]
+      },
+      {
+        "m": 41,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "leaf12_26"
+        ]
+      },
+      {
+        "m": 42,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_11_26",
+          "dense_residue_seed_8_16"
+        ]
+      },
+      {
+        "m": 43,
+        "k": 0,
+        "recipe": [
+          "min7",
+          "old12_31"
+        ]
+      },
+      {
+        "m": 44,
+        "k": 0,
+        "recipe": [
+          "old12_31",
+          "small_missing_seed_7_13"
+        ]
+      },
+      {
+        "m": 45,
+        "k": 0,
+        "recipe": [
+          "old12_31",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 46,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "old12_31"
+        ]
+      },
+      {
+        "m": 47,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_16",
+          "old12_31"
+        ]
+      },
+      {
+        "m": 48,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "old12_33"
+        ]
+      },
+      {
+        "m": 49,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_7_16",
+          "old12_33"
+        ]
+      },
+      {
+        "m": 50,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "old18_50"
+        ]
+      },
+      {
+        "m": 51,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "k6",
+          "old12_31"
+        ]
+      },
+      {
+        "m": 52,
+        "k": 0,
+        "recipe": [
+          "k6",
+          "k6",
+          "min7"
+        ]
+      },
+      {
+        "m": 53,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_13_33",
+          "k6"
+        ]
+      },
+      {
+        "m": 54,
+        "k": 0,
+        "recipe": [
+          "k6",
+          "k6",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 55,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 56,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_16",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 57,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_17",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 60,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "k6",
+          "k6",
+          "k6"
+        ]
+      }
+    ],
+    "20": [
+      {
+        "m": 30,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "leaf18_30"
+        ]
+      },
+      {
+        "m": 31,
+        "k": 2,
+        "recipe": [
+          "old12_20",
+          "small_missing_seed_8_11"
+        ]
+      },
+      {
+        "m": 32,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "min10",
+          "min9"
+        ]
+      },
+      {
+        "m": 33,
+        "k": 1,
+        "recipe": [
+          "leaf12_19",
+          "min8"
+        ]
+      },
+      {
+        "m": 34,
+        "k": 0,
+        "recipe": [
+          "min10",
+          "min10"
+        ]
+      },
+      {
+        "m": 35,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "leaf12_19"
+        ]
+      },
+      {
+        "m": 36,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "old12_20"
+        ]
+      },
+      {
+        "m": 37,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "min10"
+        ]
+      },
+      {
+        "m": 38,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "min10"
+        ]
+      },
+      {
+        "m": 39,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_11_22",
+          "dense_residue_seed_9_17"
+        ]
+      },
+      {
+        "m": 40,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "dense_residue_seed_10_20"
+        ]
+      },
+      {
+        "m": 41,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "dense_residue_seed_10_21"
+        ]
+      },
+      {
+        "m": 42,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "dense_residue_seed_10_21"
+        ]
+      },
+      {
+        "m": 43,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_11_26",
+          "dense_residue_seed_9_17"
+        ]
+      },
+      {
+        "m": 44,
+        "k": 0,
+        "recipe": [
+          "k6",
+          "min7",
+          "min7"
+        ]
+      },
+      {
+        "m": 45,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_13_33",
+          "min7"
+        ]
+      },
+      {
+        "m": 46,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_13_33",
+          "small_missing_seed_7_13"
+        ]
+      },
+      {
+        "m": 47,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_13_33",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 48,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_13_33",
+          "dense_residue_seed_7_15"
+        ]
+      },
+      {
+        "m": 49,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "k6",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 50,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "dense_residue_seed_7_15",
+          "k6"
+        ]
+      },
+      {
+        "m": 51,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "dense_residue_seed_7_16",
+          "k6"
+        ]
+      },
+      {
+        "m": 52,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_14_32",
+          "k6"
+        ]
+      },
+      {
+        "m": 53,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_13_33",
+          "k1",
+          "k6"
+        ]
+      },
+      {
+        "m": 54,
+        "k": 0,
+        "recipe": [
+          "k6",
+          "k6",
+          "min8"
+        ]
+      },
+      {
+        "m": 55,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "k1",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 56,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 57,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_8_17",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 58,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_8_18",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 60,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "k6",
+          "k6",
+          "k6"
+        ]
+      }
+    ],
+    "21": [
+      {
+        "m": 31,
+        "k": 3,
+        "recipe": [
+          "k3",
+          "leaf18_30"
+        ]
+      },
+      {
+        "m": 32,
+        "k": 2,
+        "recipe": [
+          "k2",
+          "min10",
+          "min9"
+        ]
+      },
+      {
+        "m": 33,
+        "k": 2,
+        "recipe": [
+          "leaf12_18",
+          "min9"
+        ]
+      },
+      {
+        "m": 34,
+        "k": 1,
+        "recipe": [
+          "leaf12_19",
+          "min9"
+        ]
+      },
+      {
+        "m": 35,
+        "k": 0,
+        "recipe": [
+          "min9",
+          "old12_20"
+        ]
+      },
+      {
+        "m": 36,
+        "k": 0,
+        "recipe": [
+          "min10",
+          "min11"
+        ]
+      },
+      {
+        "m": 37,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_9_17",
+          "old12_20"
+        ]
+      },
+      {
+        "m": 38,
+        "k": 0,
+        "recipe": [
+          "min7",
+          "min7",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 39,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "min11"
+        ]
+      },
+      {
+        "m": 40,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "min11"
+        ]
+      },
+      {
+        "m": 41,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_9_17",
+          "leaf12_24"
+        ]
+      },
+      {
+        "m": 42,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "dense_residue_seed_11_22"
+        ]
+      },
+      {
+        "m": 43,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "dense_residue_seed_11_22"
+        ]
+      },
+      {
+        "m": 44,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_14_32",
+          "min7"
+        ]
+      },
+      {
+        "m": 45,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_14_32",
+          "small_missing_seed_7_13"
+        ]
+      },
+      {
+        "m": 46,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "dense_residue_seed_11_26"
+        ]
+      },
+      {
+        "m": 47,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "dense_residue_seed_11_26"
+        ]
+      },
+      {
+        "m": 48,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_9_17",
+          "old12_31"
+        ]
+      },
+      {
+        "m": 49,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_13_33",
+          "dense_residue_seed_8_16"
+        ]
+      },
+      {
+        "m": 50,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "k6",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 51,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "dense_residue_seed_8_16",
+          "k6"
+        ]
+      },
+      {
+        "m": 52,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_14_32",
+          "k1",
+          "k6"
+        ]
+      },
+      {
+        "m": 53,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_15_33",
+          "k6"
+        ]
+      },
+      {
+        "m": 54,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "k6",
+          "k6",
+          "min8"
+        ]
+      },
+      {
+        "m": 55,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_15_35",
+          "k6"
+        ]
+      },
+      {
+        "m": 56,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_8_16",
+          "k1",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 57,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_9_17",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 58,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_9_18",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 59,
+        "k": 3,
+        "recipe": [
+          "dense_residue_seed_9_19",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 61,
+        "k": 3,
+        "recipe": [
+          "k3",
+          "k6",
+          "k6",
+          "k6"
+        ]
+      }
+    ],
+    "22": [
+      {
+        "m": 33,
+        "k": 3,
+        "recipe": [
+          "leaf12_16",
+          "min10"
+        ]
+      },
+      {
+        "m": 34,
+        "k": 2,
+        "recipe": [
+          "k1",
+          "leaf12_19",
+          "min9"
+        ]
+      },
+      {
+        "m": 35,
+        "k": 1,
+        "recipe": [
+          "k1",
+          "min9",
+          "old12_20"
+        ]
+      },
+      {
+        "m": 36,
+        "k": 1,
+        "recipe": [
+          "leaf12_19",
+          "min10"
+        ]
+      },
+      {
+        "m": 37,
+        "k": 0,
+        "recipe": [
+          "min10",
+          "old12_20"
+        ]
+      },
+      {
+        "m": 38,
+        "k": 0,
+        "recipe": [
+          "min11",
+          "min11"
+        ]
+      },
+      {
+        "m": 39,
+        "k": 0,
+        "recipe": [
+          "min7",
+          "min8",
+          "small_missing_seed_7_13"
+        ]
+      },
+      {
+        "m": 40,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "old12_20"
+        ]
+      },
+      {
+        "m": 41,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "old12_20"
+        ]
+      },
+      {
+        "m": 42,
+        "k": 0,
+        "recipe": [
+          "leaf12_25",
+          "min10"
+        ]
+      },
+      {
+        "m": 43,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_7_15",
+          "dense_residue_seed_8_16",
+          "min7"
+        ]
+      },
+      {
+        "m": 44,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "leaf12_24"
+        ]
+      },
+      {
+        "m": 45,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "leaf12_25"
+        ]
+      },
+      {
+        "m": 46,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "leaf12_25"
+        ]
+      },
+      {
+        "m": 47,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_15_33",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 48,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_11_22",
+          "dense_residue_seed_11_26"
+        ]
+      },
+      {
+        "m": 49,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_15_35",
+          "small_missing_seed_7_14"
+        ]
+      },
+      {
+        "m": 50,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_13_33",
+          "dense_residue_seed_9_17"
+        ]
+      },
+      {
+        "m": 51,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "old12_31"
+        ]
+      },
+      {
+        "m": 52,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "old12_31"
+        ]
+      },
+      {
+        "m": 53,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_10_20",
+          "old12_33"
+        ]
+      },
+      {
+        "m": 54,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "old12_33"
+        ]
+      },
+      {
+        "m": 55,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_15_35",
+          "k1",
+          "k6"
+        ]
+      },
+      {
+        "m": 56,
+        "k": 2,
+        "recipe": [
+          "dense_residue_seed_10_23",
+          "old12_33"
+        ]
+      },
+      {
+        "m": 57,
+        "k": 0,
+        "recipe": [
+          "k6",
+          "k6",
+          "min10"
+        ]
+      },
+      {
+        "m": 58,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_16_38",
+          "k6"
+        ]
+      },
+      {
+        "m": 59,
+        "k": 1,
+        "recipe": [
+          "k6",
+          "k6",
+          "small_missing_seed_10_19"
+        ]
+      },
+      {
+        "m": 60,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_16_40",
+          "k6"
+        ]
+      },
+      {
+        "m": 61,
+        "k": 0,
+        "recipe": [
+          "dense_residue_seed_10_21",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 62,
+        "k": 4,
+        "recipe": [
+          "dense_residue_seed_10_22",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 63,
+        "k": 1,
+        "recipe": [
+          "dense_residue_seed_10_23",
+          "k6",
+          "k6"
+        ]
+      },
+      {
+        "m": 64,
+        "k": 4,
+        "recipe": [
+          "k4",
+          "k6",
+          "k6",
+          "k6"
+        ]
+      }
+    ]
+  },
+  "inputs": {
+    "dense_residue_seed_10_20": {
+      "n": 10,
+      "m": 20,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_10_20",
+      "mod": "BergeDenseResidueSeeds10",
+      "leaf": false
+    },
+    "dense_residue_seed_10_21": {
+      "n": 10,
+      "m": 21,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_10_21",
+      "mod": "BergeDenseResidueSeeds10",
+      "leaf": false
+    },
+    "dense_residue_seed_10_22": {
+      "n": 10,
+      "m": 22,
+      "k": 4,
+      "expr": "rank_from_dense dense_residue_seed_10_22",
+      "mod": "BergeDenseResidueTargetGaps",
+      "leaf": false
+    },
+    "dense_residue_seed_10_23": {
+      "n": 10,
+      "m": 23,
+      "k": 1,
+      "expr": "rank_from_dense dense_residue_seed_10_23",
+      "mod": "BergeDenseResidueSeeds10",
+      "leaf": false
+    },
+    "dense_residue_seed_11_22": {
+      "n": 11,
+      "m": 22,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_11_22",
+      "mod": "BergeDenseResidueTargetGaps",
+      "leaf": false
+    },
+    "dense_residue_seed_11_26": {
+      "n": 11,
+      "m": 26,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_11_26",
+      "mod": "BergeDenseResidueSeeds11",
+      "leaf": false
+    },
+    "dense_residue_seed_11_27": {
+      "n": 11,
+      "m": 27,
+      "k": 4,
+      "expr": "rank_from_dense dense_residue_seed_11_27",
+      "mod": "BergeDenseResidueSeeds11",
+      "leaf": false
+    },
+    "dense_residue_seed_11_28": {
+      "n": 11,
+      "m": 28,
+      "k": 1,
+      "expr": "rank_from_dense dense_residue_seed_11_28",
+      "mod": "BergeDenseResidueSeeds11",
+      "leaf": false
+    },
+    "dense_residue_seed_13_33": {
+      "n": 13,
+      "m": 33,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_13_33",
+      "mod": "BergeDenseResidueSeeds13",
+      "leaf": false
+    },
+    "dense_residue_seed_14_32": {
+      "n": 14,
+      "m": 32,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_14_32",
+      "mod": "BergeDenseResidueSeeds14A",
+      "leaf": false
+    },
+    "dense_residue_seed_15_33": {
+      "n": 15,
+      "m": 33,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_15_33",
+      "mod": "BergeDenseResidueSeeds15",
+      "leaf": false
+    },
+    "dense_residue_seed_15_35": {
+      "n": 15,
+      "m": 35,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_15_35",
+      "mod": "BergeDenseResidueSeeds15",
+      "leaf": false
+    },
+    "dense_residue_seed_16_38": {
+      "n": 16,
+      "m": 38,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_16_38",
+      "mod": "BergeDenseResidueSeeds16",
+      "leaf": false
+    },
+    "dense_residue_seed_16_40": {
+      "n": 16,
+      "m": 40,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_16_40",
+      "mod": "BergeDenseResidueSeeds16",
+      "leaf": false
+    },
+    "dense_residue_seed_17_43": {
+      "n": 17,
+      "m": 43,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_17_43",
+      "mod": "BergeDenseResidueSeeds17",
+      "leaf": false
+    },
+    "dense_residue_seed_17_44": {
+      "n": 17,
+      "m": 44,
+      "k": 3,
+      "expr": "rank_from_dense dense_residue_seed_17_44",
+      "mod": "BergeDenseResidueSeeds17",
+      "leaf": false
+    },
+    "dense_residue_seed_17_45": {
+      "n": 17,
+      "m": 45,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_17_45",
+      "mod": "BergeDenseResidueSeeds17",
+      "leaf": false
+    },
+    "dense_residue_seed_7_15": {
+      "n": 7,
+      "m": 15,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_7_15",
+      "mod": "BergeDenseResidueSeeds7",
+      "leaf": false
+    },
+    "dense_residue_seed_7_16": {
+      "n": 7,
+      "m": 16,
+      "k": 1,
+      "expr": "rank_from_dense dense_residue_seed_7_16",
+      "mod": "BergeDenseResidueSeeds7",
+      "leaf": false
+    },
+    "dense_residue_seed_7_17": {
+      "n": 7,
+      "m": 17,
+      "k": 1,
+      "expr": "rank_from_dense dense_residue_seed_7_17",
+      "mod": "BergeDenseResidueSeeds7",
+      "leaf": false
+    },
+    "dense_residue_seed_8_16": {
+      "n": 8,
+      "m": 16,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_8_16",
+      "mod": "BergeDenseResidueSeeds8",
+      "leaf": false
+    },
+    "dense_residue_seed_8_17": {
+      "n": 8,
+      "m": 17,
+      "k": 2,
+      "expr": "rank_from_dense dense_residue_seed_8_17",
+      "mod": "BergeDenseResidueSeeds8",
+      "leaf": false
+    },
+    "dense_residue_seed_8_18": {
+      "n": 8,
+      "m": 18,
+      "k": 2,
+      "expr": "rank_from_dense dense_residue_seed_8_18",
+      "mod": "BergeDenseResidueSeeds8",
+      "leaf": false
+    },
+    "dense_residue_seed_9_17": {
+      "n": 9,
+      "m": 17,
+      "k": 0,
+      "expr": "rank_from_dense dense_residue_seed_9_17",
+      "mod": "BergeDenseResidueSeeds9",
+      "leaf": false
+    },
+    "dense_residue_seed_9_18": {
+      "n": 9,
+      "m": 18,
+      "k": 1,
+      "expr": "rank_from_dense dense_residue_seed_9_18",
+      "mod": "BergeDenseResidueSeeds9",
+      "leaf": false
+    },
+    "dense_residue_seed_9_19": {
+      "n": 9,
+      "m": 19,
+      "k": 3,
+      "expr": "rank_from_dense dense_residue_seed_9_19",
+      "mod": "BergeDenseResidueSeeds9",
+      "leaf": false
+    },
+    "k1": {
+      "n": 1,
+      "m": 0,
+      "k": 1,
+      "expr": "complete_small_arbitrary_rank 1 (by decide)",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "k2": {
+      "n": 2,
+      "m": 0,
+      "k": 2,
+      "expr": "complete_small_arbitrary_rank 2 (by decide)",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "k3": {
+      "n": 3,
+      "m": 1,
+      "k": 3,
+      "expr": "complete_small_arbitrary_rank 3 (by decide)",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "k4": {
+      "n": 4,
+      "m": 4,
+      "k": 4,
+      "expr": "complete_small_arbitrary_rank 4 (by decide)",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "k5": {
+      "n": 5,
+      "m": 10,
+      "k": 5,
+      "expr": "complete_small_arbitrary_rank 5 (by decide)",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "k6": {
+      "n": 6,
+      "m": 20,
+      "k": 0,
+      "expr": "arbitrary_rank_of_full Positive.full_realized_one",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "leaf12_16": {
+      "n": 12,
+      "m": 16,
+      "k": 3,
+      "expr": "by\n  apply arbitrary_rank_of_leaf_checked Positive.smallCert12_16 Positive.smallCert12_16_checked {9,10,11}\n  \u00b7 rw [Positive.smallCert12_16.card_eq Positive.smallCert12_16_checked.uniform]; decide\n  \u00b7 decide\n  \u00b7 decide",
+      "mod": "BergeSmallSeed12_16",
+      "leaf": true
+    },
+    "leaf12_18": {
+      "n": 12,
+      "m": 18,
+      "k": 2,
+      "expr": "by\n  apply arbitrary_rank_of_leaf_checked Positive.smallCert12_18 Positive.smallCert12_18_checked {7,9}\n  \u00b7 rw [Positive.smallCert12_18.card_eq Positive.smallCert12_18_checked.uniform]; decide\n  \u00b7 decide\n  \u00b7 decide",
+      "mod": "BergeSmallSeed12_18",
+      "leaf": true
+    },
+    "leaf12_19": {
+      "n": 12,
+      "m": 19,
+      "k": 1,
+      "expr": "by\n  apply arbitrary_rank_of_leaf_checked Positive.smallCert12_19 Positive.smallCert12_19_checked {11}\n  \u00b7 rw [Positive.smallCert12_19.card_eq Positive.smallCert12_19_checked.uniform]; decide\n  \u00b7 decide\n  \u00b7 decide",
+      "mod": "BergeSmallSeed12_19",
+      "leaf": true
+    },
+    "leaf12_21": {
+      "n": 12,
+      "m": 21,
+      "k": 1,
+      "expr": "by\n  apply arbitrary_rank_of_leaf_checked Positive.smallCert12_21 Positive.smallCert12_21_checked {10}\n  \u00b7 rw [Positive.smallCert12_21.card_eq Positive.smallCert12_21_checked.uniform]; decide\n  \u00b7 decide\n  \u00b7 decide",
+      "mod": "BergeSmallSeed12_21",
+      "leaf": true
+    },
+    "leaf12_23": {
+      "n": 12,
+      "m": 23,
+      "k": 1,
+      "expr": "by\n  apply arbitrary_rank_of_leaf_checked Positive.smallCert12_23 Positive.smallCert12_23_checked {8}\n  \u00b7 rw [Positive.smallCert12_23.card_eq Positive.smallCert12_23_checked.uniform]; decide\n  \u00b7 decide\n  \u00b7 decide",
+      "mod": "BergeSmallSeed12_23",
+      "leaf": true
+    },
+    "leaf12_24": {
+      "n": 12,
+      "m": 24,
+      "k": 0,
+      "expr": "by\n  apply arbitrary_rank_of_leaf_checked Positive.smallCert12_24 Positive.smallCert12_24_checked \u2205\n  \u00b7 rw [Positive.smallCert12_24.card_eq Positive.smallCert12_24_checked.uniform]; decide\n  \u00b7 decide\n  \u00b7 decide",
+      "mod": "BergeSmallSeed12_24",
+      "leaf": true
+    },
+    "leaf12_25": {
+      "n": 12,
+      "m": 25,
+      "k": 0,
+      "expr": "by\n  apply arbitrary_rank_of_leaf_checked Positive.smallCert12_25 Positive.smallCert12_25_checked \u2205\n  \u00b7 rw [Positive.smallCert12_25.card_eq Positive.smallCert12_25_checked.uniform]; decide\n  \u00b7 decide\n  \u00b7 decide",
+      "mod": "BergeSmallSeed12_25",
+      "leaf": true
+    },
+    "leaf12_26": {
+      "n": 12,
+      "m": 26,
+      "k": 1,
+      "expr": "by\n  apply arbitrary_rank_of_leaf_checked Positive.smallCert12_26 Positive.smallCert12_26_checked {4}\n  \u00b7 rw [Positive.smallCert12_26.card_eq Positive.smallCert12_26_checked.uniform]; decide\n  \u00b7 decide\n  \u00b7 decide",
+      "mod": "BergeSmallSeed12_26",
+      "leaf": true
+    },
+    "leaf12_27": {
+      "n": 12,
+      "m": 27,
+      "k": 1,
+      "expr": "by\n  apply arbitrary_rank_of_leaf_checked Positive.smallCert12_27 Positive.smallCert12_27_checked {3}\n  \u00b7 rw [Positive.smallCert12_27.card_eq Positive.smallCert12_27_checked.uniform]; decide\n  \u00b7 decide\n  \u00b7 decide",
+      "mod": "BergeSmallSeed12_27",
+      "leaf": true
+    },
+    "leaf18_30": {
+      "n": 18,
+      "m": 30,
+      "k": 0,
+      "expr": "by\n  apply arbitrary_rank_of_leaf_checked Positive.smallCert18_30 Positive.smallCert18_30_checked \u2205\n  \u00b7 rw [Positive.smallCert18_30.card_eq Positive.smallCert18_30_checked.uniform]; decide\n  \u00b7 decide\n  \u00b7 decide",
+      "mod": "BergeSmallSeed18_30",
+      "leaf": true
+    },
+    "min10": {
+      "n": 10,
+      "m": 17,
+      "k": 0,
+      "expr": "arbitrary_rank_of_full residueMinPad10_full",
+      "mod": "BergeResidueMinimalPads",
+      "leaf": false
+    },
+    "min11": {
+      "n": 11,
+      "m": 19,
+      "k": 0,
+      "expr": "arbitrary_rank_of_full residueMinPad11_full",
+      "mod": "BergeResidueMinimalPads",
+      "leaf": false
+    },
+    "min7": {
+      "n": 7,
+      "m": 12,
+      "k": 0,
+      "expr": "arbitrary_rank_of_full residueMinPad7_full",
+      "mod": "BergeResidueMinimalPads",
+      "leaf": false
+    },
+    "min8": {
+      "n": 8,
+      "m": 14,
+      "k": 0,
+      "expr": "arbitrary_rank_of_full residueMinPad8_full",
+      "mod": "BergeResidueMinimalPads",
+      "leaf": false
+    },
+    "min9": {
+      "n": 9,
+      "m": 15,
+      "k": 0,
+      "expr": "arbitrary_rank_of_full residueMinPad9_full",
+      "mod": "BergeResidueMinimalPads",
+      "leaf": false
+    },
+    "old12_20": {
+      "n": 12,
+      "m": 20,
+      "k": 0,
+      "expr": "arbitrary_rank_of_full Positive.sparsePadSeed",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "old12_28": {
+      "n": 12,
+      "m": 28,
+      "k": 1,
+      "expr": "arbitrary_rank_of_except Positive.old_except_12",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "old12_29": {
+      "n": 12,
+      "m": 29,
+      "k": 1,
+      "expr": "arbitrary_rank_of_except Positive.old_except_11",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "old12_31": {
+      "n": 12,
+      "m": 31,
+      "k": 0,
+      "expr": "arbitrary_rank_of_except Positive.old_except_9",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "old12_33": {
+      "n": 12,
+      "m": 33,
+      "k": 1,
+      "expr": "arbitrary_rank_old_seven",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "old18_50": {
+      "n": 18,
+      "m": 50,
+      "k": 0,
+      "expr": "arbitrary_rank_of_except Positive.upper_seed_10",
+      "mod": "BergeArbitrarySeedComposition",
+      "leaf": false
+    },
+    "small_missing_seed_10_19": {
+      "n": 10,
+      "m": 19,
+      "k": 1,
+      "expr": "rank_from_dense small_missing_seed_10_19",
+      "mod": "BergeSmallMissing10",
+      "leaf": false
+    },
+    "small_missing_seed_11_18": {
+      "n": 11,
+      "m": 18,
+      "k": 1,
+      "expr": "rank_from_dense small_missing_seed_11_18",
+      "mod": "BergeSmallMissing11",
+      "leaf": false
+    },
+    "small_missing_seed_11_24": {
+      "n": 11,
+      "m": 24,
+      "k": 3,
+      "expr": "rank_from_dense small_missing_seed_11_24",
+      "mod": "BergeSmallMissing11",
+      "leaf": false
+    },
+    "small_missing_seed_11_25": {
+      "n": 11,
+      "m": 25,
+      "k": 1,
+      "expr": "rank_from_dense small_missing_seed_11_25",
+      "mod": "BergeSmallMissing11",
+      "leaf": false
+    },
+    "small_missing_seed_15_22": {
+      "n": 15,
+      "m": 22,
+      "k": 3,
+      "expr": "rank_from_dense small_missing_seed_15_22",
+      "mod": "BergeSmallMissingBottom15",
+      "leaf": false
+    },
+    "small_missing_seed_16_23": {
+      "n": 16,
+      "m": 23,
+      "k": 3,
+      "expr": "rank_from_dense small_missing_seed_16_23",
+      "mod": "BergeSmallMissingBottom16",
+      "leaf": false
+    },
+    "small_missing_seed_7_10": {
+      "n": 7,
+      "m": 10,
+      "k": 2,
+      "expr": "rank_from_dense small_missing_seed_7_10",
+      "mod": "BergeSmallMissing7",
+      "leaf": false
+    },
+    "small_missing_seed_7_11": {
+      "n": 7,
+      "m": 11,
+      "k": 1,
+      "expr": "rank_from_dense small_missing_seed_7_11",
+      "mod": "BergeSmallMissing7",
+      "leaf": false
+    },
+    "small_missing_seed_7_13": {
+      "n": 7,
+      "m": 13,
+      "k": 0,
+      "expr": "rank_from_dense small_missing_seed_7_13",
+      "mod": "BergeSmallMissing7",
+      "leaf": false
+    },
+    "small_missing_seed_7_14": {
+      "n": 7,
+      "m": 14,
+      "k": 0,
+      "expr": "rank_from_dense small_missing_seed_7_14",
+      "mod": "BergeSmallMissing7",
+      "leaf": false
+    },
+    "small_missing_seed_8_11": {
+      "n": 8,
+      "m": 11,
+      "k": 2,
+      "expr": "rank_from_dense small_missing_seed_8_11",
+      "mod": "BergeSmallMissing8",
+      "leaf": false
+    },
+    "small_missing_seed_8_13": {
+      "n": 8,
+      "m": 13,
+      "k": 1,
+      "expr": "rank_from_dense small_missing_seed_8_13",
+      "mod": "BergeSmallMissing8",
+      "leaf": false
+    },
+    "small_missing_seed_9_13": {
+      "n": 9,
+      "m": 13,
+      "k": 2,
+      "expr": "rank_from_dense small_missing_seed_9_13",
+      "mod": "BergeSmallMissing9",
+      "leaf": false
+    }
+  }
+}

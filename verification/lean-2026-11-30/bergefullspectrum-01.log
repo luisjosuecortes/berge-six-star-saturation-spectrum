@@ -1,0 +1,5 @@
+'CampaignII.Berge.spectrum_two_obligations_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.arbitrary_order_exact_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.arbitrary_realized_iff_exact_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+CampaignII.Berge.arbitrary_realized_iff_exact_spectrum (n m : ℕ) :
+  CampaignII.Berge.ArbitraryRealized n m ↔ 3 * m ≤ 10 * n ∧ CampaignII.Berge.SpectrumFormula n m (10 * n - 3 * m)

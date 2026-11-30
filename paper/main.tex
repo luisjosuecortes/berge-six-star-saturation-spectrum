@@ -1,0 +1,1018 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype,booktabs,array,xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!60!black}
+\usepackage{needspace,etoolbox}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\pretocmd{\section}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{5\baselineskip}}{}{}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\K}{K^{(3)}}
+\newcommand{\R}{\mathcal R}
+\title{The exact saturation spectrum of three-uniform Berge six-stars}
+\author{Luis Josu\'e Cort\'es Anzurez}
+\date{30 November 2026}
+\hypersetup{pdfauthor={Luis Josu\'e Cort\'es Anzurez},pdftitle={The exact saturation spectrum of three-uniform Berge six-stars}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We determine the saturation spectrum of simple three-uniform
+Berge-\(K_{1,6}\)-saturated hypergraphs at every order. In terms
+of the total degree defect \(D=10n-3m\), the admissible near-extremal
+defects depend only on \(n\bmod6\); the lower endpoint is governed
+by \(5n\le3m+12\), with four exceptional small pairs. Explicit
+saturated seeds, deficiency-compatible disjoint unions and complete
+six-block padding prove the constructive direction. The converse
+uses a sharp residual inequality, regular and irregular degree-nine
+blocks, and local shadow and crossing-incidence inequalities.
+Every nonexistence argument is structural, not an exhaustive
+enumeration of candidate hypergraphs. Both directions, including
+all small orders, are kernel-certified in Lean 4.19.0. A second
+certified proof of one local obstruction uses finite refutations.
+The accompanying proof bundle contains the detailed structural
+arguments, literal edge lists, independent exact positive-data
+verifiers, and the pinned formal source closure.
+\end{abstract}
+
+\section{Definitions and main results}
+A simple three-uniform hypergraph \(G=(V,E)\) consists of a finite
+vertex set \(V\) and a set \(E\subseteq\binom V3\). A Berge six-star
+is a center \(v\), six distinct leaves \(u_1,\ldots,u_6\in V\setminus\{v\}\),
+and six distinct hyperedges \(e_1,\ldots,e_6\), with
+\(\{v,u_i\}\subseteq e_i\) for each \(i\).
+A hypergraph is saturated if it is Berge-six-star-free and adjoining
+any missing triple creates a Berge six-star. We include empty vertex
+sets and regard the insertion condition as vacuous when no triple is
+missing. Write \(\R(n,m)\) if such a hypergraph exists on \(n\)
+vertices with \(m\) edges, and \(S(n)=\{m:\R(n,m)\}\).
+
+
+\begin{theorem}[Exact saturation spectrum]\label{thm:all}
+For \(n,m\in\N\), let \(D=10n-3m\) and \(r=n\bmod6\), with \(D\)
+computed in the integers. Then \(\R(n,m)\) holds if and only if
+\(D\ge0\) and one of the following holds:
+\begin{enumerate}
+\item \(0\le n\le6\) and \(m=\binom n3\);
+\item \(n\ge7\), \(5n\le3m+12\),
+\((n,m)\notin\{(7,8),(7,9),(8,10),(9,11)\}\),
+and \(D\) belongs to the set in the following table.
+\end{enumerate}
+\begin{center}
+\begin{tabular}{cl}
+\toprule
+\(r\)& Allowed total degree defects \(D\)\\
+\midrule
+0 & \(0,\ 21,\ \text{or }D\ge27\)\\
+1 & \(10,\ \text{or }D\ge19\)\\
+2 & \(20,\ \text{or }D\ge26\)\\
+3 & \(27,\ \text{or }D\ge33\)\\
+4 & \(D\ge28\)\\
+5 & \(20,\ \text{or }D\ge26\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The identity \(D+3m=10n\) already enforces \(D\equiv n\pmod3\).
+\end{theorem}
+For orders at most six the complete triple system is the only
+saturated system, because a six-star requires seven distinct
+vertices. The rest of the article proves the two directions of
+Theorem~\ref{thm:all}. The detailed proofs in
+\texttt{paper/supplement/} are an integral part of the manuscript;
+\texttt{PROOF-INDEX.md} records their exact dependency order.
+For example, the theorem gives
+\[
+ S(7)=\{10,11,\ldots,17,20\},\qquad
+ S(8)=\{11,12,\ldots,18,20\}.
+\]
+Thus knowing the smallest and largest sizes does not determine the
+spectrum: gaps persist near its upper end. In the constructive
+direction we build a system for each allowed pair, using explicit
+seeds and compatible disjoint unions. In the reverse direction,
+degree and shadow restrictions isolate complete six-blocks; the
+residual defect bound reduces the problem to small orders, which
+are excluded by structural inequalities, not failed searches.
+We first establish the divisible-six case and two useful intermediate
+finite reductions, then settle every remaining obstruction.
+
+\begin{theorem}[Exact six-divisible spectrum]\label{thm:six}
+For \(q\in\N=\{0,1,\ldots\}\),
+\[
+ S(6q)=
+ \begin{cases}
+ \{0\},&q=0,\\
+ \{20\},&q=1,\\
+ ([10q-4,20q-9]\cap\Z)\ \cup\ \{20q-7,20q\},&q\ge2.
+ \end{cases}
+\]
+\end{theorem}
+
+At arbitrary order use the total degree defect \(D=10n-3m\).
+Every realization has \(D\ge0\), as proved below.
+The next theorem does not require that \(n\) be divisible by six.
+\begin{theorem}[Finite reduction to 53]\label{thm:53}
+Let \(n,m,D\in\N\) satisfy \(D+3m=10n\). Then \(\R(n,m)\)
+holds if and only if either
+\[
+ n\ge23,\qquad 5n\le3m+12,\qquad D>77,
+\]
+or there are \(n_0,m_0,c\in\N\) such that
+\begin{equation}\label{eq:seed53}
+ \R(n_0,m_0),\quad n_0\le53,\quad
+ n=n_0+6c,\quad m=m_0+20c,\quad D+3m_0=10n_0.
+\end{equation}
+\end{theorem}
+Section~\ref{sec:22} gives the independently certified refinement
+with a larger explicit positive band and \(n_0\le22\).
+We state this refinement separately to distinguish the original
+53-vertex reduction from the later composed seed table.
+The reductions are intermediate equivalences; the remaining
+existence questions are decided in Section~\ref{sec:complete}.
+
+\section{Local rank and elementary bounds}\label{sec:local}
+For \(v\in V\), the link \(L_v\) is the simple graph on the
+shadow-neighbors of \(v\), with pair \(xy\) an edge if and only if
+\(\{v,x,y\}\in E\). The rank \(\rho(v)\) is the maximum number
+of distinct link edges assigned distinct incident link vertices.
+It is the matching number of the edge--vertex incidence bipartite
+graph, or equivalently the maximum number of leaves in a Berge star
+centered at \(v\). Throughout, rank terminology refers to a Berge-six-star-free system. Call \(v\) full when \(\rho(v)=5\), deficient
+when \(\rho(v)<5\), narrow when its shadow has at most five vertices,
+and wide otherwise. The ordinary degree \(d(v)\) is the number of
+hyperedges containing \(v\); the codegree \(\lambda(v,w)\) is the
+number containing both \(v,w\).
+
+For a connected supported link component on \(s\) vertices, a tree
+has rank \(s-1\), and a component with a cycle has rank \(s\).
+Indeed orient a tree away from a chosen root and assign each
+edge to its child; on a cycle assign edges cyclically, and attach
+a spanning forest to the cycle to assign the other vertices.
+The number of edges or vertices gives the matching upper bound
+in each case. Rank is additive on disjoint components.
+This proves the exact formula
+\[
+ \rho(L)=\sum_{C\text{ component of }L}\min\{|E(C)|,|V(C)|\}.
+\]
+Isolated link vertices, if included, contribute zero.
+
+In a free system the rank of every link is at most five.
+If there is no cyclic component, its edge count is at most five.
+There can be at most one cyclic component; if it has \(s=3,4,5\)
+vertices, the number of edges in the entire link is at most
+\(\binom s2+5-s\), respectively \(5,7,10\).
+It follows that \(d(v)\le10\), and for degrees \(10,9,8\)
+the supported link is respectively \(K_5,K_5-e,K_5-2e\).
+All positive codegrees at these vertices are at least two.
+At degree nine there are three codegree-four neighbors and two
+codegree-three neighbors. Every wide vertex has degree at most seven.
+
+For the lower edge bound, the vertices of degree at most four
+must induce a complete triple system. Inserting a missing triple
+among them would leave all its possible centers with degree at
+most five, so could not create a six-star. There are at most
+four such vertices: five would force degree at least six.
+If their number is \(u\), the remaining vertices have degree
+at least five, and counting their incidences separately from
+the complete triples gives
+\[
+ 3m\ge5(n-u)+3\binom u3\ge5n-12.
+\]
+The final inequality follows by checking \(u=0,1,2,3,4\).
+Together with \(3m=\sum_v d(v)\le10n\), these establish
+\begin{equation}\label{eq:bounds}
+ 5n\le3m+12,\qquad 3m\le10n .
+\end{equation}
+The inequalities hold also at the small orders with no missing
+triple. In particular for \(n=6q\) we have \(10q-4\le m\le20q\).
+
+Two consequences of the link classification will be used repeatedly.
+A missing triple all of whose pairs are shadow-edges and all of
+whose vertices are narrow cannot be saturated: no center gains
+a sixth supported link vertex. Hence any such shadow triangle
+must be an edge. Also every degree-nine vertex has a wide neighbor.
+To see the latter, let \(P\) be its closed shadow of size six.
+If all its neighbors were narrow, its three codegree-four
+neighbors would have their entire shadow inside \(P\).
+The two remaining neighbors, \(p,q\), each already see the
+center and those three vertices. An exterior incidence at
+one of them cannot use any of the four locked vertices, and
+would otherwise require two additional neighbors (including
+the other port if it is used), contradicting narrowness.
+Thus neither port can cross outside \(P\).
+The missing triple consisting of the center and the two ports
+could not create a star at any of its three centers, a contradiction.
+A vertex of degree at most seven has at most four degree-nine
+neighbors, since each contributes at least three to the sum of
+codegrees, which equals twice its degree and is at most fourteen.
+
+\section{Saturation-preserving unions and finite certificates}
+If individually saturated systems have disjoint vertex sets,
+a mixed missing triple containing a full vertex can be saturated
+by extending its old five-witness with the inserted triple and
+a leaf in another component. A mixed triple containing only
+deficient vertices cannot create a six-star: removing the new
+edge and its assigned leaf from a new star would yield a
+five-witness at one of those vertices. Thus a finite disjoint
+union of saturated summands is saturated precisely when every
+mixed triple has a full vertex, equivalently when at most one
+summand has deficient vertices or their total number is at most two.
+In particular, adding any all-full saturated summand is valid.
+One cannot assume unrestricted disjoint-union closure.
+
+The complete six-block \(\K_6\) is free and saturated, with
+20 edges and every vertex full (use a cycle in its link \(K_5\)).
+It increases order by six and size by twenty, preserving \(D\).
+The fixed sparse twelve-vertex seed in the supplement is a
+5-regular linear triple system with 20 edges. It is free by degree,
+and full because its five incident pairs at each vertex are
+disjoint. At a missing triple, choose a center and another vertex.
+If that other vertex is a neighbor, assign the unique old link edge
+containing it to its other endpoint; otherwise it is already
+available. Append the new edge with the available leaf.
+This proves saturation and permits sparse padding by \((12,20)\).
+An all-full seed may also be combined with an isolated \(\K_3\).
+
+The file \texttt{verification/seeds.json} contains the literal
+zero-based edge sets for the divisible-six and earlier residue
+constructions, with source identifiers. The additional small-order
+witnesses and recipes are in \texttt{small-positive-complete.json}.
+The accompanying \texttt{verify\_seeds.py}
+implements the rank formula just proved: it checks triple
+uniformity, distinctness, cardinality and all link ranks, then
+checks every missing triple for a center whose link rank reaches
+six after inserting the corresponding pair. It also counts
+deficient vertices and verifies the required finite composition
+recipes. This is an exact finite positive verification, with
+no inference from unsuccessful searches. The historical Lean
+certificates establish these same realization obligations by
+checked incidence covers and explicit five-witnesses.
+
+\section{Proof of the six-divisible spectrum}
+\subsection{Constructive coverage}
+Write \(R(q,m)=\R(6q,m)\), and call \(d=20q-m\) the edge deficit
+at order \(6q\); thus the total degree defect is \(D=3d\).
+For \(b=0,\ldots,9\), let \(s_b=3\) when \(b\le3\) and \(s_b=4\)
+otherwise. The finite bottom seed table gives
+\[
+ R(s_b,10s_b-4+b),\qquad
+ R(s_b+1,10(s_b+1)-4+b).
+\]
+Each seed is its listed active system plus an isolated complete triple.
+The supplement checks that the active system is full and saturated.
+For every \(p\ge s_b\), write \(p=s_b+e+2a\) with \(e=0\) or \(1\)
+and \(a\ge0\). Padding the appropriate bottom seed by \(a\)
+sparse twelve-blocks gives \(R(p,10p-4+b)\).
+
+The upper direct witnesses in the seed data are as follows.
+\begin{center}
+\small
+\begin{tabular}{r|rrrrrrrrrr}
+\toprule
+$d$&10&13&14&15&16&17&18&19&25&30\\
+\midrule
+order&18&18&24&18&24&18&24&30&30&30\\
+size&50&47&66&45&64&43&62&81&75&70\\
+\bottomrule
+\end{tabular}
+\end{center}
+There are also historical order-twelve witnesses at deficits
+\(7,9,11,12\). The following deficit pairs produce the
+remaining order-at-most-thirty witnesses:
+\begin{center}
+\small
+\begin{tabular}{r|rrrrrrrrr}
+\toprule
+$d$&20&21&22&23&24&26&27&28&29\\
+\midrule
+pair&9+11&9+12&11+11&11+12&12+12&9+17&12+15&11+17&12+17\\
+\bottomrule
+\end{tabular}
+\end{center}
+The union condition is satisfied by the actual deficiency counts
+(or their verified upper bounds); the supplement checks it for
+each pair. Complete-six padding brings each listed witness to
+order thirty. Hence every \(d\in[9,30]\cap\Z\), and \(d=7,0\),
+is realized at order thirty and every larger multiple of six.
+
+For \(q\ge5\) and \(10q-4\le m\le20q-9\), let \(d=20q-m\).
+If \(d\le30\), the upper witnesses suffice. If \(d\ge31\),
+write \(m-(10q-4)=10c+b\), \(0\le b\le9\). Put \(p=q-c\).
+Then \(d=10p+4-b\), so \(10p\ge27+b\), giving \(p\ge3\);
+if \(b\ge4\) it gives \(p\ge4\). Thus \(p\ge s_b\).
+The bottom construction at \(p\) followed by \(c\) complete-six
+pads gives \(10p-4+b+20c=m\) edges on \(6q\) vertices.
+Deficits seven and zero are obtained from their stated seeds.
+For \(q=2\), the small seed table gives every size \(16,\ldots,31\),
+as well as 33 and 40 (including the sparse and historical witnesses).
+For \(q=3\), bottom seeds give \(26,\ldots,29\), small seeds
+give \(30,\ldots,35\), and padding \(q=2\) gives
+\(36,\ldots,51,53,60\).
+For \(q=4\), bottom seeds give \(36,\ldots,45\), and padding
+\(q=3\) gives \(46,\ldots,71,73,80\).
+This establishes every positive assertion in Theorem~\ref{thm:six}
+without an asymptotic coverage theorem.
+
+\subsection{Excluding the upper deficits}
+Here we record the structure of the negative proof; the full
+elementary case analysis is in the accompanying
+\texttt{paper/supplement/structural-exclusions.md}, which states all
+local hypotheses and reproduces the twelve-vertex argument in
+detail. The proof uses only the link-rank facts of
+Section~\ref{sec:local}, degree and codegree counting, and
+saturation. It does not appeal to an enumeration of all
+hypergraphs of a given order.
+
+Let \(D=\sum_v(10-d(v))=60q-3m\). For a degree-ten vertex \(v\),
+its closed shadow \(P\) is a six-set. Any neighbor of \(v\)
+with a crossing edge outside \(P\) has a link containing
+a four-edge star centered at \(v\) and a crossing edge.
+A cyclic component containing the star would consume at least
+five rank units and the exterior incidence would require
+another. Thus its link is a forest with at most five edges;
+it has exactly the four spokes and one crossing edge.
+All other neighbors then have degree at most seven, and
+\(P\) costs at least 17 defect units. Exterior endpoints
+have codegree one to the crossing neighbor and hence degree
+at most seven. If no neighbor crosses, \(P\) is isolated
+and saturation forces it to be complete.
+
+For \(D\le18\), a crossing neighborhood and one exterior
+endpoint would cost at least \(17+3=20\), impossible.
+Remove the isolated complete six-blocks; the residual is
+isolated, saturated, and has the same defect. It has no degree-ten
+vertices. Its order \(r\) is a multiple of six and cannot be six,
+since saturation on six vertices forces completeness.
+Let \(y,x,z\) count vertices of degree nine, eight and at most seven.
+Then \(D\ge r+x+2z\) and \(y\le4z\) by the wide-neighbor bound.
+For a nonempty residual these imply \(r=12\), with
+\((y,x,z)=(8,2,2)\) or \((9,0,3)\), all low vertices wide of
+degree seven. Such a vertex has link \(K_4\sqcup K_2\): the
+rank budget five, wide support, and seven edges force this.
+The two endpoints of its isolated link edge have codegree
+one and are low. The first profile has too few low vertices;
+in the second, every degree-nine vertex must have its three
+codegree-four neighbors among the nine degree-nine vertices,
+contradicting the handshake identity. Thus \(D=0\)
+whenever \(D\le18\).
+
+For \(D=24\), the detailed crossing calculation in the supplement
+again excludes a residual degree-ten vertex. The same inequalities
+force a twelve-vertex residual, in which
+\[
+ y=\sum_{d(v)\le7}(8-d(v)).
+\]
+The supplement excludes wide codegree-four neighbors at degree
+nine, then shows that every degree-nine vertex lies in a
+six-vertex block consisting of a four-vertex narrow core
+and two ports. The core and all triples with one port and
+two core vertices are present. The ports are either wide
+degree seven with link \(K_4\sqcup K_2\), or narrow degree six
+with link \(K_4\); at least one is wide. Weak wide ports
+are excluded using the displayed defect equation. Blocks
+are disjoint and contain four degree-nine vertices each.
+The cases of two blocks, one block, and no blocks are separately
+ruled out in the supplement, the last by the structure of the
+five-regular shadow of an all-degree-eight twelve-vertex system.
+This proves \(D\ne24\).
+
+These exclusions and \eqref{eq:bounds} leave precisely the
+sizes constructed above for \(q\ge2\). At order zero there
+are no triples. At order six any triple insertion still
+leaves at most five possible leaves at every center, so a
+saturated system has every triple. This completes the proof
+of Theorem~\ref{thm:six}.
+
+\section{An arbitrary-order residual estimate}
+We now work at arbitrary order. Delete every isolated complete
+six-block that is the closed shadow of a degree-ten vertex.
+Such blocks coincide or are disjoint; their union consists
+entirely of degree-ten vertices. Let \(Z\) be the remaining
+vertex set, and let \(H\) be the degree-ten vertices of \(Z\).
+Write \(D_X=\sum_{v\in X}(10-d(v))\) for any vertex subset \(X\).
+
+For each \(v\in H\), its closed shadow \(P_v\) crosses and has
+six vertices. The crossing argument above shows that the
+other five vertices of \(P_v\) have degree at most seven
+and \(D_{P_v}\ge17\).
+In fact any exterior vertex adjacent in the shadow to a vertex
+of \(P_v\) has degree at most seven: it cannot meet \(v\), and
+a crossing neighbor of \(v\) has exactly four internal
+spokes and one crossing edge, so its codegree with any
+exterior endpoint is one. Thus two distinct degree-ten
+vertices of \(H\) cannot be adjacent, and their closed
+shadows cannot overlap (an overlap would make one exterior
+degree-ten vertex adjacent to the other's shadow).
+All these shadows lie in \(Z\).
+
+Let \(R=\bigcup_{v\in H}P_v\) and \(W=Z\setminus R\).
+Then \(|R|=6|H|\) and \(D_R\ge17|H|\).
+All vertices of \(W\) have degree at most nine. Every degree-nine
+vertex in \(W\) has a wide neighbor of degree at most seven,
+which belongs to \(Z\) because \(Z\) is isolated, and cannot
+belong to \(R\) by the exterior adjacency exclusion.
+If \(y,x,z\) denote the counts in \(W\) of degrees nine, eight,
+and at most seven, then \(y\le4z\) and
+\[
+ D_W\ge y+2x+3z,\qquad
+ 5D_W-7|W|\ge-2y+3x+8z\ge0 .
+\]
+The two defect budgets are disjoint. Consequently
+\begin{equation}\label{eq:sharp}
+ 7|Z|+43|H|=7|W|+85|H|\le5D .
+\end{equation}
+The term \(43=85-42\) measures the additional charge
+from the crossing neighborhoods.
+
+The induced triple system on \(Z\) remains saturated.
+Indeed a star created by inserting a missing triple in \(Z\)
+has its center in that triple; every old edge through that
+center is contained in \(Z\) by isolation, so the entire
+witness lies in \(Z\). Freeness and uniformity descend.
+This uses isolation, not a general assertion that induced
+subhypergraphs of saturated systems are saturated.
+
+If \(c\) complete six-blocks were removed, the remaining
+saturated system has \(n_0=|Z|\), \(m_0\) edges and the same
+total degree defect \(D\). Hence
+\begin{equation}\label{eq:residual}
+ 7n_0\le5D,\quad n=n_0+6c,\quad m=m_0+20c,\quad
+ D+3m_0=10n_0 .
+\end{equation}
+Conversely any realized seed obeying these arithmetic
+relations can be padded by \(c\) complete six-blocks.
+This proves an exact bounded-defect equivalence at every
+order, including the empty residual.
+
+\section{Five residue pads and the reduction to 53}
+For each \(r\in\{1,\ldots,5\}\), the supplement contains a
+full-rank saturated pad of order \(6+r\) and size
+\(p_r=\lceil5(6+r)/3\rceil\).
+The sum of degrees proves that this is the smallest
+possible size for an all-full system on that order.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+residue \(r\)&order&size \(p_r\)&defect \(d_r=10(6+r)-3p_r\)\\
+\midrule
+1&7&12&34\\
+2&8&14&38\\
+3&9&15&45\\
+4&10&17&49\\
+5&11&19&53\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each pad is a literal checked hypergraph; its all-full property
+and saturation are verified in the supplementary finite checks.
+
+Write \(n=6q+r\), \(q\ge3,\ 1\le r\le5\), and assume
+\(5n\le3m+12\) and \(D+3m=10n\).
+The proposed base has order \(6(q-1)\) and size \(m-p_r\).
+Since \(5(6+r)\le3p_r\le5(6+r)+2\), the lower edge bound
+is exactly \(m-p_r\ge10(q-1)-4\) (use integrality).
+In particular \(m\ge p_r\). Its total degree defect is
+\(D-d_r\), a multiple of three. Theorem~\ref{thm:six} therefore
+realizes the base whenever
+\[
+ D\ge d_r+27,\qquad\text{or}\qquad
+ D=d_r+21,\qquad\text{or}\qquad D=d_r .
+\]
+Adding the all-full pad gives the desired size \(m\).
+For \(n\ge23\) and \(D>77\), the first alternative holds:
+\(D-d_r>77-53=24\), and is divisible by three.
+At residue zero the six-divisible theorem gives the same
+unconditional bulk directly. Thus every pair with
+\(n\ge23,\ D>77,\ 5n\le3m+12\) is realized.
+
+For \(D\le77\), \eqref{eq:residual} gives \(7n_0\le385\),
+hence \(n_0\le55\). If \(n_0=54\), then \(D\ge76\) and
+\(D\equiv0\pmod3\), impossible for \(76\le D\le77\).
+If \(n_0=55\), then \(D=77\), whereas
+\(D\equiv 10\cdot55\equiv1\pmod3\), also impossible.
+So \(n_0\le53\). If a realized pair has \(D>77\)
+and \(n<23\), take the pair itself as a seed, with \(c=0\).
+These observations prove the forward implication of
+Theorem~\ref{thm:53}. Conversely the bulk was proved
+constructively, and every realized seed in \eqref{eq:seed53}
+pads to the specified pair. This proves the equivalence.
+
+\section{Certified refinement to 22 vertices}\label{sec:22}
+The following later result uses the completed positive composition
+table. Its data are frozen separately from the preceding proof,
+so the 53-vertex theorem does not depend on this refinement.
+
+For nonzero residues define \(U(r)\) by
+\begin{center}
+\begin{tabular}{rl}
+\toprule
+\(r\)&\(U(r)\)\\
+\midrule
+1&\(1,4,7,13,16\)\\
+2&\(2,5,8,11,14,17,23\)\\
+3&\(0,3,6,9,12,15,18,21,24,30\)\\
+4&\(1,4,7,10,13,16,19,22,25\)\\
+5&\(2,5,8,11,14,17,23\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are classes not covered by the positive table,
+\emph{not} claims of nonrealizability or of realizability.
+Define \(P(n,m,D)\) to mean \(n\ge23\), \(5n\le3m+12\),
+and, with \(r=n\bmod6\), either
+\(r=0\) and \(D\in\{0,21\}\cup[27,\infty)\), or
+\(r\ne0\) and \(D\notin U(r)\).
+
+\begin{theorem}[Finite reduction to 22]\label{thm:22}
+For \(n,m,D\in\N\) with \(D+3m=10n\), \(\R(n,m)\)
+is equivalent to \(P(n,m,D)\) or to the existence of
+\(n_0,m_0,c\in\N\) satisfying
+\[
+ \R(n_0,m_0),\quad n_0\le22,\quad n=n_0+6c,\quad
+ m=m_0+20c,\quad D+3m_0=10n_0 .
+\]
+\end{theorem}
+\begin{proof}
+For \(D>77\) the unconditional bulk just proved suffices.
+For \(D\le77\) at a nonzero residue, the frozen composition
+table contains 89 positive rows of order at most 23, with
+three additional rows \((n_0,m_0)=(16,39),(17,45),(17,44)\)
+of defects \(43,35,38\).
+The literal seed and composition recipes are included in
+\texttt{verification/composed-rows.json} and \texttt{seeds.json}.
+Each row is obtained by disjoint unions satisfying the full-rank
+or deficiency condition and is realized by the checked seed.
+Its order is at most 23 and matches the target residue;
+complete-six padding preserves \(D\).
+The finite arithmetic check in the supplement verifies that
+every \(0\le D\le77\) congruent to \(r\pmod3\), outside \(U(r)\),
+is covered by these rows. For residue zero use
+Theorem~\ref{thm:six}. Thus \(P\) implies realization.
+
+Conversely, if a pair is realized with \(n\le22\), use the
+original pair as its own seed. For \(n\ge23\), the lower bound
+holds; at residue zero the exact theorem gives \(P\).
+At nonzero residue either \(D\notin U(r)\), giving \(P\),
+or \(D\in U(r)\), so \(D\le30\).
+Then \eqref{eq:residual} implies \(7n_0\le150\), hence
+\(n_0\le21\le22\). This gives the residual alternative.
+Every such realized residual pads to the target, completing
+the converse.
+\end{proof}
+
+This intermediate theorem uses positive data only. The following
+section resolves the finite exceptions by structural arguments.
+
+\section{Completion of the arbitrary-order spectrum}\label{sec:complete}
+
+\subsection{The constructive direction}
+Let \(\Phi(n,m,D)\) denote the arithmetic condition in
+Theorem~\ref{thm:all}, with \(D+3m=10n\).
+At \(n\le6\) use the complete system; at \(n=6q\) use
+Theorem~\ref{thm:six}. For \(n\ge23\) and nonzero residue, the
+allowed-defect table avoids every member of \(U(r)\), so the
+constructive direction of Theorem~\ref{thm:22} applies.
+It remains to cover \(7\le n\le22\) at nonzero residue.
+The new frozen data \texttt{small-positive-complete.json}
+give 66 literal input systems and 285 union recipes. The
+independent verifier checks actual triple systems, all link ranks,
+saturation at every missing triple, each deficiency upper bound,
+and every union's order and size. The recipe list equals precisely
+the set of pairs satisfying \(\Phi\) at these orders.
+For reference, the counts at the fourteen orders are
+\[
+\begin{array}{c|rrrrrrr}
+ n&7&8&9&10&11&13&14\\ \hline
+ \#&9&9&9&12&15&21&20\\[2pt]
+ n&15&16&17&19&20&21&22\\ \hline
+ \#&20&22&25&31&30&30&32
+\end{array}
+\]
+No absence from this list is used as evidence of impossibility.
+This completes sufficiency.
+
+\subsection{Reduction of necessity to five pairs}
+Here and below all counts refer to actual incidences of the
+given saturated system. The four small lower exceptions are
+excluded by the mixed-incidence inequalities of the supplementary
+note \texttt{berge-small-exact-minima-worker20.md}. If \(a\)
+vertices have degree at most four, \(b=n-a\), \(M\) is the
+set of mixed triples and \(K\) the triples with exactly one
+of the \(b\) active vertices, these inequalities are
+\[
+ 5b+3\binom a3+|M|\le3m,\qquad
+ 5b+2\binom a3+|K|\le2m+\binom b3.
+\]
+The low set is complete and \(a\le4\). The detailed proof uses
+the necessary shadow neighbors of active vertices, and the
+fact that an isolated six-set must be complete. This proves
+that \((7,8),(7,9),(8,10),(9,11)\) are impossible.
+
+For high defects, write \(Y,W,L,K,J\) for the sets of
+degree nine, degree at most eight, at most seven, at most six
+and at most five, respectively, in a system with cap nine.
+The nested threshold and weighted shadow-neighbor budgets are
+\[
+ n+|W|+|L|+|K|+|J|\le D,\qquad
+ |Y|\le4(|L|-|J|)+2|J|.
+\]
+The latter follows by charging the codegree sum of a wide
+neighbor: a strong wide vertex can see at most four nines, and
+a weak wide vertex at most two. Call a vertex weak when \(d\le5\), and strong wide when
+\(d\ge6\) and its shadow has at least six vertices.
+Under the degree-nine cap, if a degree-nine vertex exists and
+\(D\le n+9\), every wide neighbor of a nine is strong. Indeed, if \(J\ne\varnothing\),
+the presence of a wide vertex implies at least three lows,
+forcing \(|L|=3\), \(|J|=1\), and \(|W|\le4\).
+A weak wide vertex would need at least four high neighbors
+and no degree-nine neighbors by the weighted codegree sum,
+although there is room for at most one degree-eight vertex.
+This is impossible.
+
+Under the strong-wide condition a degree-nine vertex has
+a regular six-block: four locked degree-nine core vertices
+and two ports of degree six or seven. The missing pair of
+its \(K_5-e\) link is the port pair; its three codegree-four
+neighbors are narrow and have the same closed neighborhood.
+The core triples are forced by saturation, and the wide
+port's link is a complete four-core and an exceptional
+disjoint pair. The other port is either of that form or
+has the complete core link alone. Two regular block sets are equal or disjoint, each costs at least
+ten defect units, and no exterior vertex is adjacent to a locked
+core vertex. The ports need not be isolated from the exterior.
+The localized version assumes that all vertices in the chosen
+closed neighborhood have degree at most nine and that every
+wide vertex there is strong.
+
+The detailed near-dense analysis is supplied by the
+first-twenty-defect and next-defect notes in the supplement.
+It proves the exact band \(D\le20\) and the local impossibilities
+\((9,23),(10,26),(11,29)\). The latter use the stronger
+regularization under \(D\le |Z|+12\) in an isolated residual
+\(Z\), followed by small shadow-cut contradictions when
+there is no degree-nine vertex. These results, the
+six-divisible spectrum, and the lower bound leave only
+seven residue/defect classes:
+\[
+ (2,23),(3,21),(3,24),(3,30),(4,22),(4,25),(5,23).
+\]
+The exact descent \eqref{eq:residual} gives the following
+complete list of possible residual pairs.
+\begin{center}
+\begin{tabular}{rrl}
+\toprule
+\(r\)&\(D\)&\((n_0,m_0)\)\\
+\midrule
+2&23&\((8,19),(14,39)\)\\
+3&21&\((9,23),(15,43)\)\\
+3&24&\((9,22),(15,42)\)\\
+3&30&\((9,20),(15,40),(21,60)\)\\
+4&22&\((10,26)\)\\
+4&25&\((10,25),(16,45)\)\\
+5&23&\((11,29)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Orders at most six are already complete and cannot realize
+these defect classes. For the larger orders 14, 15, 16 and
+21 in this table, other than \((15,40)\), the inequality
+\(5D<7n_0+43\) precludes a crossing degree-ten center by
+\eqref{eq:sharp}. If an isolated complete six-block is present,
+descend by deleting it. Otherwise cap nine holds.
+At orders 14 and 15 the near-dense cap-nine gap excludes
+\(D\le n_0+9\). At orders 16 and 21, the threshold and
+wide-neighbor inequalities force more than eight nines;
+three disjoint regular six-blocks are required. They need
+at least 18 vertices and six low ports; this is impossible
+at 16, and at 21 the same inequalities allow at most four
+lows. Thus the above table reduces to precisely
+\begin{equation}\label{eq:remaining-pairs}
+ (8,19),\quad (9,20),\quad (9,22),\quad (10,25),\quad (15,40).
+\end{equation}
+The full integer arithmetic and structural derivations are in
+\texttt{complete-global-proof.md} and its indexed proof files.
+We now discharge \eqref{eq:remaining-pairs} without hypergraph enumeration.
+
+\subsection{Crossing charges at degrees nine and eight}
+A degree-ten center at an order at most eleven either has
+an isolated complete six-neighborhood (then
+\(m=20+\binom{n-6}{3}\)) or a crossing neighborhood (then
+\(m\le15+\binom{n-6}{3}\)). These inequalities exclude
+degree ten in \((8,19),(9,20),(9,22)\).
+
+Suppose a degree-nine vertex \(v\) has closed shadow \(P\)
+of size six. Let \(Q=V\setminus P\). The three codegree-four
+neighbors, together with \(v\), form a four-set \(C\);
+the remaining two neighbors are its ports. Every port
+sees all of \(C\). Under cap nine let \(A\) consist of
+neighbors of \(v\) that are weak (degree at most five) or
+wide. Write \(t_x\) for the number of crossing triples
+incident with \(x\). If \(x\) is weak then
+\(t_x+\lambda(v,x)\le d(x)\), so \(d(x)+2t_x\le9\).
+If \(x\) is strong wide, it must be a port, and the
+spokes through \(v\) force its four-core to be \(C\);
+at most its one exceptional pair crosses. Again
+\(d(x)+2t_x\le9\). Every crossing meets \(A\): otherwise
+the codegree-four neighbors are narrow and locked,
+and an uncharged port would see four core vertices and
+two additional vertices. Summing exterior incidences gives
+\[
+ \sum_Qd\le3\binom{|Q|}{3}+2\sum_A t_x,
+ \qquad \sum_Vd\le54+3\binom{|Q|}{3}.
+\]
+For \(|Q|=2,3\) this gives 54 and 57, respectively,
+strictly less than the degree sums of the indicated targets.
+This argument is detailed in the high-degree proof note.
+
+At order nine with cap eight and a degree-eight center \(v\),
+its link is \(K_5\) with two missing pairs. Write
+\(k_x=\lambda(v,x)\), and let \(J_x\) be the shadow contributed
+by the spokes through \(v\). Then \(|J_x|=k_x+1\) and
+\(J_x\subseteq P\). For disjoint missing pairs the codegree
+profile is \(3,3,3,3,4\); for incident missing pairs it is
+\(2,3,3,4,4\), and the unique codegree-two vertex belongs to
+neither inner shadow of the two codegree-three vertices.
+Define \(A\) as the weak or wide neighbors with codegree
+at least three, \(B\) as the codegree-two neighbors, and
+\(L\) as the remaining codegree-three neighbors. Let
+\(A_3\) be the codegree-three part of \(A\). The strong
+wide four-core and the disjoint spoke count give
+\(d(x)+2t_x\le8+1_{x\in A_3}\) on \(A\).
+For \(x\in B\), count only crossings with both other
+vertices in \(Q\), say \(b_x\); then \(d(x)+2b_x\le11\).
+In fact a weak such vertex has \(b_x\le d(x)-2\);
+a strong wide has three inner vertices in its core so only
+its exceptional pair can contribute; a narrow one has at
+most two exterior shadow-neighbors.
+
+Any crossing not meeting \(A\) either uses one vertex of
+\(B\) and two exterior vertices, or two vertices of \(L\)
+and one exterior vertex. The latter triples inject into
+the pairs of \(L\). To see this, a remaining codegree-four
+vertex is narrow and locked; a vertex of \(L\) already has
+four inner neighbors, so it sees at most one exterior
+vertex. It cannot cross together with a vertex of \(B\),
+since that absent inner neighbor would raise its shadow
+size to six. Hence
+\[
+ \sum_Vd\le8+40+3+|A_3|+3|B|+\binom{|L|}{2}\le57.
+\]
+The last inequality follows from \((|B|,|A_3|+|L|)=(0,4)\)
+or \((1,2)\). Thus \((9,20)\) has cap seven.
+The supplementary note\par\noindent\texttt{berge-nine-eight-analytic-complete.md}\par\noindent gives the complete crossing-cover and arithmetic proof.
+
+\subsection{The remaining small structural contradictions}
+We summarize the final cut arguments here; the supplementary
+proof files provide their incidence inequalities and complete
+case analyses.
+
+For \((9,22)\) at cap eight, write \(s(x)\) for shadow degree,
+\(c(x)=8-d(x)\), \(C_0=\sum c(x)\le6\), and \(H,L,W\) for the
+degree-eight, lower-degree, and wide sets. At a high center
+with five neighbors \(N\) and three exterior vertices \(R\),
+symmetry of the shadow cut and the codegree sum give
+\(15+\sum_R s\le\sum_Ns\). Since \(C_0\le6\), every degree is at least two.
+The pair bound then gives \(2s+c\ge10\), and the wide-link structure gives \(s\le5+c\).
+A wide vertex in \(R\) would force \(32\le25+C_0\);
+if there were no wide vertex, the cut would imply
+\(\sum_Rs\le10\) and \(2\sum_Rs\ge24\).
+Thus \(W\ne\varnothing\) and every wide vertex sees all
+high vertices. Each sees at most four highs, so there
+are at least five lows and no weak vertex. Now
+\(s+c\ge5+1_L\) gives \(|W|\ge4\). Some wide vertex has
+degree seven (otherwise \(C_0\ge|L|+|W|\)).
+Its complete four-core contains \(H\), so \(H\) is a
+shadow clique. Every high then sees \(|H|-1+|W|\ge6\)
+vertices, contradiction. This is the full proof of the
+cap-eight case in \texttt{berge-nine-twentytwo-analytic.md}.
+
+For \((9,20)\) at cap seven the deficit from seven is
+three. A wide seven-center has a complete four-core and
+an exceptional pair. Let \(F\) consist of that center and its four core neighbors,
+and let \(Q=V\setminus F\), of size four. Let \(w\) count
+all strong wide vertices of \(F\), including the center
+(so \(w\ge1\)), and let \(j\le1\) count weak vertices of \(F\).
+Then the exterior degree sum is
+at most \(12+\binom{5-w}{2}+2w+4j\): strong wide members
+contribute one two-exterior edge, narrow members see at
+most one exterior neighbor, and a weak core member has
+three required spokes and at most two extra crossings.
+For \(j=0\) this upper bound is at most 22, whereas the
+deficit budget requires 25; for \(j=1\) it is at most 24,
+whereas at least 27 is required. Hence every seven-center
+is narrow. Its cut inequality is \(13+\sum_Rs\le\sum_Ns\);
+equality forces \(\lambda(v,x)=|N(v)\cap N(x)|\) for
+each neighbor \(x\). The three possible deficit partitions
+are \(1+1+1,\ 2+1,\ 3\). In the first all three six-degree
+vertices must be wide and see all six sevens; the
+exceptional link pair has codegree one, contradicting
+the equality at its seven-degree endpoint. In the other
+two partitions the weak vertex must see all sevens.
+If its shadow is not universal, the remaining six-degree
+vertex would need an impossible signed shadow contribution
+at every seven-center; if it is universal, the tight
+cut forces codegree four to each seven, exceeding its
+degree budget. The three detailed partitions and
+equality argument appear in \texttt{berge-nine-analytic-maxseven-worker22.md}.
+
+For \((10,25)\), the weighted cut at a high center has
+five neighbors and four exterior vertices:
+\(2d(v)+\sum_Rs\le7+\sum_Ns\).
+Under cap eight the deficit from eight is at most five.
+A wide vertex can be avoided by a high center, and then
+its exterior charge contradicts this cut; the no-wide
+case also contradicts the pair bound. Under cap nine a
+regular block cannot fit the defect budget, so every
+nine sees a weak wide vertex. The weighted budget forces
+at most five lows and rules out degree at most three.
+The same cut at a nine-center, using the bounds on its
+neighbors' shadow sizes, would force at least six lows.
+Degree-ten cases are handled by complete-six descent
+or the crossing bound. All inequalities and the case
+discharge are supplied in
+\texttt{berge-ten-analytic-exclusion-worker22.md}.
+
+For \((15,40)\), if isolated complete six-blocks exist,
+delete them: the residual is \((9,20)\) (order three
+is impossible at defect 30). Otherwise the sharp bound
+allows at most one crossing ten-center. Its closed
+six-set costs at least 17 units, leaving nine vertices
+of defect at most 13, whose nine/low cover is internal.
+In that exterior let \(y,w,l,k\) count nines, degrees
+at most eight, at most seven, and at most six, respectively.
+The inequalities \(9+w+l+k\le13\), \(y+w=9\),
+\(y\le4l\) and \(l\le w\) force
+\(y=7,l=w=2,k=0\). The two low vertices thus have degree seven.
+The local strong-wide block lemma forces these same two
+ports for all seven nines, and the shared-port core identity
+forces equal four-cores, impossible.
+
+Without degree ten, suppose a nine exists but no regular block
+does. In the whole system let \(j\) count weak vertices as
+above. The localized wide-neighbor argument gives
+\(y\le2j\), whereas the defect budget gives
+\(y\ge l+k+j\ge3j\), impossible for \(y>0\).
+Consequently there is a regular block. If there is an exterior
+nine but no second regular block, the exterior nine/weak
+cover and defect budget force \(l\le2\) in that exterior.
+Each exterior weak-wide vertex then has at most \(l-1\)
+exterior nine-neighbors, by its codegree budget and at most
+two ports. The resulting \(y\le j\) contradicts \(y>0\)
+if \(l\le1\), and contradicts \(y\ge2j\) if \(l=2\).
+Thus an exterior nine forces a second regular block. Two disjoint regular blocks
+would leave three vertices of degree at most five
+and give defect at least 35. A single block with no
+exterior nine leaves nine vertices of defect at most
+20 and restricted shadow sizes between four and five.
+An exterior eight-center with its shadow wholly outside
+the block would yield a shadow cut of size at most four
+and at least six, impossible. Such a center is forced
+by the exterior degree budget. If no nine exists,
+the defect budget forces all degrees eight, and each vertex has shadow degree five. The shadow graph
+would have odd degree sum \(15\cdot5=75\), impossible. The detailed regional
+threshold, irregular-nine and crossing arguments are
+in the three order-fifteen proof notes.
+
+Finally, \((8,19)\) under cap eight is excluded analytically.
+The deficit from eight is at most seven. The weighted
+shadow cut at a degree-eight center has exterior size
+two and gives \(19+\sum_Rs\le\sum_Ns\). If no strong wide
+vertex exists, the weak-wide budget and this cut exclude
+every placement (including the no-wide case). Otherwise
+choose a strong wide center \(a\), of degree six or seven,
+with four-core \(S\). Let \(e(S)\) count internal triples
+of \(S\) and \(b_x\) count one-core/two-exterior triples
+through \(x\in S\), not containing \(a\). The literal
+regional incidence argument gives
+\[
+ 2m+e(S)\le4+\sum_{x\in S}(d(x)+b_x).
+\]
+For degree seven at \(a\), every core vertex has
+codegree three, and \(d(x)+b_x\le8\), immediately
+giving \(m\le18\). For degree six at \(a\), two core
+vertices have codegree two and two have codegree three;
+their bounds are respectively 9 and 8. Thus \(m\ge19\)
+would force \(e(S)=0\) and equality at the codegree-two
+vertices, requiring a narrow degree-eight vertex with
+a one-core/two-exterior edge. Its \(K_5-2e\) link forces
+an internal triple of \(S\), contradiction. The complete
+weak-only and core-charge arguments are in
+\texttt{berge-eight-analytic-exclusion-worker23.md}.
+This discharges all five pairs of \eqref{eq:remaining-pairs}, completing
+necessity and Theorem~\ref{thm:all}. \(\square\)
+
+\section{Formal verification and reproducibility}
+The preferred final declaration in the namespace
+\texttt{CampaignII.Berge} is
+\begin{center}
+\small
+\texttt{arbitrary\_realized\_iff\_exact\_spectrum\_analytic}.
+\end{center}
+It states, for every \(n,m:\mathbb N\), the equivalence
+\[
+ \texttt{ArbitraryRealized}\ n\ m
+ \quad\Longleftrightarrow\quad
+ 3m\le10n\ \land\ \texttt{SpectrumFormula}\ n\ m\ (10n-3m).
+\]
+The guard is necessary in natural-number arithmetic.
+The existential quantifies over a literal simple triple system
+on \texttt{Fin n} with actual star-freeness, saturation and
+edge count. The arithmetic formula is exactly the table in
+Theorem~\ref{thm:all}. The auxiliary-parameter version,
+\texttt{arbitrary\_order\_exact\_spectrum\_analytic},
+assumes \(D+3m=10n\). The separate declaration
+\texttt{arbitrary\_realized\_iff\_exact\_spectrum}
+has the same unconditional statement and uses a checked RUP
+refutation and two clique-cover branch certificates for
+the eight-vertex obstruction. The preferred proof does not
+import those finite refutations.
+
+Both final declarations, their literal negative obligations,
+the constructive direction, and the integrated project root
+were checked with Lean 4.19.0 and Mathlib pinned to
+\texttt{c44e0c8ee63ca166450922a373c7409c5d26b00b}.
+The final integrated audit reports only
+\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}.
+No unchecked solver result, native reduction axiom or proof
+hole is a premise. The exact source closures of both proof routes are included
+in the standalone Lean project and the two internal author-distinct reviews
+accompany it. The checks used existing pinned dependency
+artifacts; they are not a claim of a clean from-scratch
+build of Mathlib.
+
+For independent positive checks, run
+\texttt{python3 verification/verify\_seeds.py} and
+\texttt{python3 verification/verify\_small\_positive.py}.
+These programs use only the supplied literal edge lists and
+the standard library. The latter's 285 rows were independently
+verified; no new negative search is required. The following table gives the formal proof architecture.
+All named declarations belong to the namespace \texttt{CampaignII.Berge}.
+The complete source map is in \texttt{lean/CORRESPONDENCE.md}.
+
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.68\linewidth}@{}}
+\toprule
+Mathematical assertion & Lean declaration\\
+\midrule
+Constructive direction & \texttt{arbitrary\_spectrum\_formula\_positive}\\
+Residual reduction & \texttt{arbitrary\_order\_global\_reduction22}\\
+Four lower exceptions & \texttt{spectrum\_low\_exception\_impossible}\\
+Order-fifteen descent & \texttt{spectrum\_fifteen\_forty\_descent}\\
+Order-ten exclusion & \texttt{spectrum\_ten\_twentyfive\_impossible}\\
+Order-nine exclusions & \texttt{spectrum\_nine\_twentytwo\_impossible},
+\texttt{spectrum\_nine\_twenty\_impossible}\\
+Order-eight exclusion & \texttt{spectrum\_eight\_nineteen\_impossible\_analytic}\\
+Theorem~\ref{thm:all} & \texttt{arbitrary\_realized\_iff\_exact\_spectrum\_analytic}\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the full detailed proofs, build commands and frozen hashes,
+consult the proof index, README and \texttt{verification/}.
+
+\section{Relation to prior work}
+The asymptotic minimum and the residue-zero maximum are known. Austhof and English
+\cite{ae} establish the general minimum saturation number
+for sufficiently large orders, which here gives
+\(\lceil5n/3\rceil-4\); the maximum at multiples of six
+is the known Berge-star Tur\'an bound of Gerbner, Methuku
+and Palmer \cite{gmp}.
+Bushaw, English, Heath, Johnston and Rombach \cite{bushaw}
+prove that, for sufficiently large orders, all sizes between
+the minimum and the maximum minus a constant are attained
+(Theorem 1.3). Their lantern construction, rank methods
+and padding are antecedents of the present work.
+Their preprint leaves the exact near-maximum range for
+stars with more than five leaves to further work; its
+constant is not a proved value of nine for the six-star.
+
+Cao, Lai and Wang \cite{cao} determine the exact
+three-uniform Berge-\(K_{1,5}\) spectrum for all orders
+\(n\ge7\), and also study Berge-\(K_4\) saturation.
+In the residue-zero five-star case their range is
+\([\lceil4n/3\rceil-3,2n-5]\cap\mathbb Z\), together with
+\(2n\). Their rank-four and reduced-core methods are closely
+related, but their theorem does not imply the six-star
+classification: rank-five links include \(K_5-e\) and
+\(K_5-2e\), requiring distinct structural analysis.
+In particular the complete six-block is not Berge-five-star-free.
+The contribution here is the exact spectrum at every order
+for the six-star, with structural necessity and explicit
+constructive sufficiency. Neither the general methodology nor
+the previously known asymptotic endpoints are claimed as new. The literature comparison is focused,
+not an exhaustive priority determination. This manuscript has not been submitted for external review.
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+\end{document}

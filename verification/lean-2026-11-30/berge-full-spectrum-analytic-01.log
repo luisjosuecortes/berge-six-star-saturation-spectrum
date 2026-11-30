@@ -1,0 +1,10 @@
+'CampaignII.Berge.spectrum_eight_nineteen_impossible_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CampaignII.Berge.spectrum_two_obligations_proved_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.arbitrary_order_exact_spectrum_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CampaignII.Berge.arbitrary_realized_iff_exact_spectrum_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CampaignII.Berge.arbitrary_realized_iff_exact_spectrum_analytic (n m : ℕ) :
+  CampaignII.Berge.ArbitraryRealized n m ↔ 3 * m ≤ 10 * n ∧ CampaignII.Berge.SpectrumFormula n m (10 * n - 3 * m)

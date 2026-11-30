@@ -1,0 +1,16 @@
+Verified all 66 literal inputs and their certified deficiency bounds.
+7 9 positive pairs verified
+8 9 positive pairs verified
+9 9 positive pairs verified
+10 12 positive pairs verified
+11 15 positive pairs verified
+13 21 positive pairs verified
+14 20 positive pairs verified
+15 20 positive pairs verified
+16 22 positive pairs verified
+17 25 positive pairs verified
+19 31 positive pairs verified
+20 30 positive pairs verified
+21 30 positive pairs verified
+22 32 positive pairs verified
+PASS: all 285 literal positive realizations exactly match the small-order formula.
